@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:45+09:00",
-  "as_of_date": "2026-11-30",
-  "as_of_price_date": "2026-11-30",
+  "generated_at": "2026-12-02T19:39+09:00",
+  "as_of_date": "2026-12-02",
+  "as_of_price_date": "2026-12-02",
   "is_business_day": true,
-  "fell_back_from": "2026-12-01",
+  "fell_back_from": null,
   "label": "開示イベント(値幅が広がりやすい・方向は不明)",
   "note": "その日に開示があった銘柄の機械抽出です。開示の内容は解釈していません。「この銘柄はふだんどれくらい動くか」は過去の実測にもとづく事実ですが、上がるか下がるかは分かりません。自前の survivorship-free 検証では、最も目立つ形 (寄りギャップ+4% かつ 出来高20日平均の2倍 かつ 陽線引け) のその後は市場調整後で +40日 -2.92% (n=16,362) でした。方向は予測できません。値幅の指標 (ATR・普段の値幅) は価格の派生量であり、表示のみで足切り・並び順・スコアには一切使っていません。閾値は pre-register 済で測定後に変更しません。値幅が大きいほど利益も損失も大きくなります。買いシグナルではありません。最終判断は決算短信等の一次情報でご自身で。",
   "direction_disclaimer": "※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。",
@@ -45,44 +45,38 @@
     }
   },
   "universe_size": 800,
-  "disclosures_fetched": 13,
-  "total_matched": 3,
-  "shown": 3,
+  "disclosures_fetched": 5,
+  "total_matched": 0,
+  "shown": 0,
   "truncated": false,
   "truncation_rule": "adv20_desc",
   "breadth": {
     "window": 20,
     "n_days": 20,
-    "today_candidates": 3,
-    "today_passed": 3,
-    "median_candidates": 8.5,
+    "today_candidates": 0,
+    "today_passed": 0,
+    "median_candidates": 5.5,
     "min_candidates": 0,
     "max_candidates": 60,
-    "rank_from_low": 8
+    "rank_from_low": 1
   },
   "diagnostics": {
-    "n_disclosures": 13,
+    "n_disclosures": 5,
     "doc_type_counts": {
-      "DividendForecastRevision": 4,
-      "EarnForecastRevision": 3,
-      "2QFinancialStatements_NonConsolidated_JP": 1,
-      "3QFinancialStatements_Consolidated_JP": 1,
-      "FYFinancialStatements_Consolidated_JP": 1,
-      "REITEarnForecastRevision": 1,
-      "2QFinancialStatements_Consolidated_JP": 1,
-      "3QFinancialStatements_NonConsolidated_JP": 1
+      "EarnForecastRevision": 2,
+      "FYFinancialStatements_Consolidated_JP": 2,
+      "DividendForecastRevision": 1
     },
     "class_counts": {
-      "earnings": 5,
-      "dividend_revision": 4,
-      "forecast_revision": 3,
-      "reit": 1
+      "forecast_revision": 2,
+      "dividend_revision": 1,
+      "earnings": 2
     },
     "excluded": {
       "before_close": 2,
       "no_disc_time": 0,
-      "class_not_shown": 1,
-      "not_in_universe": 7,
+      "class_not_shown": 0,
+      "not_in_universe": 3,
       "price_floor": 0,
       "no_bars": 0
     },
@@ -90,185 +84,11 @@
     "revision_direction_counts": {},
     "revision_baseline_source": {},
     "volatility_populated": {
-      "atr14": 3,
-      "atr_pct": 3,
-      "normal_range_pct": 3
+      "atr14": 0,
+      "atr_pct": 0,
+      "normal_range_pct": 0
     },
-    "ned_method_counts": {
-      "same_quarter_prev_year": 3
-    }
+    "ned_method_counts": {}
   },
-  "events": [
-    {
-      "code": "99340",
-      "ticker": "9934",
-      "name": "因幡電機産業",
-      "sector": "卸売業",
-      "scale_cat": "TOPIX Mid400",
-      "market": "プライム",
-      "margin_type": "貸借",
-      "event": {
-        "class": "dividend_revision",
-        "label_ja": "配当予想の修正",
-        "doc_type": "DividendForecastRevision",
-        "accounting": null,
-        "consolidated": null,
-        "period_type": "FY",
-        "fy_end": "2027-03-31",
-        "disc_date": "2026-11-30",
-        "disc_time": "15:30",
-        "after_close": true,
-        "disc_no": "20261130588437"
-      },
-      "revision": null,
-      "price": 2599.0,
-      "as_of_price": "2026-11-30",
-      "liquidity": {
-        "adv20_jpy": 665996882.5,
-        "vol_avg20": 252525
-      },
-      "volatility": {
-        "atr14": 56.39,
-        "atr_pct": 2.17,
-        "normal_range_pct": 2.58,
-        "normal_range_yen": 67,
-        "range_window": 20,
-        "bars_used": 20,
-        "stop_8pct_in_normal_days": 3.1,
-        "reference_multiplier": null,
-        "reference_n": null
-      },
-      "next_earnings_estimate": {
-        "date": "2027-01-29",
-        "method": "same_quarter_prev_year",
-        "anchor_disc_date": "2026-01-30",
-        "basis_days": 364,
-        "label": "推定"
-      },
-      "streak": 1,
-      "flags": [],
-      "brief": {
-        "event": "2026-11-30 15:30(引け後)に 配当予想の修正",
-        "volatility": "値動きは大きい方(普段の1日の値幅 約2.6%＝約67円)／ATR14 56.4円(2.2%)",
-        "next_earnings": "次回決算(推定) 2027-01-29頃",
-        "link": "https://kabutan.jp/stock/?code=9934"
-      },
-      "label": "開示イベント(値幅が広がりやすい・方向は不明)",
-      "text": "【因幡電機産業(9934)】\n📣 2026-11-30 15:30(引け後)に 配当予想の修正\n📏 値動きは大きい方(普段の1日の値幅 約2.6%＝約67円)／ATR14 56.4円(2.2%)\n📅 次回決算(推定) 2027-01-29頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=9934"
-    },
-    {
-      "code": "63050",
-      "ticker": "6305",
-      "name": "日立建機",
-      "sector": "機械",
-      "scale_cat": "TOPIX Mid400",
-      "market": "プライム",
-      "margin_type": "貸借",
-      "event": {
-        "class": "dividend_revision",
-        "label_ja": "配当予想の修正",
-        "doc_type": "DividendForecastRevision",
-        "accounting": null,
-        "consolidated": null,
-        "period_type": "FY",
-        "fy_end": "2027-03-31",
-        "disc_date": "2026-11-30",
-        "disc_time": "15:30",
-        "after_close": true,
-        "disc_no": "20261130588795"
-      },
-      "revision": null,
-      "price": 5011.0,
-      "as_of_price": "2026-11-30",
-      "liquidity": {
-        "adv20_jpy": 4763708760.0,
-        "vol_avg20": 953850
-      },
-      "volatility": {
-        "atr14": 128.79,
-        "atr_pct": 2.57,
-        "normal_range_pct": 2.58,
-        "normal_range_yen": 129,
-        "range_window": 20,
-        "bars_used": 20,
-        "stop_8pct_in_normal_days": 3.1,
-        "reference_multiplier": null,
-        "reference_n": null
-      },
-      "next_earnings_estimate": {
-        "date": "2027-01-28",
-        "method": "same_quarter_prev_year",
-        "anchor_disc_date": "2026-01-29",
-        "basis_days": 364,
-        "label": "推定"
-      },
-      "streak": 1,
-      "flags": [],
-      "brief": {
-        "event": "2026-11-30 15:30(引け後)に 配当予想の修正",
-        "volatility": "値動きは大きい方(普段の1日の値幅 約2.6%＝約129円)／ATR14 128.8円(2.6%)",
-        "next_earnings": "次回決算(推定) 2027-01-28頃",
-        "link": "https://kabutan.jp/stock/?code=6305"
-      },
-      "label": "開示イベント(値幅が広がりやすい・方向は不明)",
-      "text": "【日立建機(6305)】\n📣 2026-11-30 15:30(引け後)に 配当予想の修正\n📏 値動きは大きい方(普段の1日の値幅 約2.6%＝約129円)／ATR14 128.8円(2.6%)\n📅 次回決算(推定) 2027-01-28頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=6305"
-    },
-    {
-      "code": "43690",
-      "ticker": "4369",
-      "name": "トリケミカル研究所",
-      "sector": "化学",
-      "scale_cat": "TOPIX Small 1",
-      "market": "プライム",
-      "margin_type": "貸借",
-      "event": {
-        "class": "earnings",
-        "label_ja": "決算発表(3Q)",
-        "doc_type": "3QFinancialStatements_Consolidated_JP",
-        "accounting": "JP",
-        "consolidated": true,
-        "period_type": "3Q",
-        "fy_end": "2027-01-31",
-        "disc_date": "2026-11-30",
-        "disc_time": "15:30",
-        "after_close": true,
-        "disc_no": "20261126586801"
-      },
-      "revision": null,
-      "price": 2848.0,
-      "as_of_price": "2026-11-30",
-      "liquidity": {
-        "adv20_jpy": 1805434975.0,
-        "vol_avg20": 675535
-      },
-      "volatility": {
-        "atr14": 193.86,
-        "atr_pct": 6.81,
-        "normal_range_pct": 5.94,
-        "normal_range_yen": 169,
-        "range_window": 20,
-        "bars_used": 20,
-        "stop_8pct_in_normal_days": 1.3,
-        "reference_multiplier": 2.03,
-        "reference_n": 40083
-      },
-      "next_earnings_estimate": {
-        "date": "2027-03-12",
-        "method": "same_quarter_prev_year",
-        "anchor_disc_date": "2026-03-13",
-        "basis_days": 364,
-        "label": "推定"
-      },
-      "streak": 1,
-      "flags": [],
-      "brief": {
-        "event": "2026-11-30 15:30(引け後)に 決算発表(3Q)",
-        "volatility": "値動きはかなり大きい(普段の1日の値幅 約5.9%＝約169円)／ATR14 193.9円(6.8%)／過去に決算発表(3Q)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約12.1%(約343円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません",
-        "next_earnings": "次回決算(推定) 2027-03-12頃",
-        "link": "https://kabutan.jp/stock/?code=4369"
-      },
-      "label": "開示イベント(値幅が広がりやすい・方向は不明)",
-      "text": "【トリケミカル研究所(4369)】\n📣 2026-11-30 15:30(引け後)に 決算発表(3Q)\n📏 値動きはかなり大きい(普段の1日の値幅 約5.9%＝約169円)／ATR14 193.9円(6.8%)／過去に決算発表(3Q)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約12.1%(約343円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません\n📅 次回決算(推定) 2027-03-12頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=4369"
-    }
-  ]
+  "events": []
 }
