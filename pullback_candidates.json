@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T17:21+09:00",
-  "as_of_date": "2026-12-02",
+  "generated_at": "2026-12-03T21:59+09:00",
+  "as_of_date": "2026-12-03",
   "universe_size": 800,
-  "pullback_passed": 8,
+  "pullback_passed": 14,
   "ned_estimate_excluded": 0,
-  "candidate_count": 5,
+  "candidate_count": 8,
   "margin_alert_status": null,
   "note": "「60日高値から浅く押した ∧ 上昇基調維持 ∧ 直近決算が増収増益」の条件に合致した銘柄の機械抽出です。買いシグナルではありません。閾値は pre-register 済で測定後に変更しません。エッジは未検証 — 最終判断は一次情報でご自身で。",
   "thresholds": {
@@ -20,348 +20,71 @@
   "breadth": {
     "window": 20,
     "n_days": 20,
-    "today_candidates": 5,
-    "today_passed": 8,
+    "today_candidates": 8,
+    "today_passed": 14,
     "median_candidates": 9.0,
     "min_candidates": 4,
     "max_candidates": 17,
-    "rank_from_low": 2
+    "rank_from_low": 6
   },
   "diagnostics": {
     "n": 800,
-    "pullback_passed": 8,
-    "earnings_evaluated": 8,
+    "pullback_passed": 14,
+    "earnings_evaluated": 14,
     "profit_metric_used": {
-      "営業利益": 7,
+      "営業利益": 13,
       "経常利益": 1
     },
     "metric_populated": {
       "close": 800,
-      "ma25": 796,
-      "ma75": 793,
-      "high_60d": 793,
-      "rsi14": 799,
-      "drawdown_60d_pct": 793,
-      "vol_ratio": 800
+      "ma25": 795,
+      "ma75": 792,
+      "high_60d": 792,
+      "rsi14": 798,
+      "drawdown_60d_pct": 792,
+      "vol_ratio": 799
     },
     "volatility_populated": {
-      "atr": 799,
-      "atr_pct": 799,
-      "range_pct_avg20": 799
+      "atr": 798,
+      "atr_pct": 798,
+      "range_pct_avg20": 798
     },
     "earnings_field_populated": {
-      "sales_yoy_pct": 8,
-      "op_yoy_pct": 8,
-      "np_yoy_pct": 8,
-      "fc_revision_flag": 7,
-      "progress_rate_op_pct": 7,
-      "period_type": 8
+      "sales_yoy_pct": 14,
+      "op_yoy_pct": 14,
+      "np_yoy_pct": 14,
+      "fc_revision_flag": 13,
+      "progress_rate_op_pct": 13,
+      "period_type": 14
     },
     "fail_reason_counts": {
-      "dd60_range": 565,
-      "uptrend_ma75": 509,
-      "rsi_band": 393,
-      "above_ma25_floor": 137,
-      "op_yoy_positive": 3,
-      "sales_yoy_positive": 1
+      "dd60_range": 544,
+      "rsi_band": 491,
+      "uptrend_ma75": 482,
+      "above_ma25_floor": 87,
+      "op_yoy_positive": 5,
+      "sales_yoy_positive": 3
     },
     "stale_excluded": 0,
-    "latest_bar_date": "2026-12-02",
+    "latest_bar_date": "2026-12-03",
     "deep_pullback_rsi_below_min": 0,
     "deep_pullback_bullish_bar": 0
   },
   "candidates": [
     {
-      "code": "30970",
-      "ticker": "3097",
-      "name": "物語コーポレーション",
-      "price": 5820.0,
-      "as_of": "2026-12-02",
-      "pullback": {
-        "drawdown_60d_pct": 9.6,
-        "ma25_dev_pct": -4.1,
-        "ma75_dev_pct": 0.8,
-        "rsi14": 44.11,
-        "bb_pct_b": 0.16,
-        "atr": 195.0,
-        "vol_ratio": 0.94,
-        "signals": [
-          "🎯BB-2σ反発"
-        ],
-        "signal_details": [
-          {
-            "type": "BB-2σ反発",
-            "icon": "🎯",
-            "strength": 1,
-            "desc": "統計的に売られすぎ（BB-2σ(5681.48)タッチ後反発）"
-          }
-        ]
-      },
-      "turn_facts": {
-        "chg_1d_pct": 0.52,
-        "bullish_bar": true,
-        "above_prev_high": false,
-        "rsi_rising": true,
-        "rsi_prev": 42.89,
-        "ma75_slope_pct": 5.41,
-        "ma75_slope_days": 25
-      },
-      "ex_date": {
-        "record_date": "2026-12-31",
-        "last_buy_date": "2026-12-29",
-        "ex_date": "2026-12-30",
-        "business_days_to_ex": 20,
-        "kind": "中間"
-      },
-      "demand_supply": {},
-      "margin_alert": null,
-      "large_holdings": [],
-      "volatility": {
-        "atr14": 195.0,
-        "atr_pct": 3.35,
-        "normal_range_pct": 3.34,
-        "normal_range_yen": 195,
-        "range_window": 20,
-        "bars_used": 20,
-        "stop_8pct_in_normal_days": 2.4
-      },
-      "volume_profile": {
-        "window_bars": 100,
-        "window_from": "2026-07-06",
-        "window_to": "2026-12-02",
-        "bin_yen": 97.2,
-        "bin_days": 0.5,
-        "method": "daily_hl_uniform_approx",
-        "top_band": {
-          "lo": 5334,
-          "hi": 5431,
-          "share_pct": 10.1,
-          "days_lo": -2.5,
-          "days_hi": -2.0
-        },
-        "bands_top3": [
-          {
-            "lo": 5334,
-            "hi": 5431,
-            "share_pct": 10.1,
-            "days_lo": -2.5,
-            "days_hi": -2.0
-          },
-          {
-            "lo": 5723,
-            "hi": 5820,
-            "share_pct": 9.9,
-            "days_lo": -0.5,
-            "days_hi": 0.0
-          },
-          {
-            "lo": 5237,
-            "hi": 5334,
-            "share_pct": 9.2,
-            "days_lo": -3.0,
-            "days_hi": -2.5
-          }
-        ],
-        "heaviest_below": {
-          "lo": 5334,
-          "hi": 5431,
-          "share_pct": 10.1,
-          "days_lo": -2.5,
-          "days_hi": -2.0
-        },
-        "heaviest_above": {
-          "lo": 5917,
-          "hi": 6014,
-          "share_pct": 8.2,
-          "days_lo": 0.5,
-          "days_hi": 1.0
-        },
-        "current_band": {
-          "lo": 5820,
-          "hi": 5917,
-          "share_pct": 7.5,
-          "days_lo": 0.0,
-          "days_hi": 0.5
-        },
-        "current_band_share_pct": 7.5,
-        "even_share_pct": 5.6,
-        "flat": true,
-        "share_stop_to_close_pct": 39.5,
-        "stop_inside_top_band": true
-      },
-      "swing_levels": {
-        "above": [
-          {
-            "price": 6018,
-            "touches": 4,
-            "last_date": "2026-10-23",
-            "days": 1.0
-          }
-        ],
-        "below": [
-          {
-            "price": 5190,
-            "touches": 2,
-            "last_date": "2026-09-25",
-            "days": -3.2
-          }
-        ],
-        "window_bars": 102,
-        "fractal_k": 7,
-        "min_touches": 2
-      },
-      "chart_facts": {
-        "close": 5820.0,
-        "range_60d": {
-          "low": 5190.0,
-          "high": 6440.0,
-          "position_pct": 50.4,
-          "days_to_low": -3.2,
-          "days_to_high": 3.2
-        },
-        "range_20d": {
-          "low": 5660.0,
-          "high": 6440.0,
-          "position_pct": 20.5,
-          "days_to_low": -0.8,
-          "days_to_high": 3.2
-        },
-        "ma25": 6071.2,
-        "ma75": 5773.73,
-        "ma25_slope_pct": 9.09,
-        "ma25_slope_days": 25,
-        "ma75_slope_pct": null,
-        "ma75_slope_days": null,
-        "bb_upper": 6539.5,
-        "bb_lower": 5681.5,
-        "bb_bandwidth": 0.14,
-        "bb_bandwidth_pctile": 63.3,
-        "bb_bandwidth_pctile_bars": 83,
-        "vol_today": 194100,
-        "vol_avg20": 208260,
-        "vol_ratio": 0.94,
-        "gap_pct": -1.73,
-        "close_streak": 2,
-        "bars_used": 102
-      },
-      "earnings": {
-        "sales_yoy_pct": 16.8,
-        "op_yoy_pct": 33.0,
-        "np_yoy_pct": 25.5,
-        "eps_yoy_pct": 25.9,
-        "fc_revision_flag": "upward",
-        "progress_rate_op_pct": 26.2,
-        "disclosure_date": "2026-11-13",
-        "profit_metric": "営業利益",
-        "period_type": "1Q",
-        "op_actual": 3635000000.0,
-        "op_prev": 2733000000.0,
-        "np_actual": 2407000000.0,
-        "np_prev": 1918000000.0
-      },
-      "valuation": {
-        "per": 25.52,
-        "pbr": 4.74,
-        "dividend_yield": 0.79,
-        "per_basis": "FEPS",
-        "split_factor": 1.0,
-        "bps_split_factor": 1.0,
-        "dividend_basis": "FDivAnn",
-        "flags": []
-      },
-      "size_if_entered": {
-        "shares": 100,
-        "invest_amount": 582000.0,
-        "stop_price": 5354,
-        "actual_risk_yen": 46600.0,
-        "actual_risk_pct": 1.86,
-        "reason": "⚠️1単元購入時リスク1.9%（上限1.5%超過）",
-        "viable": false
-      },
-      "next_earnings": "2027-02-08頃 (推定)",
-      "next_earnings_source": "same_quarter_prev_year",
-      "streak": 1,
-      "flags": [],
-      "brief": {
-        "pullback": "60日高値から-9.6%／MA25の下(-4.1%)／MA75は+0.8%・上昇基調(MA75の25日前比+5.4%)／RSI 44(下げ止まり圏)／🟢バンド下限近く(%b 0.16)／🎯BB-2σ反発",
-        "turn": "前日比 +0.52%・陽線／RSIは前日43から上向き／🎯統計的に売られすぎ（BB-2σ(5681.48)タッチ後反発）",
-        "ex_date": "",
-        "volatility": "値動きは大きい方(普段の1日の値幅 約3.3%＝約195円)／ATR14 195.0円(3.4%)／-8%ストップ(5,354円)は普段の値幅の約2.4日ぶん(ストップ幅の変更を提案するものではありません)",
-        "levels": "直近100営業日でどの価格帯が多く売買されたか (日足からの推計)／特定の価格帯への偏りはありません (最も多い帯でも全体の10%)／-8%ストップはいちばん厚い帯の中／現値〜-8%ストップ(5,354円)の間で売買されたのは全体の40%／高安が集まった価格 上: 6,018円(4回・1.0日ぶん)／高安が集まった価格 下: 5,190円(2回・3.2日ぶん)",
-        "position": "60日のレンジ 5,190円〜6,440円 の下から50%の位置／20日の高値 6,440円(3.2日ぶん上)・安値 5,660円(0.8日ぶん下)／MA25 6,071円・傾き+9.1%(25日前比)／MA75 5,774円／ボリンジャー 5,682円〜6,540円・幅は直近83本の中で下から63%／出来高 19万株 (20日平均の0.9倍)／寄り付きは前日終値比-1.73%・2日続伸",
-        "demand_supply": "",
-        "margin_alert": "",
-        "large_holding": "",
-        "earnings": "増収増益◎／(売上+16.8%・営業利益+33.0%・純利益+25.5%)／🆙会社予想を上方修正／通期予想への進捗率 26%(1Q・目安25%どおり)",
-        "valuation": "予想PER 25.5倍／PBR 4.74倍／予想配当利回り 0.79%",
-        "size": "⚠️ 資金規模に対して1単元が大きい銘柄です（最小100株＝約582,000円、この場合の想定損失 約46,600円＝資産の1.9%） — 1単元購入時リスク1.9%（上限1.5%超過）",
-        "one_liner": "判断材料: 強み3点・注意0点（一次情報で最終判断を）",
-        "link": "https://kabutan.jp/stock/?code=3097",
-        "gap_risk": "直近100日で、寄り付きが前日の終値から±3%以上離れて始まった日 3回 (上 2・下 1)／いちばん大きい下への飛び -3.6% (10/6)",
-        "sector_move": "この株 -3.8% (11/25→12/2の5営業日)／同じ業種 (小売業) のほかの56社 (売買の多い800社の中) の真ん中 -1.4%／この株のほうが 2.4 ポイント低い",
-        "drop_facts": [
-          "🔎 なぜ下げたか (押しの期間 11/16〜12/2・12 営業日)",
-          "  押しの期間に、決算・予想の修正・増資・自己株式の取得の開示はなし",
-          "📉 どう下げたか: 押しの間の 1 日平均の売買代金は、その前の 60 営業日の 1.2 倍 (ふだん並みの商いでの下げ)",
-          "※ 研究 (米国など: Chan 2003・Barber & Odean 2008 ほか) では、開示の有無や商いの量でその後の動きが違うという報告がありますが、日本株・このアプリでは未検証です。売買の推奨ではありません。"
-        ]
-      },
-      "label": "候補(要人間深掘り・エッジ未検証)",
-      "gap_risk": {
-        "gaps": 100,
-        "threshold_pct": 3.0,
-        "up": 2,
-        "down": 1,
-        "from": "2026-07-06",
-        "to": "2026-12-02",
-        "excluded_steps": 0,
-        "stop_pct": 8.0,
-        "max_down_pct": -3.6,
-        "max_down_date": "2026-10-06",
-        "max_down_note": null,
-        "beyond_stop": false
-      },
-      "sector_move": {
-        "sector": "小売業",
-        "days": 5,
-        "from": "2026-11-25",
-        "to": "2026-12-02",
-        "population": 800,
-        "peers": 56,
-        "shown": true,
-        "stock_pct": -3.8,
-        "sector_median_pct": -1.4,
-        "diff_pt": -2.4
-      },
-      "drop_facts": {
-        "high_date": "2026-11-16",
-        "from": "2026-11-16",
-        "to": "2026-12-02",
-        "days": 12,
-        "capped": false,
-        "events": [],
-        "titles_since": "2026-10-02",
-        "titles_cover": true,
-        "turnover_x": 1.16,
-        "turnover_word": "ふだん並み",
-        "attention": null
-      },
-      "text": "【物語コーポレーション(3097)】\n📉 押し目: 60日高値から-9.6%／MA25の下(-4.1%)／MA75は+0.8%・上昇基調(MA75の25日前比+5.4%)／RSI 44(下げ止まり圏)／🟢バンド下限近く(%b 0.16)／🎯BB-2σ反発\n⏱ 当日: 前日比 +0.52%・陽線／RSIは前日43から上向き／🎯統計的に売られすぎ（BB-2σ(5681.48)タッチ後反発）\n📏 値動き: 値動きは大きい方(普段の1日の値幅 約3.3%＝約195円)／ATR14 195.0円(3.4%)／-8%ストップ(5,354円)は普段の値幅の約2.4日ぶん(ストップ幅の変更を提案するものではありません)\n📐 価格帯: 現値〜損切り(5,354円)の間で売買されたのは全体の40%／損切りラインはいちばん厚い帯の中／高安が集まった価格 上 6,018円(4回・1.0日ぶん)／高安が集まった価格 下 5,190円(2回・3.2日ぶん)\n📍 いまの位置: 60日のレンジ 5,190円〜6,440円 の下から50%の位置／20日の高値 6,440円(3.2日ぶん上)・安値 5,660円(0.8日ぶん下)／MA25 6,071円・傾き+9.1%(25日前比)／MA75 5,774円／ボリンジャー 5,682円〜6,540円・幅は直近83本の中で下から63%／出来高 19万株 (20日平均の0.9倍)／寄り付きは前日終値比-1.73%・2日続伸\n📊 業績: 増収増益◎／(売上+16.8%・営業利益+33.0%・純利益+25.5%)／🆙会社予想を上方修正／通期予想への進捗率 26%(1Q・目安25%どおり)\n💰 参考: 予想PER 25.5倍／PBR 4.74倍／予想配当利回り 0.79%\n📅 次回決算: 2027-02-08頃 (推定)\n🧮 ⚠️ 資金規模に対して1単元が大きい銘柄です（最小100株＝約582,000円、この場合の想定損失 約46,600円＝資産の1.9%） — 1単元購入時リスク1.9%（上限1.5%超過）\n→ 判断材料: 強み3点・注意0点（一次情報で最終判断を）（🆕 今日が初日）\nhttps://kabutan.jp/stock/?code=3097"
-    },
-    {
       "code": "83030",
       "ticker": "8303",
       "name": "ＳＢＩ新生銀行",
-      "price": 1601.0,
-      "as_of": "2026-12-02",
+      "price": 1603.0,
+      "as_of": "2026-12-03",
       "pullback": {
-        "drawdown_60d_pct": 11.1,
-        "ma25_dev_pct": -4.0,
-        "ma75_dev_pct": 0.7,
-        "rsi14": 44.78,
-        "bb_pct_b": 0.16,
-        "atr": 64.25,
-        "vol_ratio": 0.4,
+        "drawdown_60d_pct": 10.9,
+        "ma25_dev_pct": -4.1,
+        "ma75_dev_pct": 0.8,
+        "rsi14": 45.02,
+        "bb_pct_b": 0.18,
+        "atr": 63.25,
+        "vol_ratio": 0.37,
         "signals": [
           "🎯BB-2σ反発"
         ],
@@ -370,100 +93,100 @@
             "type": "BB-2σ反発",
             "icon": "🎯",
             "strength": 1,
-            "desc": "統計的に売られすぎ（BB-2σ(1556.48)タッチ後反発）"
+            "desc": "統計的に売られすぎ（BB-2σ(1551.81)タッチ後反発）"
           }
         ]
       },
       "turn_facts": {
-        "chg_1d_pct": -1.23,
+        "chg_1d_pct": 0.12,
         "bullish_bar": true,
         "above_prev_high": false,
-        "rsi_rising": false,
-        "rsi_prev": 46.78,
-        "ma75_slope_pct": 4.46,
+        "rsi_rising": true,
+        "rsi_prev": 44.77,
+        "ma75_slope_pct": 4.44,
         "ma75_slope_days": 25
       },
       "ex_date": {
         "record_date": "2027-03-31",
         "last_buy_date": "2027-03-29",
         "ex_date": "2027-03-30",
-        "business_days_to_ex": 79,
+        "business_days_to_ex": 78,
         "kind": "期末"
       },
       "demand_supply": {},
       "margin_alert": null,
       "large_holdings": [],
       "volatility": {
-        "atr14": 64.25,
-        "atr_pct": 4.01,
-        "normal_range_pct": 3.81,
-        "normal_range_yen": 61,
+        "atr14": 63.25,
+        "atr_pct": 3.95,
+        "normal_range_pct": 3.62,
+        "normal_range_yen": 58,
         "range_window": 20,
         "bars_used": 20,
-        "stop_8pct_in_normal_days": 2.1
+        "stop_8pct_in_normal_days": 2.2
       },
       "volume_profile": {
         "window_bars": 100,
-        "window_from": "2026-07-06",
-        "window_to": "2026-12-02",
-        "bin_yen": 30.5,
+        "window_from": "2026-07-07",
+        "window_to": "2026-12-03",
+        "bin_yen": 29.0,
         "bin_days": 0.5,
         "method": "daily_hl_uniform_approx",
         "top_band": {
-          "lo": 1540,
-          "hi": 1571,
-          "share_pct": 15.2,
+          "lo": 1545,
+          "hi": 1574,
+          "share_pct": 15.0,
           "days_lo": -1.0,
           "days_hi": -0.5
         },
         "bands_top3": [
           {
-            "lo": 1540,
-            "hi": 1571,
-            "share_pct": 15.2,
+            "lo": 1545,
+            "hi": 1574,
+            "share_pct": 15.0,
             "days_lo": -1.0,
             "days_hi": -0.5
           },
           {
-            "lo": 1449,
-            "hi": 1479,
-            "share_pct": 12.5,
-            "days_lo": -2.5,
-            "days_hi": -2.0
-          },
-          {
-            "lo": 1601,
-            "hi": 1631,
-            "share_pct": 11.3,
+            "lo": 1603,
+            "hi": 1632,
+            "share_pct": 11.0,
             "days_lo": 0.0,
             "days_hi": 0.5
+          },
+          {
+            "lo": 1458,
+            "hi": 1487,
+            "share_pct": 10.3,
+            "days_lo": -2.5,
+            "days_hi": -2.0
           }
         ],
         "heaviest_below": {
-          "lo": 1540,
-          "hi": 1571,
-          "share_pct": 15.2,
+          "lo": 1545,
+          "hi": 1574,
+          "share_pct": 15.0,
           "days_lo": -1.0,
           "days_hi": -0.5
         },
         "heaviest_above": {
-          "lo": 1723,
-          "hi": 1753,
-          "share_pct": 5.3,
+          "lo": 1719,
+          "hi": 1748,
+          "share_pct": 4.8,
           "days_lo": 2.0,
           "days_hi": 2.5
         },
         "current_band": {
-          "lo": 1601,
-          "hi": 1631,
-          "share_pct": 11.3,
+          "lo": 1603,
+          "hi": 1632,
+          "share_pct": 11.0,
           "days_lo": 0.0,
           "days_hi": 0.5
         },
-        "current_band_share_pct": 11.3,
-        "even_share_pct": 7.1,
+        "current_band_share_pct": 11.0,
+        "even_share_pct": 6.7,
         "flat": false,
-        "share_stop_to_close_pct": 46.0,
+        "share_stop_to_close_pct": 46.2,
         "stop_inside_top_band": false
       },
       "swing_levels": {
@@ -480,13 +203,13 @@
             "price": 1523,
             "touches": 2,
             "last_date": "2026-09-10",
-            "days": -1.3
+            "days": -1.4
           },
           {
             "price": 1408,
             "touches": 3,
             "last_date": "2026-10-09",
-            "days": -3.2
+            "days": -3.4
           }
         ],
         "window_bars": 102,
@@ -494,37 +217,37 @@
         "min_touches": 2
       },
       "chart_facts": {
-        "close": 1601.0,
+        "close": 1603.0,
         "range_60d": {
           "low": 1427.0,
           "high": 1800.0,
-          "position_pct": 46.6,
-          "days_to_low": -2.9,
-          "days_to_high": 3.3
+          "position_pct": 47.2,
+          "days_to_low": -3.0,
+          "days_to_high": 3.4
         },
         "range_20d": {
           "low": 1529.0,
           "high": 1800.0,
-          "position_pct": 26.6,
-          "days_to_low": -1.2,
-          "days_to_high": 3.3
+          "position_pct": 27.3,
+          "days_to_low": -1.3,
+          "days_to_high": 3.4
         },
-        "ma25": 1667.64,
-        "ma75": 1589.55,
-        "ma25_slope_pct": 9.28,
+        "ma25": 1671.0,
+        "ma75": 1589.86,
+        "ma25_slope_pct": 9.71,
         "ma25_slope_days": 25,
         "ma75_slope_pct": null,
         "ma75_slope_days": null,
-        "bb_upper": 1837.8,
-        "bb_lower": 1556.5,
-        "bb_bandwidth": 0.166,
-        "bb_bandwidth_pctile": 68.1,
+        "bb_upper": 1839.5,
+        "bb_lower": 1551.8,
+        "bb_bandwidth": 0.17,
+        "bb_bandwidth_pctile": 70.5,
         "bb_bandwidth_pctile_bars": 83,
-        "vol_today": 2264700,
-        "vol_avg20": 5167255,
-        "vol_ratio": 0.4,
-        "gap_pct": -1.6,
-        "close_streak": -1,
+        "vol_today": 1932600,
+        "vol_avg20": 4661180,
+        "vol_ratio": 0.37,
+        "gap_pct": 0.03,
+        "close_streak": 1,
         "bars_used": 102
       },
       "earnings": {
@@ -553,8 +276,8 @@
       },
       "size_if_entered": {
         "shares": 200,
-        "invest_amount": 320200,
-        "stop_price": 1473,
+        "invest_amount": 320600,
+        "stop_price": 1475,
         "actual_risk_yen": 25600,
         "actual_risk_pct": 1.02,
         "reason": "リスク1.5%基準",
@@ -562,29 +285,29 @@
       },
       "next_earnings": "2027-02-03頃 (推定)",
       "next_earnings_source": "same_quarter_prev_year",
-      "streak": 1,
+      "streak": 2,
       "flags": [],
       "brief": {
-        "pullback": "60日高値から-11.1%／MA25の下(-4.0%)／MA75は+0.7%・上昇基調(MA75の25日前比+4.5%)／RSI 45(下げ止まり圏)／🟢バンド下限近く(%b 0.16)／🎯BB-2σ反発",
-        "turn": "前日比 -1.23%・陽線／RSIは前日47から低下／🎯統計的に売られすぎ（BB-2σ(1556.48)タッチ後反発）",
+        "pullback": "60日高値から-10.9%／MA25の下(-4.1%)／MA75は+0.8%・上昇基調(MA75の25日前比+4.4%)／RSI 45(中立)／🟢バンド下限近く(%b 0.18)／🎯BB-2σ反発",
+        "turn": "前日比 +0.12%・陽線／RSIは前日45から上向き／🎯統計的に売られすぎ（BB-2σ(1551.81)タッチ後反発）",
         "ex_date": "",
-        "volatility": "値動きは大きい方(普段の1日の値幅 約3.8%＝約61円)／ATR14 64.2円(4.0%)／-8%ストップ(1,473円)は普段の値幅の約2.1日ぶん(ストップ幅の変更を提案するものではありません)",
-        "levels": "直近100営業日でどの価格帯が多く売買されたか (日足からの推計)／いまの株価の帯: 全体の11% (均等に散らばった場合は7%)／下でいちばん厚い帯 1,540円〜1,571円 (15%・0.5〜1.0日ぶん下)／上でいちばん厚い帯 1,723円〜1,753円 (5%・2.0〜2.5日ぶん上)／現値〜-8%ストップ(1,473円)の間で売買されたのは全体の46%／高安が集まった価格 上: 1,640円(2回・0.6日ぶん)／高安が集まった価格 下: 1,523円(2回・1.3日ぶん)・1,408円(3回・3.2日ぶん)",
-        "position": "60日のレンジ 1,427円〜1,800円 の下から47%の位置／20日の高値 1,800円(3.3日ぶん上)・安値 1,529円(1.2日ぶん下)／MA25 1,668円・傾き+9.3%(25日前比)／MA75 1,590円／ボリンジャー 1,556円〜1,838円・幅は直近83本の中で下から68%／出来高 226万株 (20日平均の0.4倍)／寄り付きは前日終値比-1.60%",
+        "volatility": "値動きは大きい方(普段の1日の値幅 約3.6%＝約58円)／ATR14 63.2円(4.0%)／-8%ストップ(1,475円)は普段の値幅の約2.2日ぶん(ストップ幅の変更を提案するものではありません)",
+        "levels": "直近100営業日でどの価格帯が多く売買されたか (日足からの推計)／いまの株価の帯: 全体の11% (均等に散らばった場合は7%)／下でいちばん厚い帯 1,545円〜1,574円 (15%・0.5〜1.0日ぶん下)／上でいちばん厚い帯 1,719円〜1,748円 (5%・2.0〜2.5日ぶん上)／現値〜-8%ストップ(1,475円)の間で売買されたのは全体の46%／高安が集まった価格 上: 1,640円(2回・0.6日ぶん)／高安が集まった価格 下: 1,523円(2回・1.4日ぶん)・1,408円(3回・3.4日ぶん)",
+        "position": "60日のレンジ 1,427円〜1,800円 の下から47%の位置／20日の高値 1,800円(3.4日ぶん上)・安値 1,529円(1.3日ぶん下)／MA25 1,671円・傾き+9.7%(25日前比)／MA75 1,590円／ボリンジャー 1,552円〜1,840円・幅は直近83本の中で下から70%／出来高 193万株 (20日平均の0.4倍)／寄り付きは前日終値比+0.03%",
         "demand_supply": "",
         "margin_alert": "",
         "large_holding": "",
         "earnings": "増収増益◎／(売上+124.2%・経常利益+192.0%・純利益+177.5%)",
         "valuation": "PBR 1.16倍",
-        "size": "もし-8%ストップ(1,473円)で買う場合の計算: 200株・約320,200円（最大損失 約25,600円 = 資産の1.0%）",
+        "size": "もし-8%ストップ(1,475円)で買う場合の計算: 200株・約320,600円（最大損失 約25,600円 = 資産の1.0%）",
         "one_liner": "判断材料: 強み2点・注意0点（一次情報で最終判断を）",
         "link": "https://kabutan.jp/stock/?code=8303",
         "gap_risk": "直近100日で、寄り付きが前日の終値から±3%以上離れて始まった日 1回 (上 0・下 1)／いちばん大きい下への飛び -5.7% (11/6)",
-        "sector_move": "この株 -6.9% (11/25→12/2の5営業日)／同じ業種 (銀行業) のほかの50社 (売買の多い800社の中) の真ん中 +3.5%／この株のほうが 10.4 ポイント低い",
+        "sector_move": "この株 -3.2% (11/26→12/3の5営業日)／同じ業種 (銀行業) のほかの50社 (売買の多い800社の中) の真ん中 +6.4%／この株のほうが 9.6 ポイント低い",
         "drop_facts": [
-          "🔎 なぜ下げたか (押しの期間 11/16〜12/2・12 営業日)",
+          "🔎 なぜ下げたか (押しの期間 11/16〜12/3・13 営業日)",
           "  押しの期間に、決算・予想の修正・増資・自己株式の取得の開示はなし",
-          "📉 どう下げたか: 押しの間の 1 日平均の売買代金は、その前の 60 営業日の 1.2 倍 (ふだん並みの商いでの下げ)",
+          "📉 どう下げたか: 押しの間の 1 日平均の売買代金は、その前の 60 営業日の 1.1 倍 (ふだん並みの商いでの下げ)",
           "※ 研究 (米国など: Chan 2003・Barber & Odean 2008 ほか) では、開示の有無や商いの量でその後の動きが違うという報告がありますが、日本株・このアプリでは未検証です。売買の推奨ではありません。"
         ]
       },
@@ -594,8 +317,8 @@
         "threshold_pct": 3.0,
         "up": 0,
         "down": 1,
-        "from": "2026-07-06",
-        "to": "2026-12-02",
+        "from": "2026-07-07",
+        "to": "2026-12-03",
         "excluded_steps": 0,
         "stop_pct": 8.0,
         "max_down_pct": -5.7,
@@ -606,137 +329,137 @@
       "sector_move": {
         "sector": "銀行業",
         "days": 5,
-        "from": "2026-11-25",
-        "to": "2026-12-02",
+        "from": "2026-11-26",
+        "to": "2026-12-03",
         "population": 800,
         "peers": 50,
         "shown": true,
-        "stock_pct": -6.9,
-        "sector_median_pct": 3.5,
-        "diff_pt": -10.4
+        "stock_pct": -3.2,
+        "sector_median_pct": 6.4,
+        "diff_pt": -9.6
       },
       "drop_facts": {
         "high_date": "2026-11-16",
         "from": "2026-11-16",
-        "to": "2026-12-02",
-        "days": 12,
+        "to": "2026-12-03",
+        "days": 13,
         "capped": false,
         "events": [],
         "titles_since": "2026-10-02",
         "titles_cover": true,
-        "turnover_x": 1.2,
+        "turnover_x": 1.14,
         "turnover_word": "ふだん並み",
         "attention": null
       },
-      "text": "【ＳＢＩ新生銀行(8303)】\n📉 押し目: 60日高値から-11.1%／MA25の下(-4.0%)／MA75は+0.7%・上昇基調(MA75の25日前比+4.5%)／RSI 45(下げ止まり圏)／🟢バンド下限近く(%b 0.16)／🎯BB-2σ反発\n⏱ 当日: 前日比 -1.23%・陽線／RSIは前日47から低下／🎯統計的に売られすぎ（BB-2σ(1556.48)タッチ後反発）\n📏 値動き: 値動きは大きい方(普段の1日の値幅 約3.8%＝約61円)／ATR14 64.2円(4.0%)／-8%ストップ(1,473円)は普段の値幅の約2.1日ぶん(ストップ幅の変更を提案するものではありません)\n📐 価格帯: 現値〜損切り(1,473円)の間で売買されたのは全体の46%／下でいちばん厚い帯 1,540円〜1,571円 (15%・0.5〜1.0日ぶん下)／高安が集まった価格 上 1,640円(2回・0.6日ぶん)／高安が集まった価格 下 1,523円(2回・1.3日ぶん)\n📍 いまの位置: 60日のレンジ 1,427円〜1,800円 の下から47%の位置／20日の高値 1,800円(3.3日ぶん上)・安値 1,529円(1.2日ぶん下)／MA25 1,668円・傾き+9.3%(25日前比)／MA75 1,590円／ボリンジャー 1,556円〜1,838円・幅は直近83本の中で下から68%／出来高 226万株 (20日平均の0.4倍)／寄り付きは前日終値比-1.60%\n📊 業績: 増収増益◎／(売上+124.2%・経常利益+192.0%・純利益+177.5%)\n💰 参考: PBR 1.16倍\n📅 次回決算: 2027-02-03頃 (推定)\n🧮 もし-8%ストップ(1,473円)で買う場合の計算: 200株・約320,200円（最大損失 約25,600円 = 資産の1.0%）\n→ 判断材料: 強み2点・注意0点（一次情報で最終判断を）（🆕 今日が初日）\nhttps://kabutan.jp/stock/?code=8303"
+      "text": "【ＳＢＩ新生銀行(8303)】\n📉 押し目: 60日高値から-10.9%／MA25の下(-4.1%)／MA75は+0.8%・上昇基調(MA75の25日前比+4.4%)／RSI 45(中立)／🟢バンド下限近く(%b 0.18)／🎯BB-2σ反発\n⏱ 当日: 前日比 +0.12%・陽線／RSIは前日45から上向き／🎯統計的に売られすぎ（BB-2σ(1551.81)タッチ後反発）\n📏 値動き: 値動きは大きい方(普段の1日の値幅 約3.6%＝約58円)／ATR14 63.2円(4.0%)／-8%ストップ(1,475円)は普段の値幅の約2.2日ぶん(ストップ幅の変更を提案するものではありません)\n📐 価格帯: 現値〜損切り(1,475円)の間で売買されたのは全体の46%／下でいちばん厚い帯 1,545円〜1,574円 (15%・0.5〜1.0日ぶん下)／高安が集まった価格 上 1,640円(2回・0.6日ぶん)／高安が集まった価格 下 1,523円(2回・1.4日ぶん)\n📍 いまの位置: 60日のレンジ 1,427円〜1,800円 の下から47%の位置／20日の高値 1,800円(3.4日ぶん上)・安値 1,529円(1.3日ぶん下)／MA25 1,671円・傾き+9.7%(25日前比)／MA75 1,590円／ボリンジャー 1,552円〜1,840円・幅は直近83本の中で下から70%／出来高 193万株 (20日平均の0.4倍)／寄り付きは前日終値比+0.03%\n📊 業績: 増収増益◎／(売上+124.2%・経常利益+192.0%・純利益+177.5%)\n💰 参考: PBR 1.16倍\n📅 次回決算: 2027-02-03頃 (推定)\n🧮 もし-8%ストップ(1,475円)で買う場合の計算: 200株・約320,600円（最大損失 約25,600円 = 資産の1.0%）\n→ 判断材料: 強み2点・注意0点（一次情報で最終判断を）（🔁2営業日連続）\nhttps://kabutan.jp/stock/?code=8303"
     },
     {
       "code": "96970",
       "ticker": "9697",
       "name": "カプコン",
-      "price": 4361.0,
-      "as_of": "2026-12-02",
+      "price": 4347.0,
+      "as_of": "2026-12-03",
       "pullback": {
-        "drawdown_60d_pct": 8.6,
-        "ma25_dev_pct": 1.2,
-        "ma75_dev_pct": 1.0,
-        "rsi14": 49.53,
-        "bb_pct_b": 0.43,
-        "atr": 168.14,
-        "vol_ratio": 0.83,
+        "drawdown_60d_pct": 8.8,
+        "ma25_dev_pct": 0.9,
+        "ma75_dev_pct": 0.6,
+        "rsi14": 48.98,
+        "bb_pct_b": 0.34,
+        "atr": 168.43,
+        "vol_ratio": 0.52,
         "signals": [],
         "signal_details": []
       },
       "turn_facts": {
-        "chg_1d_pct": 0.3,
-        "bullish_bar": true,
+        "chg_1d_pct": -0.32,
+        "bullish_bar": false,
         "above_prev_high": false,
-        "rsi_rising": true,
-        "rsi_prev": 49.04,
-        "ma75_slope_pct": 5.82,
+        "rsi_rising": false,
+        "rsi_prev": 49.53,
+        "ma75_slope_pct": 5.51,
         "ma75_slope_days": 25
       },
       "ex_date": {
         "record_date": "2027-03-31",
         "last_buy_date": "2027-03-29",
         "ex_date": "2027-03-30",
-        "business_days_to_ex": 79,
+        "business_days_to_ex": 78,
         "kind": "期末"
       },
       "demand_supply": {},
       "margin_alert": null,
       "large_holdings": [],
       "volatility": {
-        "atr14": 168.14,
-        "atr_pct": 3.86,
-        "normal_range_pct": 3.86,
-        "normal_range_yen": 169,
+        "atr14": 168.43,
+        "atr_pct": 3.87,
+        "normal_range_pct": 3.8,
+        "normal_range_yen": 165,
         "range_window": 20,
         "bars_used": 20,
         "stop_8pct_in_normal_days": 2.1
       },
       "volume_profile": {
         "window_bars": 100,
-        "window_from": "2026-07-06",
-        "window_to": "2026-12-02",
-        "bin_yen": 84.2,
+        "window_from": "2026-07-07",
+        "window_to": "2026-12-03",
+        "bin_yen": 82.6,
         "bin_days": 0.5,
         "method": "daily_hl_uniform_approx",
         "top_band": {
-          "lo": 4277,
-          "hi": 4361,
-          "share_pct": 18.7,
+          "lo": 4264,
+          "hi": 4347,
+          "share_pct": 17.6,
           "days_lo": -0.5,
           "days_hi": 0.0
         },
         "bands_top3": [
           {
-            "lo": 4277,
-            "hi": 4361,
-            "share_pct": 18.7,
+            "lo": 4264,
+            "hi": 4347,
+            "share_pct": 17.6,
             "days_lo": -0.5,
             "days_hi": 0.0
           },
           {
-            "lo": 4361,
-            "hi": 4445,
-            "share_pct": 15.6,
+            "lo": 4347,
+            "hi": 4430,
+            "share_pct": 17.0,
             "days_lo": 0.0,
             "days_hi": 0.5
           },
           {
-            "lo": 4193,
-            "hi": 4277,
-            "share_pct": 10.1,
-            "days_lo": -1.0,
-            "days_hi": -0.5
+            "lo": 4430,
+            "hi": 4512,
+            "share_pct": 9.9,
+            "days_lo": 0.5,
+            "days_hi": 1.0
           }
         ],
         "heaviest_below": {
-          "lo": 4277,
-          "hi": 4361,
-          "share_pct": 18.7,
+          "lo": 4264,
+          "hi": 4347,
+          "share_pct": 17.6,
           "days_lo": -0.5,
           "days_hi": 0.0
         },
         "heaviest_above": {
-          "lo": 4445,
-          "hi": 4529,
-          "share_pct": 8.6,
+          "lo": 4430,
+          "hi": 4512,
+          "share_pct": 9.9,
           "days_lo": 0.5,
           "days_hi": 1.0
         },
         "current_band": {
-          "lo": 4361,
-          "hi": 4445,
-          "share_pct": 15.6,
+          "lo": 4347,
+          "hi": 4430,
+          "share_pct": 17.0,
           "days_lo": 0.0,
           "days_hi": 0.5
         },
-        "current_band_share_pct": 15.6,
-        "even_share_pct": 5.6,
+        "current_band_share_pct": 17.0,
+        "even_share_pct": 5.3,
         "flat": false,
-        "share_stop_to_close_pct": 42.5,
+        "share_stop_to_close_pct": 40.1,
         "stop_inside_top_band": false
       },
       "swing_levels": {
@@ -745,7 +468,7 @@
             "price": 4748,
             "touches": 2,
             "last_date": "2026-11-19",
-            "days": 2.3
+            "days": 2.4
           }
         ],
         "below": [
@@ -753,7 +476,7 @@
             "price": 4180,
             "touches": 2,
             "last_date": "2026-10-08",
-            "days": -1.1
+            "days": -1.0
           }
         ],
         "window_bars": 102,
@@ -761,37 +484,37 @@
         "min_touches": 2
       },
       "chart_facts": {
-        "close": 4361.0,
+        "close": 4347.0,
         "range_60d": {
           "low": 3698.0,
           "high": 4769.0,
-          "position_pct": 61.9,
+          "position_pct": 60.6,
           "days_to_low": -3.9,
-          "days_to_high": 2.4
+          "days_to_high": 2.6
         },
         "range_20d": {
-          "low": 3923.0,
+          "low": 4118.0,
           "high": 4769.0,
-          "position_pct": 51.8,
-          "days_to_low": -2.6,
-          "days_to_high": 2.4
+          "position_pct": 35.2,
+          "days_to_low": -1.4,
+          "days_to_high": 2.6
         },
-        "ma25": 4310.88,
-        "ma75": 4319.25,
-        "ma25_slope_pct": -2.5,
+        "ma25": 4309.56,
+        "ma75": 4321.92,
+        "ma25_slope_pct": -2.56,
         "ma25_slope_days": 25,
         "ma75_slope_pct": null,
         "ma75_slope_days": null,
-        "bb_upper": 4669.4,
-        "bb_lower": 4128.3,
-        "bb_bandwidth": 0.123,
-        "bb_bandwidth_pctile": 44.0,
+        "bb_upper": 4626.5,
+        "bb_lower": 4203.4,
+        "bb_bandwidth": 0.096,
+        "bb_bandwidth_pctile": 42.8,
         "bb_bandwidth_pctile_bars": 83,
-        "vol_today": 2299100,
-        "vol_avg20": 2679895,
-        "vol_ratio": 0.83,
-        "gap_pct": -1.61,
-        "close_streak": 1,
+        "vol_today": 1396700,
+        "vol_avg20": 2516695,
+        "vol_ratio": 0.52,
+        "gap_pct": 1.54,
+        "close_streak": -1,
         "bars_used": 102
       },
       "earnings": {
@@ -810,9 +533,9 @@
         "np_prev": 27514000000.0
       },
       "valuation": {
-        "per": 31.45,
-        "pbr": 6.82,
-        "dividend_yield": 1.05,
+        "per": 31.35,
+        "pbr": 6.8,
+        "dividend_yield": 1.06,
         "per_basis": "FEPS",
         "split_factor": 1.0,
         "bps_split_factor": 1.0,
@@ -821,36 +544,36 @@
       },
       "size_if_entered": {
         "shares": 100,
-        "invest_amount": 436100,
-        "stop_price": 4012,
-        "actual_risk_yen": 34900,
-        "actual_risk_pct": 1.4,
+        "invest_amount": 434700,
+        "stop_price": 3999,
+        "actual_risk_yen": 34800,
+        "actual_risk_pct": 1.39,
         "reason": "リスク1.5%基準",
         "viable": true
       },
       "next_earnings": "2027-01-26頃 (推定)",
       "next_earnings_source": "same_quarter_prev_year",
-      "streak": 1,
+      "streak": 2,
       "flags": [],
       "brief": {
-        "pullback": "60日高値から-8.6%／MA25すぐ上(+1.2%)／MA75は+1.0%・上昇基調(MA75の25日前比+5.8%)／RSI 50(中立)",
-        "turn": "前日比 +0.30%・陽線／RSIは前日49から上向き",
+        "pullback": "60日高値から-8.8%／MA25すぐ上(+0.9%)／MA75は+0.6%・上昇基調(MA75の25日前比+5.5%)／RSI 49(中立)",
+        "turn": "前日比 -0.32%・陰線／RSIは前日50から低下",
         "ex_date": "",
-        "volatility": "値動きは大きい方(普段の1日の値幅 約3.9%＝約169円)／ATR14 168.1円(3.9%)／-8%ストップ(4,012円)は普段の値幅の約2.1日ぶん(ストップ幅の変更を提案するものではありません)",
-        "levels": "直近100営業日でどの価格帯が多く売買されたか (日足からの推計)／いまの株価の帯: 全体の16% (均等に散らばった場合は6%)／下でいちばん厚い帯 4,277円〜4,361円 (19%・0.0〜0.5日ぶん下)／上でいちばん厚い帯 4,445円〜4,529円 (9%・0.5〜1.0日ぶん上)／現値〜-8%ストップ(4,012円)の間で売買されたのは全体の42%／高安が集まった価格 上: 4,748円(2回・2.3日ぶん)／高安が集まった価格 下: 4,180円(2回・1.1日ぶん)",
-        "position": "60日のレンジ 3,698円〜4,769円 の下から62%の位置／20日の高値 4,769円(2.4日ぶん上)・安値 3,923円(2.6日ぶん下)／MA25 4,311円・傾き-2.5%(25日前比)／MA75 4,319円／ボリンジャー 4,128円〜4,669円・幅は直近83本の中で下から44%／出来高 230万株 (20日平均の0.8倍)／寄り付きは前日終値比-1.61%",
+        "volatility": "値動きは大きい方(普段の1日の値幅 約3.8%＝約165円)／ATR14 168.4円(3.9%)／-8%ストップ(3,999円)は普段の値幅の約2.1日ぶん(ストップ幅の変更を提案するものではありません)",
+        "levels": "直近100営業日でどの価格帯が多く売買されたか (日足からの推計)／いまの株価の帯: 全体の17% (均等に散らばった場合は5%)／下でいちばん厚い帯 4,264円〜4,347円 (18%・0.0〜0.5日ぶん下)／上でいちばん厚い帯 4,430円〜4,512円 (10%・0.5〜1.0日ぶん上)／現値〜-8%ストップ(3,999円)の間で売買されたのは全体の40%／高安が集まった価格 上: 4,748円(2回・2.4日ぶん)／高安が集まった価格 下: 4,180円(2回・1.0日ぶん)",
+        "position": "60日のレンジ 3,698円〜4,769円 の下から61%の位置／20日の高値 4,769円(2.6日ぶん上)・安値 4,118円(1.4日ぶん下)／MA25 4,310円・傾き-2.6%(25日前比)／MA75 4,322円／ボリンジャー 4,203円〜4,626円・幅は直近83本の中で下から43%／出来高 140万株 (20日平均の0.5倍)／寄り付きは前日終値比+1.54%",
         "demand_supply": "",
         "margin_alert": "",
         "large_holding": "",
         "earnings": "増収増益◎／(売上+49.0%・営業利益+54.5%・純利益+56.6%)／🆙会社予想を上方修正／通期予想への進捗率 73%(2Q・目安50%を上回る)",
-        "valuation": "予想PER 31.4倍／PBR 6.82倍／予想配当利回り 1.05%",
-        "size": "もし-8%ストップ(4,012円)で買う場合の計算: 100株・約436,100円（最大損失 約34,900円 = 資産の1.4%）",
+        "valuation": "予想PER 31.4倍／PBR 6.80倍／予想配当利回り 1.06%",
+        "size": "もし-8%ストップ(3,999円)で買う場合の計算: 100株・約434,700円（最大損失 約34,800円 = 資産の1.4%）",
         "one_liner": "判断材料: 強み3点・注意0点（一次情報で最終判断を）",
         "link": "https://kabutan.jp/stock/?code=9697",
         "gap_risk": "直近100日で、寄り付きが前日の終値から±3%以上離れて始まった日 9回 (上 6・下 3)／いちばん大きい下への飛び -10.0% (10/28・決算発表の直後)／-8%の逆指値を寄り付きで飛び越す大きさです。逆指値は、寄り付きでその値段より下に始まると、寄り付きの値段で約定します",
-        "sector_move": "この株 -2.4% (11/25→12/2の5営業日)／同じ業種 (情報･通信業) のほかの84社 (売買の多い800社の中) の真ん中 +0.2%／この株のほうが 2.6 ポイント低い",
+        "sector_move": "この株 -2.6% (11/26→12/3の5営業日)／同じ業種 (情報･通信業) のほかの82社 (売買の多い800社の中) の真ん中 +0.8%／この株のほうが 3.4 ポイント低い",
         "drop_facts": [
-          "🔎 なぜ下げたか (押しの期間 11/19〜12/2・9 営業日)",
+          "🔎 なぜ下げたか (押しの期間 11/19〜12/3・10 営業日)",
           "  押しの期間に、決算・予想の修正・増資・自己株式の取得の開示はなし",
           "📉 どう下げたか: 押しの間の 1 日平均の売買代金は、その前の 60 営業日の 0.8 倍 (ふだん並みの商いでの下げ)",
           "※ 研究 (米国など: Chan 2003・Barber & Odean 2008 ほか) では、開示の有無や商いの量でその後の動きが違うという報告がありますが、日本株・このアプリでは未検証です。売買の推奨ではありません。"
@@ -862,8 +585,8 @@
         "threshold_pct": 3.0,
         "up": 6,
         "down": 3,
-        "from": "2026-07-06",
-        "to": "2026-12-02",
+        "from": "2026-07-07",
+        "to": "2026-12-03",
         "excluded_steps": 0,
         "stop_pct": 8.0,
         "max_down_pct": -10.0,
@@ -874,137 +597,391 @@
       "sector_move": {
         "sector": "情報･通信業",
         "days": 5,
-        "from": "2026-11-25",
-        "to": "2026-12-02",
+        "from": "2026-11-26",
+        "to": "2026-12-03",
         "population": 800,
-        "peers": 84,
+        "peers": 82,
         "shown": true,
-        "stock_pct": -2.4,
-        "sector_median_pct": 0.2,
-        "diff_pt": -2.6
+        "stock_pct": -2.6,
+        "sector_median_pct": 0.8,
+        "diff_pt": -3.4
       },
       "drop_facts": {
         "high_date": "2026-11-19",
         "from": "2026-11-19",
-        "to": "2026-12-02",
-        "days": 9,
+        "to": "2026-12-03",
+        "days": 10,
         "capped": false,
         "events": [],
         "titles_since": "2026-10-02",
         "titles_cover": true,
-        "turnover_x": 0.85,
+        "turnover_x": 0.81,
         "turnover_word": "ふだん並み",
         "attention": null
       },
-      "text": "【カプコン(9697)】\n📉 押し目: 60日高値から-8.6%／MA25すぐ上(+1.2%)／MA75は+1.0%・上昇基調(MA75の25日前比+5.8%)／RSI 50(中立)\n⏱ 当日: 前日比 +0.30%・陽線／RSIは前日49から上向き\n📏 値動き: 値動きは大きい方(普段の1日の値幅 約3.9%＝約169円)／ATR14 168.1円(3.9%)／-8%ストップ(4,012円)は普段の値幅の約2.1日ぶん(ストップ幅の変更を提案するものではありません)\n📐 価格帯: 現値〜損切り(4,012円)の間で売買されたのは全体の42%／下でいちばん厚い帯 4,277円〜4,361円 (19%・0.0〜0.5日ぶん下)／高安が集まった価格 上 4,748円(2回・2.3日ぶん)／高安が集まった価格 下 4,180円(2回・1.1日ぶん)\n📍 いまの位置: 60日のレンジ 3,698円〜4,769円 の下から62%の位置／20日の高値 4,769円(2.4日ぶん上)・安値 3,923円(2.6日ぶん下)／MA25 4,311円・傾き-2.5%(25日前比)／MA75 4,319円／ボリンジャー 4,128円〜4,669円・幅は直近83本の中で下から44%／出来高 230万株 (20日平均の0.8倍)／寄り付きは前日終値比-1.61%\n📊 業績: 増収増益◎／(売上+49.0%・営業利益+54.5%・純利益+56.6%)／🆙会社予想を上方修正／通期予想への進捗率 73%(2Q・目安50%を上回る)\n💰 参考: 予想PER 31.4倍／PBR 6.82倍／予想配当利回り 1.05%\n📅 次回決算: 2027-01-26頃 (推定)\n🧮 もし-8%ストップ(4,012円)で買う場合の計算: 100株・約436,100円（最大損失 約34,900円 = 資産の1.4%）\n→ 判断材料: 強み3点・注意0点（一次情報で最終判断を）（🆕 今日が初日）\nhttps://kabutan.jp/stock/?code=9697"
+      "text": "【カプコン(9697)】\n📉 押し目: 60日高値から-8.8%／MA25すぐ上(+0.9%)／MA75は+0.6%・上昇基調(MA75の25日前比+5.5%)／RSI 49(中立)\n⏱ 当日: 前日比 -0.32%・陰線／RSIは前日50から低下\n📏 値動き: 値動きは大きい方(普段の1日の値幅 約3.8%＝約165円)／ATR14 168.4円(3.9%)／-8%ストップ(3,999円)は普段の値幅の約2.1日ぶん(ストップ幅の変更を提案するものではありません)\n📐 価格帯: 現値〜損切り(3,999円)の間で売買されたのは全体の40%／下でいちばん厚い帯 4,264円〜4,347円 (18%・0.0〜0.5日ぶん下)／高安が集まった価格 上 4,748円(2回・2.4日ぶん)／高安が集まった価格 下 4,180円(2回・1.0日ぶん)\n📍 いまの位置: 60日のレンジ 3,698円〜4,769円 の下から61%の位置／20日の高値 4,769円(2.6日ぶん上)・安値 4,118円(1.4日ぶん下)／MA25 4,310円・傾き-2.6%(25日前比)／MA75 4,322円／ボリンジャー 4,203円〜4,626円・幅は直近83本の中で下から43%／出来高 140万株 (20日平均の0.5倍)／寄り付きは前日終値比+1.54%\n📊 業績: 増収増益◎／(売上+49.0%・営業利益+54.5%・純利益+56.6%)／🆙会社予想を上方修正／通期予想への進捗率 73%(2Q・目安50%を上回る)\n💰 参考: 予想PER 31.4倍／PBR 6.80倍／予想配当利回り 1.06%\n📅 次回決算: 2027-01-26頃 (推定)\n🧮 もし-8%ストップ(3,999円)で買う場合の計算: 100株・約434,700円（最大損失 約34,800円 = 資産の1.4%）\n→ 判断材料: 強み3点・注意0点（一次情報で最終判断を）（🔁2営業日連続）\nhttps://kabutan.jp/stock/?code=9697"
+    },
+    {
+      "code": "75320",
+      "ticker": "7532",
+      "name": "パン・パシフィック・インターナショナルホールディングス",
+      "price": 794.0,
+      "as_of": "2026-12-03",
+      "pullback": {
+        "drawdown_60d_pct": 8.8,
+        "ma25_dev_pct": 0.1,
+        "ma75_dev_pct": 3.1,
+        "rsi14": 49.92,
+        "bb_pct_b": 0.39,
+        "atr": 27.37,
+        "vol_ratio": 0.66,
+        "signals": [],
+        "signal_details": []
+      },
+      "turn_facts": {
+        "chg_1d_pct": -1.05,
+        "bullish_bar": false,
+        "above_prev_high": false,
+        "rsi_rising": false,
+        "rsi_prev": 51.98,
+        "ma75_slope_pct": -4.04,
+        "ma75_slope_days": 25
+      },
+      "ex_date": {
+        "record_date": "2026-12-31",
+        "last_buy_date": "2026-12-29",
+        "ex_date": "2026-12-30",
+        "business_days_to_ex": 19,
+        "kind": "中間"
+      },
+      "demand_supply": {},
+      "margin_alert": null,
+      "large_holdings": [],
+      "volatility": {
+        "atr14": 27.37,
+        "atr_pct": 3.45,
+        "normal_range_pct": 3.15,
+        "normal_range_yen": 25,
+        "range_window": 20,
+        "bars_used": 20,
+        "stop_8pct_in_normal_days": 2.5
+      },
+      "volume_profile": {
+        "window_bars": 100,
+        "window_from": "2026-07-07",
+        "window_to": "2026-12-03",
+        "bin_yen": 12.5,
+        "bin_days": 0.5,
+        "method": "daily_hl_uniform_approx",
+        "top_band": {
+          "lo": 731,
+          "hi": 744,
+          "share_pct": 8.8,
+          "days_lo": -2.5,
+          "days_hi": -2.0
+        },
+        "bands_top3": [
+          {
+            "lo": 731,
+            "hi": 744,
+            "share_pct": 8.8,
+            "days_lo": -2.5,
+            "days_hi": -2.0
+          },
+          {
+            "lo": 769,
+            "hi": 781,
+            "share_pct": 7.0,
+            "days_lo": -1.0,
+            "days_hi": -0.5
+          },
+          {
+            "lo": 706,
+            "hi": 719,
+            "share_pct": 6.9,
+            "days_lo": -3.5,
+            "days_hi": -3.0
+          }
+        ],
+        "heaviest_below": {
+          "lo": 731,
+          "hi": 744,
+          "share_pct": 8.8,
+          "days_lo": -2.5,
+          "days_hi": -2.0
+        },
+        "heaviest_above": {
+          "lo": 807,
+          "hi": 819,
+          "share_pct": 6.9,
+          "days_lo": 0.5,
+          "days_hi": 1.0
+        },
+        "current_band": {
+          "lo": 794,
+          "hi": 807,
+          "share_pct": 4.2,
+          "days_lo": 0.0,
+          "days_hi": 0.5
+        },
+        "current_band_share_pct": 4.2,
+        "even_share_pct": 3.8,
+        "flat": false,
+        "share_stop_to_close_pct": 31.2,
+        "stop_inside_top_band": false
+      },
+      "swing_levels": {
+        "above": [],
+        "below": [],
+        "window_bars": 102,
+        "fractal_k": 7,
+        "min_touches": 2
+      },
+      "chart_facts": {
+        "close": 794.0,
+        "range_60d": {
+          "low": 673.1,
+          "high": 870.7,
+          "position_pct": 61.2,
+          "days_to_low": -4.8,
+          "days_to_high": 3.1
+        },
+        "range_20d": {
+          "low": 746.8,
+          "high": 870.7,
+          "position_pct": 38.1,
+          "days_to_low": -1.9,
+          "days_to_high": 3.1
+        },
+        "ma25": 792.82,
+        "ma75": 770.37,
+        "ma25_slope_pct": 10.61,
+        "ma25_slope_days": 25,
+        "ma75_slope_pct": null,
+        "ma75_slope_days": null,
+        "bb_upper": 866.8,
+        "bb_lower": 746.9,
+        "bb_bandwidth": 0.149,
+        "bb_bandwidth_pctile": 52.4,
+        "bb_bandwidth_pctile_bars": 83,
+        "vol_today": 9463900,
+        "vol_avg20": 14066490,
+        "vol_ratio": 0.66,
+        "gap_pct": -0.3,
+        "close_streak": -1,
+        "bars_used": 102
+      },
+      "earnings": {
+        "sales_yoy_pct": 13.3,
+        "op_yoy_pct": 6.7,
+        "np_yoy_pct": -3.0,
+        "eps_yoy_pct": -4.0,
+        "fc_revision_flag": "upward",
+        "progress_rate_op_pct": 24.6,
+        "disclosure_date": "2026-11-12",
+        "profit_metric": "営業利益",
+        "period_type": "1Q",
+        "op_actual": 44109000000.0,
+        "op_prev": 41348000000.0,
+        "np_actual": 27630000000.0,
+        "np_prev": 28477000000.0
+      },
+      "valuation": {
+        "per": 21.69,
+        "pbr": 3.37,
+        "dividend_yield": 1.26,
+        "per_basis": "FEPS",
+        "split_factor": 1.0,
+        "bps_split_factor": 1.0,
+        "dividend_basis": "FDivAnn",
+        "flags": []
+      },
+      "size_if_entered": {
+        "shares": 500,
+        "invest_amount": 397000,
+        "stop_price": 730,
+        "actual_risk_yen": 32000,
+        "actual_risk_pct": 1.28,
+        "reason": "リスク1.5%基準",
+        "viable": true
+      },
+      "next_earnings": "2027-02-11頃 (推定)",
+      "next_earnings_source": "same_quarter_prev_year",
+      "streak": 1,
+      "flags": [],
+      "brief": {
+        "pullback": "60日高値から-8.8%／MA25すぐ上(+0.1%)／MA75は+3.1%・⚠️MA75は下向き(25日前比-4.0%)／RSI 50(中立)",
+        "turn": "前日比 -1.05%・陰線／RSIは前日52から低下",
+        "ex_date": "",
+        "volatility": "値動きは大きい方(普段の1日の値幅 約3.1%＝約25円)／ATR14 27.4円(3.5%)／-8%ストップ(730円)は普段の値幅の約2.5日ぶん(ストップ幅の変更を提案するものではありません)",
+        "levels": "直近100営業日でどの価格帯が多く売買されたか (日足からの推計)／いまの株価の帯: 全体の4% (均等に散らばった場合は4%)／下でいちばん厚い帯 731円〜744円 (9%・2.0〜2.5日ぶん下)／上でいちばん厚い帯 807円〜819円 (7%・0.5〜1.0日ぶん上)／現値〜-8%ストップ(730円)の間で売買されたのは全体の31%",
+        "position": "60日のレンジ 673円〜871円 の下から61%の位置／20日の高値 871円(3.1日ぶん上)・安値 747円(1.9日ぶん下)／MA25 793円・傾き+10.6%(25日前比)／MA75 770円／ボリンジャー 747円〜867円・幅は直近83本の中で下から52%／出来高 946万株 (20日平均の0.7倍)／寄り付きは前日終値比-0.30%",
+        "demand_supply": "",
+        "margin_alert": "",
+        "large_holding": "",
+        "earnings": "増収増益◎／(売上+13.3%・営業利益+6.7%・純利益-3.0%)／🆙会社予想を上方修正／通期予想への進捗率 25%(1Q・目安25%どおり)",
+        "valuation": "予想PER 21.7倍／PBR 3.37倍／予想配当利回り 1.26%",
+        "size": "もし-8%ストップ(730円)で買う場合の計算: 500株・約397,000円（最大損失 約32,000円 = 資産の1.3%）",
+        "one_liner": "判断材料: 強み2点・注意0点（一次情報で最終判断を）",
+        "link": "https://kabutan.jp/stock/?code=7532",
+        "gap_risk": "直近100日で、寄り付きが前日の終値から±3%以上離れて始まった日 4回 (上 1・下 3)／いちばん大きい下への飛び -9.5% (8/19・決算発表の直後)／-8%の逆指値を寄り付きで飛び越す大きさです。逆指値は、寄り付きでその値段より下に始まると、寄り付きの値段で約定します",
+        "sector_move": "この株 -6.1% (11/26→12/3の5営業日)／同じ業種 (小売業) のほかの57社 (売買の多い800社の中) の真ん中 -2.1%／この株のほうが 4.0 ポイント低い",
+        "drop_facts": [
+          "🔎 なぜ下げたか (押しの期間 11/25〜12/3・7 営業日)",
+          "  押しの期間に、決算・予想の修正・増資・自己株式の取得の開示はなし",
+          "📉 どう下げたか: 押しの間の 1 日平均の売買代金は、その前の 60 営業日の 0.8 倍 (ふだん並みの商いでの下げ)",
+          "※ 研究 (米国など: Chan 2003・Barber & Odean 2008 ほか) では、開示の有無や商いの量でその後の動きが違うという報告がありますが、日本株・このアプリでは未検証です。売買の推奨ではありません。"
+        ]
+      },
+      "label": "候補(要人間深掘り・エッジ未検証)",
+      "gap_risk": {
+        "gaps": 100,
+        "threshold_pct": 3.0,
+        "up": 1,
+        "down": 3,
+        "from": "2026-07-07",
+        "to": "2026-12-03",
+        "excluded_steps": 0,
+        "stop_pct": 8.0,
+        "max_down_pct": -9.5,
+        "max_down_date": "2026-08-19",
+        "max_down_note": "earnings",
+        "beyond_stop": true
+      },
+      "sector_move": {
+        "sector": "小売業",
+        "days": 5,
+        "from": "2026-11-26",
+        "to": "2026-12-03",
+        "population": 800,
+        "peers": 57,
+        "shown": true,
+        "stock_pct": -6.1,
+        "sector_median_pct": -2.1,
+        "diff_pt": -4.0
+      },
+      "drop_facts": {
+        "high_date": "2026-11-25",
+        "from": "2026-11-25",
+        "to": "2026-12-03",
+        "days": 7,
+        "capped": false,
+        "events": [],
+        "titles_since": "2026-10-02",
+        "titles_cover": true,
+        "turnover_x": 0.82,
+        "turnover_word": "ふだん並み",
+        "attention": null
+      },
+      "text": "【パン・パシフィック・インターナショナルホールディングス(7532)】\n📉 押し目: 60日高値から-8.8%／MA25すぐ上(+0.1%)／MA75は+3.1%・⚠️MA75は下向き(25日前比-4.0%)／RSI 50(中立)\n⏱ 当日: 前日比 -1.05%・陰線／RSIは前日52から低下\n📏 値動き: 値動きは大きい方(普段の1日の値幅 約3.1%＝約25円)／ATR14 27.4円(3.5%)／-8%ストップ(730円)は普段の値幅の約2.5日ぶん(ストップ幅の変更を提案するものではありません)\n📐 価格帯: 現値〜損切り(730円)の間で売買されたのは全体の31%／下でいちばん厚い帯 731円〜744円 (9%・2.0〜2.5日ぶん下)\n📍 いまの位置: 60日のレンジ 673円〜871円 の下から61%の位置／20日の高値 871円(3.1日ぶん上)・安値 747円(1.9日ぶん下)／MA25 793円・傾き+10.6%(25日前比)／MA75 770円／ボリンジャー 747円〜867円・幅は直近83本の中で下から52%／出来高 946万株 (20日平均の0.7倍)／寄り付きは前日終値比-0.30%\n📊 業績: 増収増益◎／(売上+13.3%・営業利益+6.7%・純利益-3.0%)／🆙会社予想を上方修正／通期予想への進捗率 25%(1Q・目安25%どおり)\n💰 参考: 予想PER 21.7倍／PBR 3.37倍／予想配当利回り 1.26%\n📅 次回決算: 2027-02-11頃 (推定)\n🧮 もし-8%ストップ(730円)で買う場合の計算: 500株・約397,000円（最大損失 約32,000円 = 資産の1.3%）\n→ 判断材料: 強み2点・注意0点（一次情報で最終判断を）（🆕 今日が初日）\nhttps://kabutan.jp/stock/?code=7532"
     },
     {
       "code": "30920",
       "ticker": "3092",
       "name": "ＺＯＺＯ",
-      "price": 1179.5,
-      "as_of": "2026-12-02",
+      "price": 1165.5,
+      "as_of": "2026-12-03",
       "pullback": {
-        "drawdown_60d_pct": 8.5,
-        "ma25_dev_pct": -0.5,
-        "ma75_dev_pct": 1.7,
-        "rsi14": 48.04,
-        "bb_pct_b": 0.42,
-        "atr": 33.5,
-        "vol_ratio": 0.83,
+        "drawdown_60d_pct": 9.6,
+        "ma25_dev_pct": -1.5,
+        "ma75_dev_pct": 0.5,
+        "rsi14": 45.74,
+        "bb_pct_b": 0.29,
+        "atr": 34.18,
+        "vol_ratio": 0.98,
         "signals": [],
         "signal_details": []
       },
       "turn_facts": {
-        "chg_1d_pct": -0.34,
-        "bullish_bar": true,
+        "chg_1d_pct": -1.19,
+        "bullish_bar": false,
         "above_prev_high": false,
         "rsi_rising": false,
-        "rsi_prev": 48.69,
-        "ma75_slope_pct": 0.61,
+        "rsi_prev": 48.04,
+        "ma75_slope_pct": 0.58,
         "ma75_slope_days": 25
       },
       "ex_date": {
         "record_date": "2027-03-31",
         "last_buy_date": "2027-03-29",
         "ex_date": "2027-03-30",
-        "business_days_to_ex": 79,
+        "business_days_to_ex": 78,
         "kind": "期末"
       },
       "demand_supply": {},
       "margin_alert": null,
       "large_holdings": [],
       "volatility": {
-        "atr14": 33.5,
-        "atr_pct": 2.84,
-        "normal_range_pct": 2.76,
-        "normal_range_yen": 33,
+        "atr14": 34.18,
+        "atr_pct": 2.93,
+        "normal_range_pct": 2.78,
+        "normal_range_yen": 32,
         "range_window": 20,
         "bars_used": 20,
         "stop_8pct_in_normal_days": 2.9
       },
       "volume_profile": {
         "window_bars": 100,
-        "window_from": "2026-07-06",
-        "window_to": "2026-12-02",
-        "bin_yen": 16.3,
+        "window_from": "2026-07-07",
+        "window_to": "2026-12-03",
+        "bin_yen": 16.2,
         "bin_days": 0.5,
         "method": "daily_hl_uniform_approx",
         "top_band": {
-          "lo": 1147,
-          "hi": 1163,
-          "share_pct": 19.2,
-          "days_lo": -1.0,
-          "days_hi": -0.5
+          "lo": 1149,
+          "hi": 1166,
+          "share_pct": 18.3,
+          "days_lo": -0.5,
+          "days_hi": 0.0
         },
         "bands_top3": [
           {
-            "lo": 1147,
-            "hi": 1163,
-            "share_pct": 19.2,
+            "lo": 1149,
+            "hi": 1166,
+            "share_pct": 18.3,
+            "days_lo": -0.5,
+            "days_hi": 0.0
+          },
+          {
+            "lo": 1133,
+            "hi": 1149,
+            "share_pct": 16.3,
             "days_lo": -1.0,
             "days_hi": -0.5
           },
           {
-            "lo": 1131,
-            "hi": 1147,
-            "share_pct": 15.7,
-            "days_lo": -1.5,
-            "days_hi": -1.0
-          },
-          {
-            "lo": 1163,
-            "hi": 1180,
-            "share_pct": 13.8,
-            "days_lo": -0.5,
-            "days_hi": 0.0
+            "lo": 1166,
+            "hi": 1182,
+            "share_pct": 13.3,
+            "days_lo": 0.0,
+            "days_hi": 0.5
           }
         ],
         "heaviest_below": {
-          "lo": 1147,
-          "hi": 1163,
-          "share_pct": 19.2,
-          "days_lo": -1.0,
-          "days_hi": -0.5
+          "lo": 1149,
+          "hi": 1166,
+          "share_pct": 18.3,
+          "days_lo": -0.5,
+          "days_hi": 0.0
         },
         "heaviest_above": {
-          "lo": 1196,
-          "hi": 1212,
-          "share_pct": 9.6,
+          "lo": 1182,
+          "hi": 1198,
+          "share_pct": 10.6,
           "days_lo": 0.5,
           "days_hi": 1.0
         },
         "current_band": {
-          "lo": 1180,
-          "hi": 1196,
-          "share_pct": 10.4,
+          "lo": 1166,
+          "hi": 1182,
+          "share_pct": 13.3,
           "days_lo": 0.0,
           "days_hi": 0.5
         },
-        "current_band_share_pct": 10.4,
+        "current_band_share_pct": 13.3,
         "even_share_pct": 6.7,
         "flat": false,
-        "share_stop_to_close_pct": 67.2,
+        "share_stop_to_close_pct": 56.7,
         "stop_inside_top_band": false
       },
       "swing_levels": {
@@ -1014,7 +991,7 @@
             "price": 1093,
             "touches": 5,
             "last_date": "2026-11-02",
-            "days": -2.7
+            "days": -2.2
           }
         ],
         "window_bars": 102,
@@ -1022,37 +999,37 @@
         "min_touches": 2
       },
       "chart_facts": {
-        "close": 1179.5,
+        "close": 1165.5,
         "range_60d": {
           "low": 1060.5,
           "high": 1289.5,
-          "position_pct": 52.0,
-          "days_to_low": -3.7,
-          "days_to_high": 3.4
+          "position_pct": 45.9,
+          "days_to_low": -3.2,
+          "days_to_high": 3.8
         },
         "range_20d": {
           "low": 1137.0,
           "high": 1262.5,
-          "position_pct": 33.9,
-          "days_to_low": -1.3,
-          "days_to_high": 2.5
+          "position_pct": 22.7,
+          "days_to_low": -0.9,
+          "days_to_high": 3.0
         },
-        "ma25": 1184.94,
-        "ma75": 1159.33,
-        "ma25_slope_pct": 2.27,
+        "ma25": 1183.54,
+        "ma75": 1159.47,
+        "ma25_slope_pct": 1.95,
         "ma25_slope_days": 25,
         "ma75_slope_pct": null,
         "ma75_slope_days": null,
-        "bb_upper": 1249.3,
-        "bb_lower": 1129.0,
-        "bb_bandwidth": 0.101,
-        "bb_bandwidth_pctile": 60.8,
+        "bb_upper": 1248.0,
+        "bb_lower": 1132.2,
+        "bb_bandwidth": 0.097,
+        "bb_bandwidth_pctile": 51.2,
         "bb_bandwidth_pctile_bars": 83,
-        "vol_today": 2553000,
-        "vol_avg20": 2933770,
-        "vol_ratio": 0.83,
-        "gap_pct": -1.56,
-        "close_streak": -4,
+        "vol_today": 2860800,
+        "vol_avg20": 2870120,
+        "vol_ratio": 0.98,
+        "gap_pct": 0.72,
+        "close_streak": -5,
         "bars_used": 102
       },
       "earnings": {
@@ -1071,9 +1048,9 @@
         "np_prev": 21006000000.0
       },
       "valuation": {
-        "per": 20.99,
-        "pbr": 9.77,
-        "dividend_yield": 3.39,
+        "per": 20.74,
+        "pbr": 9.65,
+        "dividend_yield": 3.43,
         "per_basis": "FEPS",
         "split_factor": 1.0,
         "bps_split_factor": 1.0,
@@ -1081,37 +1058,37 @@
         "flags": []
       },
       "size_if_entered": {
-        "shares": 300,
-        "invest_amount": 353850,
-        "stop_price": 1085,
-        "actual_risk_yen": 28350,
-        "actual_risk_pct": 1.13,
+        "shares": 400,
+        "invest_amount": 466200,
+        "stop_price": 1072,
+        "actual_risk_yen": 37400,
+        "actual_risk_pct": 1.5,
         "reason": "リスク1.5%基準",
         "viable": true
       },
       "next_earnings": "2027-02-11頃 (推定)",
       "next_earnings_source": "same_quarter_prev_year",
-      "streak": 1,
+      "streak": 2,
       "flags": [],
       "brief": {
-        "pullback": "60日高値から-8.5%／MA25をわずかに下回る(-0.5%)／MA75は+1.7%・上昇基調(MA75の25日前比+0.6%)／RSI 48(中立)",
-        "turn": "前日比 -0.34%・陽線／RSIは前日49から低下",
+        "pullback": "60日高値から-9.6%／MA25をわずかに下回る(-1.5%)／MA75は+0.5%・上昇基調(MA75の25日前比+0.6%)／RSI 46(中立)",
+        "turn": "前日比 -1.19%・陰線／RSIは前日48から低下",
         "ex_date": "",
-        "volatility": "値動きは大きい方(普段の1日の値幅 約2.8%＝約33円)／ATR14 33.5円(2.8%)／-8%ストップ(1,085円)は普段の値幅の約2.9日ぶん(ストップ幅の変更を提案するものではありません)",
-        "levels": "直近100営業日でどの価格帯が多く売買されたか (日足からの推計)／いまの株価の帯: 全体の10% (均等に散らばった場合は7%)／下でいちばん厚い帯 1,147円〜1,163円 (19%・0.5〜1.0日ぶん下)／上でいちばん厚い帯 1,196円〜1,212円 (10%・0.5〜1.0日ぶん上)／現値〜-8%ストップ(1,085円)の間で売買されたのは全体の67%／高安が集まった価格 下: 1,093円(5回・2.7日ぶん)",
-        "position": "60日のレンジ 1,060円〜1,290円 の下から52%の位置／20日の高値 1,262円(2.5日ぶん上)・安値 1,137円(1.3日ぶん下)／MA25 1,185円・傾き+2.3%(25日前比)／MA75 1,159円／ボリンジャー 1,129円〜1,249円・幅は直近83本の中で下から61%／出来高 255万株 (20日平均の0.8倍)／寄り付きは前日終値比-1.56%・4日続落",
+        "volatility": "値動きは大きい方(普段の1日の値幅 約2.8%＝約32円)／ATR14 34.2円(2.9%)／-8%ストップ(1,072円)は普段の値幅の約2.9日ぶん(ストップ幅の変更を提案するものではありません)",
+        "levels": "直近100営業日でどの価格帯が多く売買されたか (日足からの推計)／いまの株価の帯: 全体の13% (均等に散らばった場合は7%)／下でいちばん厚い帯 1,149円〜1,166円 (18%・0.0〜0.5日ぶん下)／上でいちばん厚い帯 1,182円〜1,198円 (11%・0.5〜1.0日ぶん上)／現値〜-8%ストップ(1,072円)の間で売買されたのは全体の57%／高安が集まった価格 下: 1,093円(5回・2.2日ぶん)",
+        "position": "60日のレンジ 1,060円〜1,290円 の下から46%の位置／20日の高値 1,262円(3.0日ぶん上)・安値 1,137円(0.9日ぶん下)／MA25 1,184円・傾き+1.9%(25日前比)／MA75 1,159円／ボリンジャー 1,132円〜1,248円・幅は直近83本の中で下から51%／出来高 286万株 (20日平均の1.0倍)／寄り付きは前日終値比+0.72%・5日続落",
         "demand_supply": "",
         "margin_alert": "",
         "large_holding": "",
         "earnings": "増収増益◎／(売上+5.1%・営業利益+5.6%・純利益+3.5%)／🆙会社予想を上方修正／通期予想への進捗率 44%(2Q・目安50%どおり)",
-        "valuation": "予想PER 21.0倍／PBR 9.77倍／予想配当利回り 3.39%",
-        "size": "もし-8%ストップ(1,085円)で買う場合の計算: 300株・約353,850円（最大損失 約28,350円 = 資産の1.1%）",
+        "valuation": "予想PER 20.7倍／PBR 9.65倍／予想配当利回り 3.43%",
+        "size": "もし-8%ストップ(1,072円)で買う場合の計算: 400株・約466,200円（最大損失 約37,400円 = 資産の1.5%）",
         "one_liner": "判断材料: 強み1点・注意0点（一次情報で最終判断を）",
         "link": "https://kabutan.jp/stock/?code=3092",
         "gap_risk": "直近100日で、寄り付きが前日の終値から±3%以上離れて始まった日 1回 (上 0・下 1)／いちばん大きい下への飛び -4.6% (7/31・決算発表の直後)",
-        "sector_move": "この株 -4.0% (11/25→12/2の5営業日)／同じ業種 (小売業) のほかの56社 (売買の多い800社の中) の真ん中 -1.4%／この株のほうが 2.6 ポイント低い",
+        "sector_move": "この株 -6.4% (11/26→12/3の5営業日)／同じ業種 (小売業) のほかの57社 (売買の多い800社の中) の真ん中 -2.1%／この株のほうが 4.3 ポイント低い",
         "drop_facts": [
-          "🔎 なぜ下げたか (押しの期間 11/4〜12/2・20 営業日・60 日高値は 10/23 で、直近 20 営業日だけ見ています)",
+          "🔎 なぜ下げたか (押しの期間 11/5〜12/3・20 営業日・60 日高値は 10/23 で、直近 20 営業日だけ見ています)",
           "  押しの期間に、決算・予想の修正・増資・自己株式の取得の開示はなし",
           "📉 どう下げたか: 押しの間の 1 日平均の売買代金は、その前の 60 営業日の 1.0 倍 (ふだん並みの商いでの下げ)",
           "※ 研究 (米国など: Chan 2003・Barber & Odean 2008 ほか) では、開示の有無や商いの量でその後の動きが違うという報告がありますが、日本株・このアプリでは未検証です。売買の推奨ではありません。"
@@ -1123,8 +1100,8 @@
         "threshold_pct": 3.0,
         "up": 0,
         "down": 1,
-        "from": "2026-07-06",
-        "to": "2026-12-02",
+        "from": "2026-07-07",
+        "to": "2026-12-03",
         "excluded_steps": 0,
         "stop_pct": 8.0,
         "max_down_pct": -4.6,
@@ -1135,170 +1112,153 @@
       "sector_move": {
         "sector": "小売業",
         "days": 5,
-        "from": "2026-11-25",
-        "to": "2026-12-02",
+        "from": "2026-11-26",
+        "to": "2026-12-03",
         "population": 800,
-        "peers": 56,
+        "peers": 57,
         "shown": true,
-        "stock_pct": -4.0,
-        "sector_median_pct": -1.4,
-        "diff_pt": -2.6
+        "stock_pct": -6.4,
+        "sector_median_pct": -2.1,
+        "diff_pt": -4.3
       },
       "drop_facts": {
         "high_date": "2026-10-23",
-        "from": "2026-11-04",
-        "to": "2026-12-02",
+        "from": "2026-11-05",
+        "to": "2026-12-03",
         "days": 20,
         "capped": true,
         "events": [],
         "titles_since": "2026-10-02",
         "titles_cover": true,
-        "turnover_x": 1.04,
+        "turnover_x": 1.02,
         "turnover_word": "ふだん並み",
         "attention": null
       },
-      "text": "【ＺＯＺＯ(3092)】\n📉 押し目: 60日高値から-8.5%／MA25をわずかに下回る(-0.5%)／MA75は+1.7%・上昇基調(MA75の25日前比+0.6%)／RSI 48(中立)\n⏱ 当日: 前日比 -0.34%・陽線／RSIは前日49から低下\n📏 値動き: 値動きは大きい方(普段の1日の値幅 約2.8%＝約33円)／ATR14 33.5円(2.8%)／-8%ストップ(1,085円)は普段の値幅の約2.9日ぶん(ストップ幅の変更を提案するものではありません)\n📐 価格帯: 現値〜損切り(1,085円)の間で売買されたのは全体の67%／下でいちばん厚い帯 1,147円〜1,163円 (19%・0.5〜1.0日ぶん下)／高安が集まった価格 下 1,093円(5回・2.7日ぶん)\n📍 いまの位置: 60日のレンジ 1,060円〜1,290円 の下から52%の位置／20日の高値 1,262円(2.5日ぶん上)・安値 1,137円(1.3日ぶん下)／MA25 1,185円・傾き+2.3%(25日前比)／MA75 1,159円／ボリンジャー 1,129円〜1,249円・幅は直近83本の中で下から61%／出来高 255万株 (20日平均の0.8倍)／寄り付きは前日終値比-1.56%・4日続落\n📊 業績: 増収増益◎／(売上+5.1%・営業利益+5.6%・純利益+3.5%)／🆙会社予想を上方修正／通期予想への進捗率 44%(2Q・目安50%どおり)\n💰 参考: 予想PER 21.0倍／PBR 9.77倍／予想配当利回り 3.39%\n📅 次回決算: 2027-02-11頃 (推定)\n🧮 もし-8%ストップ(1,085円)で買う場合の計算: 300株・約353,850円（最大損失 約28,350円 = 資産の1.1%）\n→ 判断材料: 強み1点・注意0点（一次情報で最終判断を）（🆕 今日が初日）\nhttps://kabutan.jp/stock/?code=3092"
+      "text": "【ＺＯＺＯ(3092)】\n📉 押し目: 60日高値から-9.6%／MA25をわずかに下回る(-1.5%)／MA75は+0.5%・上昇基調(MA75の25日前比+0.6%)／RSI 46(中立)\n⏱ 当日: 前日比 -1.19%・陰線／RSIは前日48から低下\n📏 値動き: 値動きは大きい方(普段の1日の値幅 約2.8%＝約32円)／ATR14 34.2円(2.9%)／-8%ストップ(1,072円)は普段の値幅の約2.9日ぶん(ストップ幅の変更を提案するものではありません)\n📐 価格帯: 現値〜損切り(1,072円)の間で売買されたのは全体の57%／下でいちばん厚い帯 1,149円〜1,166円 (18%・0.0〜0.5日ぶん下)／高安が集まった価格 下 1,093円(5回・2.2日ぶん)\n📍 いまの位置: 60日のレンジ 1,060円〜1,290円 の下から46%の位置／20日の高値 1,262円(3.0日ぶん上)・安値 1,137円(0.9日ぶん下)／MA25 1,184円・傾き+1.9%(25日前比)／MA75 1,159円／ボリンジャー 1,132円〜1,248円・幅は直近83本の中で下から51%／出来高 286万株 (20日平均の1.0倍)／寄り付きは前日終値比+0.72%・5日続落\n📊 業績: 増収増益◎／(売上+5.1%・営業利益+5.6%・純利益+3.5%)／🆙会社予想を上方修正／通期予想への進捗率 44%(2Q・目安50%どおり)\n💰 参考: 予想PER 20.7倍／PBR 9.65倍／予想配当利回り 3.43%\n📅 次回決算: 2027-02-11頃 (推定)\n🧮 もし-8%ストップ(1,072円)で買う場合の計算: 400株・約466,200円（最大損失 約37,400円 = 資産の1.5%）\n→ 判断材料: 強み1点・注意0点（一次情報で最終判断を）（🔁2営業日連続）\nhttps://kabutan.jp/stock/?code=3092"
     },
     {
-      "code": "24920",
-      "ticker": "2492",
-      "name": "インフォマート",
-      "price": 730.0,
-      "as_of": "2026-12-02",
+      "code": "82270",
+      "ticker": "8227",
+      "name": "しまむら",
+      "price": 3388.0,
+      "as_of": "2026-12-03",
       "pullback": {
-        "drawdown_60d_pct": 13.6,
-        "ma25_dev_pct": -2.4,
-        "ma75_dev_pct": 3.0,
-        "rsi14": 47.22,
-        "bb_pct_b": 0.42,
-        "atr": 39.64,
-        "vol_ratio": 1.79,
+        "drawdown_60d_pct": 8.4,
+        "ma25_dev_pct": -2.3,
+        "ma75_dev_pct": 1.3,
+        "rsi14": 44.59,
+        "bb_pct_b": 0.21,
+        "atr": 92.86,
+        "vol_ratio": 0.98,
         "signals": [],
         "signal_details": []
       },
       "turn_facts": {
-        "chg_1d_pct": -7.24,
+        "chg_1d_pct": -2.31,
         "bullish_bar": false,
         "above_prev_high": false,
         "rsi_rising": false,
-        "rsi_prev": 57.54,
-        "ma75_slope_pct": 11.83,
+        "rsi_prev": 50.38,
+        "ma75_slope_pct": 0.81,
         "ma75_slope_days": 25
       },
       "ex_date": {
-        "record_date": "2026-12-31",
-        "last_buy_date": "2026-12-29",
-        "ex_date": "2026-12-30",
-        "business_days_to_ex": 20,
+        "record_date": "2027-02-26",
+        "last_buy_date": "2027-02-24",
+        "ex_date": "2027-02-25",
+        "business_days_to_ex": 56,
         "kind": "期末"
       },
       "demand_supply": {},
       "margin_alert": null,
-      "large_holdings": [
-        {
-          "docID": "S100ZBSA",
-          "filer": "野村證券株式会社",
-          "kind": "変更",
-          "special": true,
-          "submitted": "2026-11-06",
-          "obligation_date": "2026-10-30",
-          "ratio": 0.0519,
-          "prev_ratio": 0.0559,
-          "purpose": "証券業務に係る商品在庫、及び累積投資業務の運営目的として保有している。"
-        },
-        {
-          "docID": "S100Z7JC",
-          "filer": "Oasis Management Company Ltd.",
-          "kind": "変更",
-          "special": false,
-          "submitted": "2026-10-15",
-          "obligation_date": "2026-10-07",
-          "ratio": 0.247,
-          "prev_ratio": 0.2361,
-          "purpose": "提出者は、発行者の中長期的な企業価値に関連すると考える成長戦略、AI及びデータの…"
-        }
-      ],
+      "large_holdings": [],
       "volatility": {
-        "atr14": 39.64,
-        "atr_pct": 5.43,
-        "normal_range_pct": 4.75,
-        "normal_range_yen": 35,
+        "atr14": 92.86,
+        "atr_pct": 2.74,
+        "normal_range_pct": 2.59,
+        "normal_range_yen": 88,
         "range_window": 20,
         "bars_used": 20,
-        "stop_8pct_in_normal_days": 1.7
+        "stop_8pct_in_normal_days": 3.1
       },
       "volume_profile": {
         "window_bars": 100,
-        "window_from": "2026-07-06",
-        "window_to": "2026-12-02",
-        "bin_yen": 17.3,
+        "window_from": "2026-07-07",
+        "window_to": "2026-12-03",
+        "bin_yen": 43.9,
         "bin_days": 0.5,
         "method": "daily_hl_uniform_approx",
         "top_band": {
-          "lo": 713,
-          "hi": 730,
-          "share_pct": 13.1,
+          "lo": 3344,
+          "hi": 3388,
+          "share_pct": 19.6,
           "days_lo": -0.5,
           "days_hi": 0.0
         },
         "bands_top3": [
           {
-            "lo": 713,
-            "hi": 730,
-            "share_pct": 13.1,
+            "lo": 3344,
+            "hi": 3388,
+            "share_pct": 19.6,
             "days_lo": -0.5,
             "days_hi": 0.0
           },
           {
-            "lo": 695,
-            "hi": 713,
-            "share_pct": 10.7,
+            "lo": 3300,
+            "hi": 3344,
+            "share_pct": 17.1,
             "days_lo": -1.0,
             "days_hi": -0.5
           },
           {
-            "lo": 591,
-            "hi": 609,
-            "share_pct": 7.6,
-            "days_lo": -4.0,
-            "days_hi": -3.5
+            "lo": 3213,
+            "hi": 3256,
+            "share_pct": 11.9,
+            "days_lo": -2.0,
+            "days_hi": -1.5
           }
         ],
         "heaviest_below": {
-          "lo": 713,
-          "hi": 730,
-          "share_pct": 13.1,
+          "lo": 3344,
+          "hi": 3388,
+          "share_pct": 19.6,
           "days_lo": -0.5,
           "days_hi": 0.0
         },
         "heaviest_above": {
-          "lo": 747,
-          "hi": 765,
-          "share_pct": 5.3,
+          "lo": 3432,
+          "hi": 3476,
+          "share_pct": 6.3,
           "days_lo": 0.5,
           "days_hi": 1.0
         },
         "current_band": {
-          "lo": 730,
-          "hi": 747,
-          "share_pct": 7.3,
+          "lo": 3388,
+          "hi": 3432,
+          "share_pct": 11.1,
           "days_lo": 0.0,
           "days_hi": 0.5
         },
-        "current_band_share_pct": 7.3,
-        "even_share_pct": 4.3,
+        "current_band_share_pct": 11.1,
+        "even_share_pct": 7.1,
         "flat": false,
-        "share_stop_to_close_pct": 28.1,
+        "share_stop_to_close_pct": 67.7,
         "stop_inside_top_band": false
       },
       "swing_levels": {
         "above": [],
         "below": [
           {
-            "price": 683,
+            "price": 3271,
             "touches": 3,
-            "last_date": "2026-11-20",
-            "days": -1.4
+            "last_date": "2026-10-29",
+            "days": -1.3
+          },
+          {
+            "price": 3140,
+            "touches": 2,
+            "last_date": "2026-09-29",
+            "days": -2.8
           }
         ],
         "window_bars": 102,
@@ -1306,58 +1266,58 @@
         "min_touches": 2
       },
       "chart_facts": {
-        "close": 730.0,
+        "close": 3388.0,
         "range_60d": {
-          "low": 612.0,
-          "high": 845.0,
-          "position_pct": 50.6,
-          "days_to_low": -3.4,
-          "days_to_high": 3.3
+          "low": 3137.0,
+          "high": 3699.0,
+          "position_pct": 44.7,
+          "days_to_low": -2.9,
+          "days_to_high": 3.5
         },
         "range_20d": {
-          "low": 662.0,
-          "high": 845.0,
-          "position_pct": 37.2,
-          "days_to_low": -2.0,
-          "days_to_high": 3.3
+          "low": 3334.0,
+          "high": 3699.0,
+          "position_pct": 14.8,
+          "days_to_low": -0.6,
+          "days_to_high": 3.5
         },
-        "ma25": 748.08,
-        "ma75": 709.05,
-        "ma25_slope_pct": 1.62,
+        "ma25": 3468.76,
+        "ma75": 3345.88,
+        "ma25_slope_pct": 5.75,
         "ma25_slope_days": 25,
         "ma75_slope_pct": null,
         "ma75_slope_days": null,
-        "bb_upper": 810.6,
-        "bb_lower": 671.4,
-        "bb_bandwidth": 0.188,
-        "bb_bandwidth_pctile": 59.6,
+        "bb_upper": 3700.1,
+        "bb_lower": 3307.2,
+        "bb_bandwidth": 0.112,
+        "bb_bandwidth_pctile": 86.1,
         "bb_bandwidth_pctile_bars": 83,
-        "vol_today": 2849400,
-        "vol_avg20": 1624300,
-        "vol_ratio": 1.79,
-        "gap_pct": -2.8,
-        "close_streak": -2,
+        "vol_today": 727800,
+        "vol_avg20": 746890,
+        "vol_ratio": 0.98,
+        "gap_pct": -0.2,
+        "close_streak": -1,
         "bars_used": 102
       },
       "earnings": {
-        "sales_yoy_pct": 10.5,
-        "op_yoy_pct": 41.0,
-        "np_yoy_pct": 31.4,
-        "eps_yoy_pct": 15.5,
-        "fc_revision_flag": "upward",
-        "progress_rate_op_pct": 67.9,
-        "disclosure_date": "2026-10-30",
+        "sales_yoy_pct": 4.0,
+        "op_yoy_pct": 5.3,
+        "np_yoy_pct": 5.6,
+        "eps_yoy_pct": -62.6,
+        "fc_revision_flag": "downward",
+        "progress_rate_op_pct": 49.6,
+        "disclosure_date": "2026-09-28",
         "profit_metric": "営業利益",
-        "period_type": "3Q",
-        "op_actual": 3393000000.0,
-        "op_prev": 2407000000.0,
-        "np_actual": 1973000000.0,
-        "np_prev": 1501000000.0
+        "period_type": "2Q",
+        "op_actual": 33129000000.0,
+        "op_prev": 31461000000.0,
+        "np_actual": 24191000000.0,
+        "np_prev": 22901000000.0
       },
       "valuation": {
-        "per": 61.24,
-        "pbr": 13.61,
-        "dividend_yield": 0.9,
+        "per": 14.86,
+        "pbr": 1.44,
+        "dividend_yield": 2.36,
         "per_basis": "FEPS",
         "split_factor": 1.0,
         "bps_split_factor": 1.0,
@@ -1365,37 +1325,39 @@
         "flags": []
       },
       "size_if_entered": {
-        "shares": 600,
-        "invest_amount": 438000,
-        "stop_price": 672,
-        "actual_risk_yen": 34800,
-        "actual_risk_pct": 1.39,
+        "shares": 100,
+        "invest_amount": 338800,
+        "stop_price": 3117,
+        "actual_risk_yen": 27100,
+        "actual_risk_pct": 1.08,
         "reason": "リスク1.5%基準",
         "viable": true
       },
-      "next_earnings": "2027-02-12頃 (推定)",
+      "next_earnings": "2026-12-21頃 (推定)",
       "next_earnings_source": "same_quarter_prev_year",
       "streak": 1,
-      "flags": [],
+      "flags": [
+        "⚠️"
+      ],
       "brief": {
-        "pullback": "60日高値から-13.6%／MA25をわずかに下回る(-2.4%)／MA75は+3.0%・上昇基調(MA75の25日前比+11.8%)／RSI 47(中立)",
-        "turn": "前日比 -7.24%・陰線／RSIは前日58から低下",
+        "pullback": "60日高値から-8.4%／MA25をわずかに下回る(-2.3%)／MA75は+1.3%・上昇基調(MA75の25日前比+0.8%)／RSI 45(下げ止まり圏)",
+        "turn": "前日比 -2.31%・陰線／RSIは前日50から低下",
         "ex_date": "",
-        "volatility": "値動きはかなり大きい(普段の1日の値幅 約4.8%＝約35円)／ATR14 39.6円(5.4%)／-8%ストップ(672円)は普段の値幅の約1.7日ぶん。普段の値動きだけでも数日で到達しうる距離です(ストップ幅の変更を提案するものではありません)",
-        "levels": "直近100営業日でどの価格帯が多く売買されたか (日足からの推計)／いまの株価の帯: 全体の7% (均等に散らばった場合は4%)／下でいちばん厚い帯 713円〜730円 (13%・0.0〜0.5日ぶん下)／上でいちばん厚い帯 747円〜765円 (5%・0.5〜1.0日ぶん上)／現値〜-8%ストップ(672円)の間で売買されたのは全体の28%／高安が集まった価格 下: 683円(3回・1.4日ぶん)",
-        "position": "60日のレンジ 612円〜845円 の下から51%の位置／20日の高値 845円(3.3日ぶん上)・安値 662円(2.0日ぶん下)／MA25 748円・傾き+1.6%(25日前比)／MA75 709円／ボリンジャー 671円〜811円・幅は直近83本の中で下から60%／出来高 285万株 (20日平均の1.8倍)／寄り付きは前日終値比-2.80%・2日続落",
+        "volatility": "値動きは大きい方(普段の1日の値幅 約2.6%＝約88円)／ATR14 92.9円(2.7%)／-8%ストップ(3,117円)は普段の値幅の約3.1日ぶん(ストップ幅の変更を提案するものではありません)",
+        "levels": "直近100営業日でどの価格帯が多く売買されたか (日足からの推計)／いまの株価の帯: 全体の11% (均等に散らばった場合は7%)／下でいちばん厚い帯 3,344円〜3,388円 (20%・0.0〜0.5日ぶん下)／上でいちばん厚い帯 3,432円〜3,476円 (6%・0.5〜1.0日ぶん上)／現値〜-8%ストップ(3,117円)の間で売買されたのは全体の68%／高安が集まった価格 下: 3,271円(3回・1.3日ぶん)・3,140円(2回・2.8日ぶん)",
+        "position": "60日のレンジ 3,137円〜3,699円 の下から45%の位置／20日の高値 3,699円(3.5日ぶん上)・安値 3,334円(0.6日ぶん下)／MA25 3,469円・傾き+5.8%(25日前比)／MA75 3,346円／ボリンジャー 3,307円〜3,700円・幅は直近83本の中で下から86%（広がっている側）／出来高 73万株 (20日平均の1.0倍)／寄り付きは前日終値比-0.20%",
         "demand_supply": "",
         "margin_alert": "",
-        "large_holding": "野村證券株式会社 保有割合 5.59%→5.19%（特例 (金融機関の特例報告)・変更の報告・10/30 時点・11/6 提出） 保有目的: 証券業務に係る商品在庫、及び累積投資業務の運営目的として保有している。／Oasis Management Company Ltd. 保有割合 23.61%→24.70%（変更の報告・10/7 時点・10/15 提出） 保有目的: 提出者は、発行者の中長期的な企業価値に関連すると考える成長戦略、AI及びデータの…",
-        "earnings": "増収増益◎／(売上+10.5%・営業利益+41.0%・純利益+31.4%)／🆙会社予想を上方修正／通期予想への進捗率 68%(3Q・目安75%どおり)",
-        "valuation": "予想PER 61.2倍／PBR 13.61倍／予想配当利回り 0.90%",
-        "size": "もし-8%ストップ(672円)で買う場合の計算: 600株・約438,000円（最大損失 約34,800円 = 資産の1.4%）",
-        "one_liner": "判断材料: 強み3点・注意0点（一次情報で最終判断を）",
-        "link": "https://kabutan.jp/stock/?code=2492",
-        "gap_risk": "直近100日で、寄り付きが前日の終値から±3%以上離れて始まった日 10回 (上 9・下 1)／いちばん大きい下への飛び -3.9% (11/6)",
-        "sector_move": "この株 -1.5% (11/25→12/2の5営業日)／同じ業種 (サービス業) のほかの40社 (売買の多い800社の中) の真ん中 +0.6%／この株のほうが 2.1 ポイント低い",
+        "large_holding": "",
+        "earnings": "増収増益◎／(売上+4.0%・営業利益+5.3%・純利益+5.6%)／⚠️会社予想を下方修正／通期予想への進捗率 50%(2Q・目安50%どおり)",
+        "valuation": "予想PER 14.9倍／PBR 1.44倍／予想配当利回り 2.36%",
+        "size": "もし-8%ストップ(3,117円)で買う場合の計算: 100株・約338,800円（最大損失 約27,100円 = 資産の1.1%）",
+        "one_liner": "判断材料: 強み0点・注意1点（一次情報で最終判断を）",
+        "link": "https://kabutan.jp/stock/?code=8227",
+        "gap_risk": "直近100日で、寄り付きが前日の終値から±3%以上離れて始まった日 1回 (上 0・下 1)／いちばん大きい下への飛び -3.2% (7/31)",
+        "sector_move": "この株 -4.3% (11/26→12/3の5営業日)／同じ業種 (小売業) のほかの57社 (売買の多い800社の中) の真ん中 -2.1%／この株のほうが 2.2 ポイント低い",
         "drop_facts": [
-          "🔎 なぜ下げたか (押しの期間 12/1〜12/2・2 営業日)",
+          "🔎 なぜ下げたか (押しの期間 11/17〜12/3・12 営業日)",
           "  押しの期間に、決算・予想の修正・増資・自己株式の取得の開示はなし",
           "📉 どう下げたか: 押しの間の 1 日平均の売買代金は、その前の 60 営業日の 1.1 倍 (ふだん並みの商いでの下げ)",
           "※ 研究 (米国など: Chan 2003・Barber & Odean 2008 ほか) では、開示の有無や商いの量でその後の動きが違うという報告がありますが、日本株・このアプリでは未検証です。売買の推奨ではありません。"
@@ -1405,49 +1367,942 @@
       "gap_risk": {
         "gaps": 100,
         "threshold_pct": 3.0,
-        "up": 9,
+        "up": 0,
         "down": 1,
-        "from": "2026-07-06",
-        "to": "2026-12-02",
+        "from": "2026-07-07",
+        "to": "2026-12-03",
         "excluded_steps": 0,
         "stop_pct": 8.0,
-        "max_down_pct": -3.9,
-        "max_down_date": "2026-11-06",
+        "max_down_pct": -3.2,
+        "max_down_date": "2026-07-31",
+        "max_down_note": null,
+        "beyond_stop": false
+      },
+      "sector_move": {
+        "sector": "小売業",
+        "days": 5,
+        "from": "2026-11-26",
+        "to": "2026-12-03",
+        "population": 800,
+        "peers": 57,
+        "shown": true,
+        "stock_pct": -4.3,
+        "sector_median_pct": -2.1,
+        "diff_pt": -2.2
+      },
+      "drop_facts": {
+        "high_date": "2026-11-17",
+        "from": "2026-11-17",
+        "to": "2026-12-03",
+        "days": 12,
+        "capped": false,
+        "events": [],
+        "titles_since": "2026-10-02",
+        "titles_cover": true,
+        "turnover_x": 1.08,
+        "turnover_word": "ふだん並み",
+        "attention": null
+      },
+      "text": "【しまむら(8227)】\n📉 押し目: 60日高値から-8.4%／MA25をわずかに下回る(-2.3%)／MA75は+1.3%・上昇基調(MA75の25日前比+0.8%)／RSI 45(下げ止まり圏)\n⏱ 当日: 前日比 -2.31%・陰線／RSIは前日50から低下\n📏 値動き: 値動きは大きい方(普段の1日の値幅 約2.6%＝約88円)／ATR14 92.9円(2.7%)／-8%ストップ(3,117円)は普段の値幅の約3.1日ぶん(ストップ幅の変更を提案するものではありません)\n📐 価格帯: 現値〜損切り(3,117円)の間で売買されたのは全体の68%／下でいちばん厚い帯 3,344円〜3,388円 (20%・0.0〜0.5日ぶん下)／高安が集まった価格 下 3,271円(3回・1.3日ぶん)\n📍 いまの位置: 60日のレンジ 3,137円〜3,699円 の下から45%の位置／20日の高値 3,699円(3.5日ぶん上)・安値 3,334円(0.6日ぶん下)／MA25 3,469円・傾き+5.8%(25日前比)／MA75 3,346円／ボリンジャー 3,307円〜3,700円・幅は直近83本の中で下から86%（広がっている側）／出来高 73万株 (20日平均の1.0倍)／寄り付きは前日終値比-0.20%\n📊 業績: 増収増益◎／(売上+4.0%・営業利益+5.3%・純利益+5.6%)／⚠️会社予想を下方修正／通期予想への進捗率 50%(2Q・目安50%どおり)\n💰 参考: 予想PER 14.9倍／PBR 1.44倍／予想配当利回り 2.36%\n📅 次回決算: 2026-12-21頃 (推定)\n🧮 もし-8%ストップ(3,117円)で買う場合の計算: 100株・約338,800円（最大損失 約27,100円 = 資産の1.1%）\n→ 判断材料: 強み0点・注意1点（一次情報で最終判断を）（🆕 今日が初日）\nhttps://kabutan.jp/stock/?code=8227"
+    },
+    {
+      "code": "60980",
+      "ticker": "6098",
+      "name": "リクルートホールディングス",
+      "price": 17280.0,
+      "as_of": "2026-12-03",
+      "pullback": {
+        "drawdown_60d_pct": 11.7,
+        "ma25_dev_pct": -2.0,
+        "ma75_dev_pct": 0.1,
+        "rsi14": 48.13,
+        "bb_pct_b": 0.42,
+        "atr": 779.29,
+        "vol_ratio": 0.95,
+        "signals": [],
+        "signal_details": []
+      },
+      "turn_facts": {
+        "chg_1d_pct": -3.25,
+        "bullish_bar": false,
+        "above_prev_high": false,
+        "rsi_rising": false,
+        "rsi_prev": 52.81,
+        "ma75_slope_pct": 10.11,
+        "ma75_slope_days": 25
+      },
+      "ex_date": {
+        "record_date": "2027-03-31",
+        "last_buy_date": "2027-03-29",
+        "ex_date": "2027-03-30",
+        "business_days_to_ex": 78,
+        "kind": "期末"
+      },
+      "demand_supply": {},
+      "margin_alert": null,
+      "large_holdings": [
+        {
+          "docID": "S100ZIHR",
+          "filer": "キャピタル・リサーチ・アンド・マネージメント・カンパニー",
+          "kind": "変更",
+          "special": true,
+          "submitted": "2026-11-20",
+          "obligation_date": "2026-11-13",
+          "ratio": 0.0398,
+          "prev_ratio": 0.053,
+          "purpose": "顧客である日本国外の投資信託のための純投資"
+        }
+      ],
+      "volatility": {
+        "atr14": 779.29,
+        "atr_pct": 4.51,
+        "normal_range_pct": 3.76,
+        "normal_range_yen": 649,
+        "range_window": 20,
+        "bars_used": 20,
+        "stop_8pct_in_normal_days": 2.1
+      },
+      "volume_profile": {
+        "window_bars": 100,
+        "window_from": "2026-07-07",
+        "window_to": "2026-12-03",
+        "bin_yen": 324.9,
+        "bin_days": 0.5,
+        "method": "daily_hl_uniform_approx",
+        "top_band": {
+          "lo": 16630,
+          "hi": 16955,
+          "share_pct": 11.0,
+          "days_lo": -1.0,
+          "days_hi": -0.5
+        },
+        "bands_top3": [
+          {
+            "lo": 16630,
+            "hi": 16955,
+            "share_pct": 11.0,
+            "days_lo": -1.0,
+            "days_hi": -0.5
+          },
+          {
+            "lo": 17280,
+            "hi": 17605,
+            "share_pct": 9.9,
+            "days_lo": 0.0,
+            "days_hi": 0.5
+          },
+          {
+            "lo": 16305,
+            "hi": 16630,
+            "share_pct": 9.6,
+            "days_lo": -1.5,
+            "days_hi": -1.0
+          }
+        ],
+        "heaviest_below": {
+          "lo": 16630,
+          "hi": 16955,
+          "share_pct": 11.0,
+          "days_lo": -1.0,
+          "days_hi": -0.5
+        },
+        "heaviest_above": {
+          "lo": 17605,
+          "hi": 17930,
+          "share_pct": 7.9,
+          "days_lo": 0.5,
+          "days_hi": 1.0
+        },
+        "current_band": {
+          "lo": 17280,
+          "hi": 17605,
+          "share_pct": 9.9,
+          "days_lo": 0.0,
+          "days_hi": 0.5
+        },
+        "current_band_share_pct": 9.9,
+        "even_share_pct": 5.0,
+        "flat": false,
+        "share_stop_to_close_pct": 36.8,
+        "stop_inside_top_band": false
+      },
+      "swing_levels": {
+        "above": [
+          {
+            "price": 17771,
+            "touches": 4,
+            "last_date": "2026-11-17",
+            "days": 0.8
+          }
+        ],
+        "below": [
+          {
+            "price": 15378,
+            "touches": 2,
+            "last_date": "2026-09-09",
+            "days": -2.9
+          }
+        ],
+        "window_bars": 102,
+        "fractal_k": 7,
+        "min_touches": 2
+      },
+      "chart_facts": {
+        "close": 17280.0,
+        "range_60d": {
+          "low": 15225.0,
+          "high": 19560.0,
+          "position_pct": 47.4,
+          "days_to_low": -3.2,
+          "days_to_high": 3.5
+        },
+        "range_20d": {
+          "low": 16435.0,
+          "high": 18735.0,
+          "position_pct": 36.7,
+          "days_to_low": -1.3,
+          "days_to_high": 2.2
+        },
+        "ma25": 17628.8,
+        "ma75": 17260.4,
+        "ma25_slope_pct": -0.21,
+        "ma25_slope_days": 25,
+        "ma75_slope_pct": null,
+        "ma75_slope_days": null,
+        "bb_upper": 18266.2,
+        "bb_lower": 16564.8,
+        "bb_bandwidth": 0.098,
+        "bb_bandwidth_pctile": 7.8,
+        "bb_bandwidth_pctile_bars": 83,
+        "vol_today": 4814300,
+        "vol_avg20": 4919105,
+        "vol_ratio": 0.95,
+        "gap_pct": -2.24,
+        "close_streak": -1,
+        "bars_used": 102
+      },
+      "earnings": {
+        "sales_yoy_pct": 19.3,
+        "op_yoy_pct": 63.9,
+        "np_yoy_pct": 65.7,
+        "eps_yoy_pct": 71.0,
+        "fc_revision_flag": "upward",
+        "progress_rate_op_pct": 54.4,
+        "disclosure_date": "2026-11-11",
+        "profit_metric": "営業利益",
+        "period_type": "2Q",
+        "op_actual": 513739000000.0,
+        "op_prev": 313525000000.0,
+        "np_actual": 411633000000.0,
+        "np_prev": 248380000000.0
+      },
+      "valuation": {
+        "per": 31.82,
+        "pbr": 15.24,
+        "dividend_yield": 0.15,
+        "per_basis": "FEPS",
+        "split_factor": 1.0,
+        "bps_split_factor": 1.0,
+        "dividend_basis": "FDivAnn",
+        "flags": []
+      },
+      "size_if_entered": {
+        "shares": 100,
+        "invest_amount": 1728000.0,
+        "stop_price": 15898,
+        "actual_risk_yen": 138200.0,
+        "actual_risk_pct": 5.53,
+        "reason": "⚠️1単元購入時リスク5.5%（上限1.5%超過）",
+        "viable": false
+      },
+      "next_earnings": "2027-02-08頃 (推定)",
+      "next_earnings_source": "same_quarter_prev_year",
+      "streak": 1,
+      "flags": [],
+      "brief": {
+        "pullback": "60日高値から-11.7%／MA25をわずかに下回る(-2.0%)／MA75は+0.1%・上昇基調(MA75の25日前比+10.1%)／RSI 48(中立)",
+        "turn": "前日比 -3.25%・陰線／RSIは前日53から低下",
+        "ex_date": "",
+        "volatility": "値動きは大きい方(普段の1日の値幅 約3.8%＝約649円)／ATR14 779.3円(4.5%)／-8%ストップ(15,898円)は普段の値幅の約2.1日ぶん(ストップ幅の変更を提案するものではありません)",
+        "levels": "直近100営業日でどの価格帯が多く売買されたか (日足からの推計)／いまの株価の帯: 全体の10% (均等に散らばった場合は5%)／下でいちばん厚い帯 16,630円〜16,955円 (11%・0.5〜1.0日ぶん下)／上でいちばん厚い帯 17,605円〜17,930円 (8%・0.5〜1.0日ぶん上)／現値〜-8%ストップ(15,898円)の間で売買されたのは全体の37%／高安が集まった価格 上: 17,771円(4回・0.8日ぶん)／高安が集まった価格 下: 15,378円(2回・2.9日ぶん)",
+        "position": "60日のレンジ 15,225円〜19,560円 の下から47%の位置／20日の高値 18,735円(2.2日ぶん上)・安値 16,435円(1.3日ぶん下)／MA25 17,629円・傾き-0.2%(25日前比)／MA75 17,260円／ボリンジャー 16,565円〜18,266円・幅は直近83本の中で下から8%（値動きが縮んでいる側）／出来高 481万株 (20日平均の0.9倍)／寄り付きは前日終値比-2.24%",
+        "demand_supply": "",
+        "margin_alert": "",
+        "large_holding": "キャピタル・リサーチ・アンド・マネージメント・カンパニー 保有割合 5.30%→3.98%（特例 (金融機関の特例報告)・変更の報告・11/13 時点・11/20 提出） 保有目的: 顧客である日本国外の投資信託のための純投資",
+        "earnings": "増収増益◎／(売上+19.3%・営業利益+63.9%・純利益+65.7%)／🆙会社予想を上方修正／通期予想への進捗率 54%(2Q・目安50%どおり)",
+        "valuation": "予想PER 31.8倍／PBR 15.24倍／予想配当利回り 0.15%",
+        "size": "⚠️ 資金規模に対して1単元が大きい銘柄です（最小100株＝約1,728,000円、この場合の想定損失 約138,200円＝資産の5.5%） — 1単元購入時リスク5.5%（上限1.5%超過）",
+        "one_liner": "判断材料: 強み3点・注意0点（一次情報で最終判断を）",
+        "link": "https://kabutan.jp/stock/?code=6098",
+        "gap_risk": "直近100日で、寄り付きが前日の終値から±3%以上離れて始まった日 8回 (上 3・下 5)／いちばん大きい下への飛び -4.8% (8/14)",
+        "sector_move": "この株 +0.2% (11/26→12/3の5営業日)／同じ業種 (サービス業) のほかの40社 (売買の多い800社の中) の真ん中 +0.6%／この株のほうが 0.4 ポイント低い",
+        "drop_facts": [
+          "🔎 なぜ下げたか (押しの期間 11/5〜12/3・20 営業日・60 日高値は 10/22 で、直近 20 営業日だけ見ています)",
+          "  11/11 決算 (2Q)",
+          "📉 どう下げたか: 押しの間の 1 日平均の売買代金は、その前の 60 営業日の 1.1 倍 (ふだん並みの商いでの下げ)",
+          "※ 研究 (米国など: Chan 2003・Barber & Odean 2008 ほか) では、開示の有無や商いの量でその後の動きが違うという報告がありますが、日本株・このアプリでは未検証です。売買の推奨ではありません。"
+        ]
+      },
+      "label": "候補(要人間深掘り・エッジ未検証)",
+      "gap_risk": {
+        "gaps": 100,
+        "threshold_pct": 3.0,
+        "up": 3,
+        "down": 5,
+        "from": "2026-07-07",
+        "to": "2026-12-03",
+        "excluded_steps": 0,
+        "stop_pct": 8.0,
+        "max_down_pct": -4.8,
+        "max_down_date": "2026-08-14",
         "max_down_note": null,
         "beyond_stop": false
       },
       "sector_move": {
         "sector": "サービス業",
         "days": 5,
-        "from": "2026-11-25",
-        "to": "2026-12-02",
+        "from": "2026-11-26",
+        "to": "2026-12-03",
         "population": 800,
         "peers": 40,
         "shown": true,
-        "stock_pct": -1.5,
+        "stock_pct": 0.2,
         "sector_median_pct": 0.6,
-        "diff_pt": -2.1
+        "diff_pt": -0.4
       },
       "drop_facts": {
-        "high_date": "2026-12-01",
-        "from": "2026-12-01",
-        "to": "2026-12-02",
-        "days": 2,
+        "high_date": "2026-10-22",
+        "from": "2026-11-05",
+        "to": "2026-12-03",
+        "days": 20,
+        "capped": true,
+        "events": [
+          {
+            "date": "2026-11-11",
+            "kind": "earnings",
+            "text": "決算 (2Q)"
+          }
+        ],
+        "titles_since": "2026-10-02",
+        "titles_cover": true,
+        "turnover_x": 1.14,
+        "turnover_word": "ふだん並み",
+        "attention": null
+      },
+      "text": "【リクルートホールディングス(6098)】\n📉 押し目: 60日高値から-11.7%／MA25をわずかに下回る(-2.0%)／MA75は+0.1%・上昇基調(MA75の25日前比+10.1%)／RSI 48(中立)\n⏱ 当日: 前日比 -3.25%・陰線／RSIは前日53から低下\n📏 値動き: 値動きは大きい方(普段の1日の値幅 約3.8%＝約649円)／ATR14 779.3円(4.5%)／-8%ストップ(15,898円)は普段の値幅の約2.1日ぶん(ストップ幅の変更を提案するものではありません)\n📐 価格帯: 現値〜損切り(15,898円)の間で売買されたのは全体の37%／下でいちばん厚い帯 16,630円〜16,955円 (11%・0.5〜1.0日ぶん下)／高安が集まった価格 上 17,771円(4回・0.8日ぶん)／高安が集まった価格 下 15,378円(2回・2.9日ぶん)\n📍 いまの位置: 60日のレンジ 15,225円〜19,560円 の下から47%の位置／20日の高値 18,735円(2.2日ぶん上)・安値 16,435円(1.3日ぶん下)／MA25 17,629円・傾き-0.2%(25日前比)／MA75 17,260円／ボリンジャー 16,565円〜18,266円・幅は直近83本の中で下から8%（値動きが縮んでいる側）／出来高 481万株 (20日平均の0.9倍)／寄り付きは前日終値比-2.24%\n📊 業績: 増収増益◎／(売上+19.3%・営業利益+63.9%・純利益+65.7%)／🆙会社予想を上方修正／通期予想への進捗率 54%(2Q・目安50%どおり)\n💰 参考: 予想PER 31.8倍／PBR 15.24倍／予想配当利回り 0.15%\n📅 次回決算: 2027-02-08頃 (推定)\n🧮 ⚠️ 資金規模に対して1単元が大きい銘柄です（最小100株＝約1,728,000円、この場合の想定損失 約138,200円＝資産の5.5%） — 1単元購入時リスク5.5%（上限1.5%超過）\n→ 判断材料: 強み3点・注意0点（一次情報で最終判断を）（🆕 今日が初日）\nhttps://kabutan.jp/stock/?code=6098"
+    },
+    {
+      "code": "74530",
+      "ticker": "7453",
+      "name": "良品計画",
+      "price": 4712.0,
+      "as_of": "2026-12-03",
+      "pullback": {
+        "drawdown_60d_pct": 8.8,
+        "ma25_dev_pct": -3.5,
+        "ma75_dev_pct": 4.6,
+        "rsi14": 45.06,
+        "bb_pct_b": 0.06,
+        "atr": 162.21,
+        "vol_ratio": 2.15,
+        "signals": [],
+        "signal_details": []
+      },
+      "turn_facts": {
+        "chg_1d_pct": -3.48,
+        "bullish_bar": false,
+        "above_prev_high": false,
+        "rsi_rising": false,
+        "rsi_prev": 51.64,
+        "ma75_slope_pct": 5.3,
+        "ma75_slope_days": 25
+      },
+      "ex_date": {
+        "record_date": "2027-02-26",
+        "last_buy_date": "2027-02-24",
+        "ex_date": "2027-02-25",
+        "business_days_to_ex": 56,
+        "kind": "中間"
+      },
+      "demand_supply": {},
+      "margin_alert": null,
+      "large_holdings": [
+        {
+          "docID": "S100Z9HC",
+          "filer": "野村證券株式会社",
+          "kind": "変更",
+          "special": true,
+          "submitted": "2026-10-22",
+          "obligation_date": "2026-10-15",
+          "ratio": 0.0657,
+          "prev_ratio": 0.07,
+          "purpose": "証券業務に係る商品在庫、及び累積投資業務の運営目的として保有している。"
+        },
+        {
+          "docID": "S100Z3AL",
+          "filer": "JPモルガン・アセット・マネジメント株式会社",
+          "kind": "変更",
+          "special": true,
+          "submitted": "2026-09-18",
+          "obligation_date": "2026-09-15",
+          "ratio": 0.0298,
+          "prev_ratio": 0.0521,
+          "purpose": "顧客または投資信託等の資産運用(純投資)"
+        }
+      ],
+      "volatility": {
+        "atr14": 162.21,
+        "atr_pct": 3.44,
+        "normal_range_pct": 3.51,
+        "normal_range_yen": 165,
+        "range_window": 20,
+        "bars_used": 20,
+        "stop_8pct_in_normal_days": 2.3
+      },
+      "volume_profile": {
+        "window_bars": 100,
+        "window_from": "2026-07-07",
+        "window_to": "2026-12-03",
+        "bin_yen": 82.7,
+        "bin_days": 0.5,
+        "method": "daily_hl_uniform_approx",
+        "top_band": {
+          "lo": 4216,
+          "hi": 4299,
+          "share_pct": 12.8,
+          "days_lo": -3.0,
+          "days_hi": -2.5
+        },
+        "bands_top3": [
+          {
+            "lo": 4216,
+            "hi": 4299,
+            "share_pct": 12.8,
+            "days_lo": -3.0,
+            "days_hi": -2.5
+          },
+          {
+            "lo": 4299,
+            "hi": 4381,
+            "share_pct": 11.7,
+            "days_lo": -2.5,
+            "days_hi": -2.0
+          },
+          {
+            "lo": 4133,
+            "hi": 4216,
+            "share_pct": 8.9,
+            "days_lo": -3.5,
+            "days_hi": -3.0
+          }
+        ],
+        "heaviest_below": {
+          "lo": 4216,
+          "hi": 4299,
+          "share_pct": 12.8,
+          "days_lo": -3.0,
+          "days_hi": -2.5
+        },
+        "heaviest_above": {
+          "lo": 4795,
+          "hi": 4877,
+          "share_pct": 8.0,
+          "days_lo": 0.5,
+          "days_hi": 1.0
+        },
+        "current_band": {
+          "lo": 4712,
+          "hi": 4795,
+          "share_pct": 8.5,
+          "days_lo": 0.0,
+          "days_hi": 0.5
+        },
+        "current_band_share_pct": 8.5,
+        "even_share_pct": 5.0,
+        "flat": false,
+        "share_stop_to_close_pct": 24.9,
+        "stop_inside_top_band": false
+      },
+      "swing_levels": {
+        "above": [
+          {
+            "price": 5150,
+            "touches": 2,
+            "last_date": "2026-11-17",
+            "days": 2.6
+          }
+        ],
+        "below": [
+          {
+            "price": 4607,
+            "touches": 2,
+            "last_date": "2026-08-12",
+            "days": -0.6
+          },
+          {
+            "price": 4104,
+            "touches": 2,
+            "last_date": "2026-08-19",
+            "days": -3.7
+          }
+        ],
+        "window_bars": 102,
+        "fractal_k": 7,
+        "min_touches": 2
+      },
+      "chart_facts": {
+        "close": 4712.0,
+        "range_60d": {
+          "low": 3861.0,
+          "high": 5168.0,
+          "position_pct": 65.1,
+          "days_to_low": -5.1,
+          "days_to_high": 2.8
+        },
+        "range_20d": {
+          "low": 4578.0,
+          "high": 5168.0,
+          "position_pct": 22.7,
+          "days_to_low": -0.8,
+          "days_to_high": 2.8
+        },
+        "ma25": 4884.92,
+        "ma75": 4504.19,
+        "ma25_slope_pct": 11.07,
+        "ma25_slope_days": 25,
+        "ma75_slope_pct": null,
+        "ma75_slope_days": null,
+        "bb_upper": 5138.4,
+        "bb_lower": 4686.2,
+        "bb_bandwidth": 0.092,
+        "bb_bandwidth_pctile": 17.5,
+        "bb_bandwidth_pctile_bars": 83,
+        "vol_today": 7157700,
+        "vol_avg20": 3530140,
+        "vol_ratio": 2.15,
+        "gap_pct": -1.7,
+        "close_streak": -1,
+        "bars_used": 102
+      },
+      "earnings": {
+        "sales_yoy_pct": 17.7,
+        "op_yoy_pct": 40.1,
+        "np_yoy_pct": 50.3,
+        "eps_yoy_pct": 50.1,
+        "fc_revision_flag": "upward",
+        "progress_rate_op_pct": 90.7,
+        "disclosure_date": "2026-10-14",
+        "profit_metric": "営業利益",
+        "period_type": "FY",
+        "op_actual": 103436000000.0,
+        "op_prev": 73840000000.0,
+        "np_actual": 76422000000.0,
+        "np_prev": 50846000000.0
+      },
+      "valuation": {
+        "per": 34.28,
+        "pbr": 6.09,
+        "dividend_yield": 0.81,
+        "per_basis": "NxFEPS",
+        "split_factor": 1.0,
+        "bps_split_factor": 1.0,
+        "dividend_basis": "NxFDivAnn",
+        "flags": []
+      },
+      "size_if_entered": {
+        "shares": 100,
+        "invest_amount": 471200.0,
+        "stop_price": 4335,
+        "actual_risk_yen": 37700.0,
+        "actual_risk_pct": 1.51,
+        "reason": "⚠️1単元購入時リスク1.5%（上限1.5%超過）",
+        "viable": false
+      },
+      "next_earnings": "2027-01-13頃 (推定)",
+      "next_earnings_source": "same_quarter_prev_year",
+      "streak": 1,
+      "flags": [],
+      "brief": {
+        "pullback": "60日高値から-8.8%／MA25の下(-3.5%)／MA75は+4.6%・上昇基調(MA75の25日前比+5.3%)／RSI 45(中立)／🟢バンド下限近く(%b 0.06)",
+        "turn": "前日比 -3.48%・陰線／RSIは前日52から低下",
+        "ex_date": "",
+        "volatility": "値動きは大きい方(普段の1日の値幅 約3.5%＝約165円)／ATR14 162.2円(3.4%)／-8%ストップ(4,335円)は普段の値幅の約2.3日ぶん(ストップ幅の変更を提案するものではありません)",
+        "levels": "直近100営業日でどの価格帯が多く売買されたか (日足からの推計)／いまの株価の帯: 全体の8% (均等に散らばった場合は5%)／下でいちばん厚い帯 4,216円〜4,299円 (13%・2.5〜3.0日ぶん下)／上でいちばん厚い帯 4,795円〜4,877円 (8%・0.5〜1.0日ぶん上)／現値〜-8%ストップ(4,335円)の間で売買されたのは全体の25%／高安が集まった価格 上: 5,150円(2回・2.6日ぶん)／高安が集まった価格 下: 4,607円(2回・0.6日ぶん)・4,104円(2回・3.7日ぶん)",
+        "position": "60日のレンジ 3,861円〜5,168円 の下から65%の位置／20日の高値 5,168円(2.8日ぶん上)・安値 4,578円(0.8日ぶん下)／MA25 4,885円・傾き+11.1%(25日前比)／MA75 4,504円／ボリンジャー 4,686円〜5,138円・幅は直近83本の中で下から18%（値動きが縮んでいる側）／出来高 716万株 (20日平均の2.1倍)／寄り付きは前日終値比-1.70%",
+        "demand_supply": "",
+        "margin_alert": "",
+        "large_holding": "野村證券株式会社 保有割合 7.00%→6.57%（特例 (金融機関の特例報告)・変更の報告・10/15 時点・10/22 提出） 保有目的: 証券業務に係る商品在庫、及び累積投資業務の運営目的として保有している。／JPモルガン・アセット・マネジメント株式会社 保有割合 5.21%→2.98%（特例 (金融機関の特例報告)・変更の報告・9/15 時点・9/18 提出） 保有目的: 顧客または投資信託等の資産運用(純投資)",
+        "earnings": "増収増益◎／(売上+17.7%・営業利益+40.1%・純利益+50.3%)／🆙会社予想を上方修正",
+        "valuation": "来期PER 34.3倍／PBR 6.09倍／来期配当利回り 0.81%",
+        "size": "1単元 100株＝約471,200円（この場合の想定損失 約37,700円＝資産の1.5%）",
+        "one_liner": "判断材料: 強み3点・注意0点（一次情報で最終判断を）",
+        "link": "https://kabutan.jp/stock/?code=7453",
+        "gap_risk": "直近100日で、寄り付きが前日の終値から±3%以上離れて始まった日 7回 (上 6・下 1)／いちばん大きい下への飛び -3.8% (7/31)",
+        "sector_move": "この株 -7.6% (11/26→12/3の5営業日)／同じ業種 (小売業) のほかの57社 (売買の多い800社の中) の真ん中 -2.1%／この株のほうが 5.5 ポイント低い",
+        "drop_facts": [
+          "🔎 なぜ下げたか (押しの期間 11/5〜12/3・20 営業日)",
+          "  押しの期間に、決算・予想の修正・増資・自己株式の取得の開示はなし",
+          "📉 どう下げたか: 押しの間の 1 日平均の売買代金は、その前の 60 営業日の 1.3 倍 (多めの商いでの下げ)",
+          "※ 研究 (米国など: Chan 2003・Barber & Odean 2008 ほか) では、開示の有無や商いの量でその後の動きが違うという報告がありますが、日本株・このアプリでは未検証です。売買の推奨ではありません。"
+        ]
+      },
+      "label": "候補(要人間深掘り・エッジ未検証)",
+      "gap_risk": {
+        "gaps": 100,
+        "threshold_pct": 3.0,
+        "up": 6,
+        "down": 1,
+        "from": "2026-07-07",
+        "to": "2026-12-03",
+        "excluded_steps": 0,
+        "stop_pct": 8.0,
+        "max_down_pct": -3.8,
+        "max_down_date": "2026-07-31",
+        "max_down_note": null,
+        "beyond_stop": false
+      },
+      "sector_move": {
+        "sector": "小売業",
+        "days": 5,
+        "from": "2026-11-26",
+        "to": "2026-12-03",
+        "population": 800,
+        "peers": 57,
+        "shown": true,
+        "stock_pct": -7.6,
+        "sector_median_pct": -2.1,
+        "diff_pt": -5.5
+      },
+      "drop_facts": {
+        "high_date": "2026-11-05",
+        "from": "2026-11-05",
+        "to": "2026-12-03",
+        "days": 20,
         "capped": false,
         "events": [],
         "titles_since": "2026-10-02",
         "titles_cover": true,
-        "turnover_x": 1.1,
-        "turnover_word": "ふだん並み",
+        "turnover_x": 1.28,
+        "turnover_word": "多め",
         "attention": null
       },
-      "text": "【インフォマート(2492)】\n📉 押し目: 60日高値から-13.6%／MA25をわずかに下回る(-2.4%)／MA75は+3.0%・上昇基調(MA75の25日前比+11.8%)／RSI 47(中立)\n⏱ 当日: 前日比 -7.24%・陰線／RSIは前日58から低下\n📏 値動き: 値動きはかなり大きい(普段の1日の値幅 約4.8%＝約35円)／ATR14 39.6円(5.4%)／-8%ストップ(672円)は普段の値幅の約1.7日ぶん。普段の値動きだけでも数日で到達しうる距離です(ストップ幅の変更を提案するものではありません)\n📐 価格帯: 現値〜損切り(672円)の間で売買されたのは全体の28%／下でいちばん厚い帯 713円〜730円 (13%・0.0〜0.5日ぶん下)／高安が集まった価格 下 683円(3回・1.4日ぶん)\n📍 いまの位置: 60日のレンジ 612円〜845円 の下から51%の位置／20日の高値 845円(3.3日ぶん上)・安値 662円(2.0日ぶん下)／MA25 748円・傾き+1.6%(25日前比)／MA75 709円／ボリンジャー 671円〜811円・幅は直近83本の中で下から60%／出来高 285万株 (20日平均の1.8倍)／寄り付きは前日終値比-2.80%・2日続落\n📊 業績: 増収増益◎／(売上+10.5%・営業利益+41.0%・純利益+31.4%)／🆙会社予想を上方修正／通期予想への進捗率 68%(3Q・目安75%どおり)\n💰 参考: 予想PER 61.2倍／PBR 13.61倍／予想配当利回り 0.90%\n📅 次回決算: 2027-02-12頃 (推定)\n🧮 もし-8%ストップ(672円)で買う場合の計算: 600株・約438,000円（最大損失 約34,800円 = 資産の1.4%）\n→ 判断材料: 強み3点・注意0点（一次情報で最終判断を）（🆕 今日が初日）\nhttps://kabutan.jp/stock/?code=2492"
+      "text": "【良品計画(7453)】\n📉 押し目: 60日高値から-8.8%／MA25の下(-3.5%)／MA75は+4.6%・上昇基調(MA75の25日前比+5.3%)／RSI 45(中立)／🟢バンド下限近く(%b 0.06)\n⏱ 当日: 前日比 -3.48%・陰線／RSIは前日52から低下\n📏 値動き: 値動きは大きい方(普段の1日の値幅 約3.5%＝約165円)／ATR14 162.2円(3.4%)／-8%ストップ(4,335円)は普段の値幅の約2.3日ぶん(ストップ幅の変更を提案するものではありません)\n📐 価格帯: 現値〜損切り(4,335円)の間で売買されたのは全体の25%／下でいちばん厚い帯 4,216円〜4,299円 (13%・2.5〜3.0日ぶん下)／高安が集まった価格 上 5,150円(2回・2.6日ぶん)／高安が集まった価格 下 4,607円(2回・0.6日ぶん)\n📍 いまの位置: 60日のレンジ 3,861円〜5,168円 の下から65%の位置／20日の高値 5,168円(2.8日ぶん上)・安値 4,578円(0.8日ぶん下)／MA25 4,885円・傾き+11.1%(25日前比)／MA75 4,504円／ボリンジャー 4,686円〜5,138円・幅は直近83本の中で下から18%（値動きが縮んでいる側）／出来高 716万株 (20日平均の2.1倍)／寄り付きは前日終値比-1.70%\n📊 業績: 増収増益◎／(売上+17.7%・営業利益+40.1%・純利益+50.3%)／🆙会社予想を上方修正\n💰 参考: 来期PER 34.3倍／PBR 6.09倍／来期配当利回り 0.81%\n📅 次回決算: 2027-01-13頃 (推定)\n🧮 1単元 100株＝約471,200円（この場合の想定損失 約37,700円＝資産の1.5%）\n→ 判断材料: 強み3点・注意0点（一次情報で最終判断を）（🆕 今日が初日）\nhttps://kabutan.jp/stock/?code=7453"
+    },
+    {
+      "code": "99830",
+      "ticker": "9983",
+      "name": "ファーストリテイリング",
+      "price": 79000.0,
+      "as_of": "2026-12-03",
+      "pullback": {
+        "drawdown_60d_pct": 9.0,
+        "ma25_dev_pct": -2.8,
+        "ma75_dev_pct": 5.2,
+        "rsi14": 44.3,
+        "bb_pct_b": 0.09,
+        "atr": 2648.57,
+        "vol_ratio": 1.67,
+        "signals": [],
+        "signal_details": []
+      },
+      "turn_facts": {
+        "chg_1d_pct": -7.6,
+        "bullish_bar": false,
+        "above_prev_high": false,
+        "rsi_rising": false,
+        "rsi_prev": 64.86,
+        "ma75_slope_pct": 0.61,
+        "ma75_slope_days": 25
+      },
+      "ex_date": {
+        "record_date": "2027-02-26",
+        "last_buy_date": "2027-02-24",
+        "ex_date": "2027-02-25",
+        "business_days_to_ex": 56,
+        "kind": "中間"
+      },
+      "demand_supply": {},
+      "margin_alert": null,
+      "large_holdings": [
+        {
+          "docID": "S100Z8QU",
+          "filer": "有限会社MASTER MIND",
+          "kind": "変更",
+          "special": false,
+          "submitted": "2026-10-16",
+          "obligation_date": "2026-10-09",
+          "ratio": 0.0901,
+          "prev_ratio": 0.3825,
+          "purpose": "発行者の代表取締役会長兼社長の次男が100%出資する会社として今後の経営安定のた…"
+        },
+        {
+          "docID": "S100Z8QT",
+          "filer": "有限会社Fight&Step",
+          "kind": "変更",
+          "special": false,
+          "submitted": "2026-10-16",
+          "obligation_date": "2026-10-09",
+          "ratio": 0.1228,
+          "prev_ratio": 0.3825,
+          "purpose": "発行者の代表取締役会長兼社長の長男が100%出資する会社として今後の経営安定のた…"
+        },
+        {
+          "docID": "S100Z8QP",
+          "filer": "柳井 照代",
+          "kind": "変更",
+          "special": false,
+          "submitted": "2026-10-16",
+          "obligation_date": "2026-10-09",
+          "ratio": 0.0667,
+          "prev_ratio": 0.3825,
+          "purpose": "発行者の代表取締役会長兼社長の妻として今後の経営安定のため長期保有いたします。"
+        },
+        {
+          "docID": "S100Z8OU",
+          "filer": "合同会社TYアセットマネジメント",
+          "kind": "変更",
+          "special": false,
+          "submitted": "2026-10-16",
+          "obligation_date": "2026-10-09",
+          "ratio": 0.273,
+          "prev_ratio": 0.3825,
+          "purpose": "発行者の代表取締役会長兼社長である柳井正が過半数を出資する会社として、今後の経営…"
+        },
+        {
+          "docID": "S100Z3P0",
+          "filer": "TTY Management B.V.",
+          "kind": "変更",
+          "special": false,
+          "submitted": "2026-09-30",
+          "obligation_date": "2026-07-14",
+          "ratio": 0.2135,
+          "prev_ratio": 0.2235,
+          "purpose": "発行者の株式を継続的に保有することにより得られる配当金を主な原資として、社会貢献…"
+        }
+      ],
+      "volatility": {
+        "atr14": 2648.57,
+        "atr_pct": 3.35,
+        "normal_range_pct": 3.55,
+        "normal_range_yen": 2808,
+        "range_window": 20,
+        "bars_used": 20,
+        "stop_8pct_in_normal_days": 2.3
+      },
+      "volume_profile": {
+        "window_bars": 100,
+        "window_from": "2026-07-07",
+        "window_to": "2026-12-03",
+        "bin_yen": 1402.2,
+        "bin_days": 0.5,
+        "method": "daily_hl_uniform_approx",
+        "top_band": {
+          "lo": 74793,
+          "hi": 76196,
+          "share_pct": 10.9,
+          "days_lo": -1.5,
+          "days_hi": -1.0
+        },
+        "bands_top3": [
+          {
+            "lo": 74793,
+            "hi": 76196,
+            "share_pct": 10.9,
+            "days_lo": -1.5,
+            "days_hi": -1.0
+          },
+          {
+            "lo": 77598,
+            "hi": 79000,
+            "share_pct": 10.0,
+            "days_lo": -0.5,
+            "days_hi": 0.0
+          },
+          {
+            "lo": 79000,
+            "hi": 80402,
+            "share_pct": 8.1,
+            "days_lo": 0.0,
+            "days_hi": 0.5
+          }
+        ],
+        "heaviest_below": {
+          "lo": 74793,
+          "hi": 76196,
+          "share_pct": 10.9,
+          "days_lo": -1.5,
+          "days_hi": -1.0
+        },
+        "heaviest_above": {
+          "lo": 80402,
+          "hi": 81804,
+          "share_pct": 7.2,
+          "days_lo": 0.5,
+          "days_hi": 1.0
+        },
+        "current_band": {
+          "lo": 79000,
+          "hi": 80402,
+          "share_pct": 8.1,
+          "days_lo": 0.0,
+          "days_hi": 0.5
+        },
+        "current_band_share_pct": 8.1,
+        "even_share_pct": 5.9,
+        "flat": true,
+        "share_stop_to_close_pct": 38.7,
+        "stop_inside_top_band": false
+      },
+      "swing_levels": {
+        "above": [],
+        "below": [],
+        "window_bars": 102,
+        "fractal_k": 7,
+        "min_touches": 2
+      },
+      "chart_facts": {
+        "close": 79000.0,
+        "range_60d": {
+          "low": 65010.0,
+          "high": 86840.0,
+          "position_pct": 64.1,
+          "days_to_low": -5.0,
+          "days_to_high": 2.8
+        },
+        "range_20d": {
+          "low": 77100.0,
+          "high": 86840.0,
+          "position_pct": 19.5,
+          "days_to_low": -0.7,
+          "days_to_high": 2.8
+        },
+        "ma25": 81255.2,
+        "ma75": 75096.13,
+        "ma25_slope_pct": 11.62,
+        "ma25_slope_days": 25,
+        "ma75_slope_pct": null,
+        "ma75_slope_days": null,
+        "bb_upper": 87384.1,
+        "bb_lower": 78214.9,
+        "bb_bandwidth": 0.111,
+        "bb_bandwidth_pctile": 30.7,
+        "bb_bandwidth_pctile_bars": 83,
+        "vol_today": 2394600,
+        "vol_avg20": 1477410,
+        "vol_ratio": 1.67,
+        "gap_pct": 0.0,
+        "close_streak": -1,
+        "bars_used": 102
+      },
+      "earnings": {
+        "sales_yoy_pct": 16.6,
+        "op_yoy_pct": 31.7,
+        "np_yoy_pct": 25.3,
+        "eps_yoy_pct": 25.3,
+        "fc_revision_flag": "upward",
+        "progress_rate_op_pct": 89.5,
+        "disclosure_date": "2026-10-08",
+        "profit_metric": "営業利益",
+        "period_type": "FY",
+        "op_actual": 743128000000.0,
+        "op_prev": 564265000000.0,
+        "np_actual": 542516000000.0,
+        "np_prev": 433009000000.0
+      },
+      "valuation": {
+        "per": 43.29,
+        "pbr": 8.52,
+        "dividend_yield": 1.14,
+        "per_basis": "NxFEPS",
+        "split_factor": 1.0,
+        "bps_split_factor": 1.0,
+        "dividend_basis": "NxFDivAnn",
+        "flags": []
+      },
+      "size_if_entered": {
+        "shares": 100,
+        "invest_amount": 7900000.0,
+        "stop_price": 72680,
+        "actual_risk_yen": 632000.0,
+        "actual_risk_pct": 25.28,
+        "reason": "⚠️1単元購入時リスク25.3%（上限1.5%超過）",
+        "viable": false
+      },
+      "next_earnings": "2027-01-07頃 (推定)",
+      "next_earnings_source": "same_quarter_prev_year",
+      "streak": 1,
+      "flags": [],
+      "brief": {
+        "pullback": "60日高値から-9.0%／MA25をわずかに下回る(-2.8%)／MA75は+5.2%・上昇基調(MA75の25日前比+0.6%)／RSI 44(下げ止まり圏)／🟢バンド下限近く(%b 0.09)",
+        "turn": "前日比 -7.60%・陰線／RSIは前日65から低下",
+        "ex_date": "",
+        "volatility": "値動きは大きい方(普段の1日の値幅 約3.5%＝約2,808円)／ATR14 2648.6円(3.4%)／-8%ストップ(72,680円)は普段の値幅の約2.3日ぶん(ストップ幅の変更を提案するものではありません)",
+        "levels": "直近100営業日でどの価格帯が多く売買されたか (日足からの推計)／特定の価格帯への偏りはありません (最も多い帯でも全体の11%)／現値〜-8%ストップ(72,680円)の間で売買されたのは全体の39%",
+        "position": "60日のレンジ 65,010円〜86,840円 の下から64%の位置／20日の高値 86,840円(2.8日ぶん上)・安値 77,100円(0.7日ぶん下)／MA25 81,255円・傾き+11.6%(25日前比)／MA75 75,096円／ボリンジャー 78,215円〜87,384円・幅は直近83本の中で下から31%／出来高 239万株 (20日平均の1.7倍)／寄り付きは前日終値比+0.00%",
+        "demand_supply": "",
+        "margin_alert": "",
+        "large_holding": "有限会社MASTER MIND 保有割合 38.25%→9.01%（変更の報告・10/9 時点・10/16 提出） 保有目的: 発行者の代表取締役会長兼社長の次男が100%出資する会社として今後の経営安定のた…／有限会社Fight&Step 保有割合 38.25%→12.28%（変更の報告・10/9 時点・10/16 提出） 保有目的: 発行者の代表取締役会長兼社長の長男が100%出資する会社として今後の経営安定のた…／柳井 照代 保有割合 38.25%→6.67%（変更の報告・10/9 時点・10/16 提出） 保有目的: 発行者の代表取締役会長兼社長の妻として今後の経営安定のため長期保有いたします。／合同会社TYアセットマネジメント 保有割合 38.25%→27.30%（変更の報告・10/9 時点・10/16 提出） 保有目的: 発行者の代表取締役会長兼社長である柳井正が過半数を出資する会社として、今後の経営…／TTY Management B.V. 保有割合 22.35%→21.35%（変更の報告・7/14 時点・9/30 提出） 保有目的: 発行者の株式を継続的に保有することにより得られる配当金を主な原資として、社会貢献…",
+        "earnings": "増収増益◎／(売上+16.6%・営業利益+31.7%・純利益+25.3%)／🆙会社予想を上方修正",
+        "valuation": "来期PER 43.3倍／PBR 8.52倍／来期配当利回り 1.14%",
+        "size": "⚠️ 資金規模に対して1単元が大きい銘柄です（最小100株＝約7,900,000円、この場合の想定損失 約632,000円＝資産の25.3%） — 1単元購入時リスク25.3%（上限1.5%超過）",
+        "one_liner": "判断材料: 強み3点・注意0点（一次情報で最終判断を）",
+        "link": "https://kabutan.jp/stock/?code=9983",
+        "gap_risk": "直近100日で、寄り付きが前日の終値から±3%以上離れて始まった日 1回 (上 1・下 0)／いちばん大きい下への飛び -2.7% (9/11)",
+        "sector_move": "この株 -7.6% (11/26→12/3の5営業日)／同じ業種 (小売業) のほかの57社 (売買の多い800社の中) の真ん中 -2.1%／この株のほうが 5.5 ポイント低い",
+        "drop_facts": [
+          "🔎 なぜ下げたか (押しの期間 11/25〜12/3・7 営業日)",
+          "  押しの期間に、決算・予想の修正・増資・自己株式の取得の開示はなし",
+          "📉 どう下げたか: 押しの間の 1 日平均の売買代金は、その前の 60 営業日の 1.4 倍 (多めの商いでの下げ)",
+          "※ 研究 (米国など: Chan 2003・Barber & Odean 2008 ほか) では、開示の有無や商いの量でその後の動きが違うという報告がありますが、日本株・このアプリでは未検証です。売買の推奨ではありません。"
+        ]
+      },
+      "label": "候補(要人間深掘り・エッジ未検証)",
+      "gap_risk": {
+        "gaps": 100,
+        "threshold_pct": 3.0,
+        "up": 1,
+        "down": 0,
+        "from": "2026-07-07",
+        "to": "2026-12-03",
+        "excluded_steps": 0,
+        "stop_pct": 8.0,
+        "max_down_pct": -2.7,
+        "max_down_date": "2026-09-11",
+        "max_down_note": null,
+        "beyond_stop": false
+      },
+      "sector_move": {
+        "sector": "小売業",
+        "days": 5,
+        "from": "2026-11-26",
+        "to": "2026-12-03",
+        "population": 800,
+        "peers": 57,
+        "shown": true,
+        "stock_pct": -7.6,
+        "sector_median_pct": -2.1,
+        "diff_pt": -5.5
+      },
+      "drop_facts": {
+        "high_date": "2026-11-25",
+        "from": "2026-11-25",
+        "to": "2026-12-03",
+        "days": 7,
+        "capped": false,
+        "events": [],
+        "titles_since": "2026-10-02",
+        "titles_cover": true,
+        "turnover_x": 1.38,
+        "turnover_word": "多め",
+        "attention": null
+      },
+      "text": "【ファーストリテイリング(9983)】\n📉 押し目: 60日高値から-9.0%／MA25をわずかに下回る(-2.8%)／MA75は+5.2%・上昇基調(MA75の25日前比+0.6%)／RSI 44(下げ止まり圏)／🟢バンド下限近く(%b 0.09)\n⏱ 当日: 前日比 -7.60%・陰線／RSIは前日65から低下\n📏 値動き: 値動きは大きい方(普段の1日の値幅 約3.5%＝約2,808円)／ATR14 2648.6円(3.4%)／-8%ストップ(72,680円)は普段の値幅の約2.3日ぶん(ストップ幅の変更を提案するものではありません)\n📐 価格帯: 現値〜損切り(72,680円)の間で売買されたのは全体の39%\n📍 いまの位置: 60日のレンジ 65,010円〜86,840円 の下から64%の位置／20日の高値 86,840円(2.8日ぶん上)・安値 77,100円(0.7日ぶん下)／MA25 81,255円・傾き+11.6%(25日前比)／MA75 75,096円／ボリンジャー 78,215円〜87,384円・幅は直近83本の中で下から31%／出来高 239万株 (20日平均の1.7倍)／寄り付きは前日終値比+0.00%\n📊 業績: 増収増益◎／(売上+16.6%・営業利益+31.7%・純利益+25.3%)／🆙会社予想を上方修正\n💰 参考: 来期PER 43.3倍／PBR 8.52倍／来期配当利回り 1.14%\n📅 次回決算: 2027-01-07頃 (推定)\n🧮 ⚠️ 資金規模に対して1単元が大きい銘柄です（最小100株＝約7,900,000円、この場合の想定損失 約632,000円＝資産の25.3%） — 1単元購入時リスク25.3%（上限1.5%超過）\n→ 判断材料: 強み3点・注意0点（一次情報で最終判断を）（🆕 今日が初日）\nhttps://kabutan.jp/stock/?code=9983"
     }
   ],
   "market_schedule": {
-    "base_date": "2026-12-02",
-    "from": "2026-12-03",
-    "to": "2026-12-16",
+    "base_date": "2026-12-03",
+    "from": "2026-12-04",
+    "to": "2026-12-17",
     "days": 10,
     "events": [
       {
@@ -1492,7 +2347,7 @@
     "checked_on": "2026-10-24",
     "line": "📆 10営業日内の予定: 12/7 米雇用統計・12/10 FOMC・12/11 メジャーSQ・12/11 米CPI (詳しくはPWA)",
     "pwa": {
-      "title": "📆 この先10営業日 (12/3〜12/16) の市場全体の予定",
+      "title": "📆 この先10営業日 (12/4〜12/17) の市場全体の予定",
       "lines": [
         "12/7(月) の寄り付き: 米国の雇用統計 (日本時間 12/4(金) 22:30 発表)",
         "12/10(木) の寄り付き: FOMC の結果 (米国の政策金利・日本時間 12/10(木) 4:00 発表)",
