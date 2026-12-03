@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T19:39+09:00",
-  "as_of_date": "2026-12-02",
-  "as_of_price_date": "2026-12-02",
+  "generated_at": "2026-12-03T23:56+09:00",
+  "as_of_date": "2026-12-03",
+  "as_of_price_date": "2026-12-03",
   "is_business_day": true,
   "fell_back_from": null,
   "label": "開示イベント(値幅が広がりやすい・方向は不明)",
@@ -46,49 +46,133 @@
   },
   "universe_size": 800,
   "disclosures_fetched": 5,
-  "total_matched": 0,
-  "shown": 0,
+  "total_matched": 1,
+  "shown": 1,
   "truncated": false,
   "truncation_rule": "adv20_desc",
   "breadth": {
     "window": 20,
     "n_days": 20,
-    "today_candidates": 0,
-    "today_passed": 0,
-    "median_candidates": 5.5,
+    "today_candidates": 1,
+    "today_passed": 1,
+    "median_candidates": 3.5,
     "min_candidates": 0,
     "max_candidates": 60,
-    "rank_from_low": 1
+    "rank_from_low": 6
   },
   "diagnostics": {
     "n_disclosures": 5,
     "doc_type_counts": {
       "EarnForecastRevision": 2,
-      "FYFinancialStatements_Consolidated_JP": 2,
-      "DividendForecastRevision": 1
+      "3QFinancialStatements_NonConsolidated_JP": 1,
+      "2QFinancialStatements_Consolidated_JP": 1,
+      "1QFinancialStatements_Consolidated_JP": 1
     },
     "class_counts": {
-      "forecast_revision": 2,
-      "dividend_revision": 1,
-      "earnings": 2
+      "earnings": 3,
+      "forecast_revision": 2
     },
     "excluded": {
-      "before_close": 2,
+      "before_close": 0,
       "no_disc_time": 0,
       "class_not_shown": 0,
-      "not_in_universe": 3,
+      "not_in_universe": 4,
       "price_floor": 0,
       "no_bars": 0
     },
-    "revision_status_counts": {},
-    "revision_direction_counts": {},
-    "revision_baseline_source": {},
-    "volatility_populated": {
-      "atr14": 0,
-      "atr_pct": 0,
-      "normal_range_pct": 0
+    "revision_status_counts": {
+      "ok": 1
     },
-    "ned_method_counts": {}
+    "revision_direction_counts": {
+      "unchanged": 1
+    },
+    "revision_baseline_source": {
+      "same_fy": 1
+    },
+    "volatility_populated": {
+      "atr14": 1,
+      "atr_pct": 1,
+      "normal_range_pct": 1
+    },
+    "ned_method_counts": {
+      "same_quarter_prev_year": 1
+    }
   },
-  "events": []
+  "events": [
+    {
+      "code": "94010",
+      "ticker": "9401",
+      "name": "ＴＢＳホールディングス",
+      "sector": "情報･通信業",
+      "scale_cat": "TOPIX Mid400",
+      "market": "プライム",
+      "margin_type": "貸借",
+      "event": {
+        "class": "forecast_revision",
+        "label_ja": "業績予想の修正",
+        "doc_type": "EarnForecastRevision",
+        "accounting": null,
+        "consolidated": null,
+        "period_type": "FY",
+        "fy_end": "2027-03-31",
+        "disc_date": "2026-12-03",
+        "disc_time": "16:30",
+        "after_close": true,
+        "disc_no": "20261202590752"
+      },
+      "revision": {
+        "metric": "営業利益",
+        "field": "FOP",
+        "current": 23000000000.0,
+        "baseline": 23000000000.0,
+        "baseline_source": "same_fy",
+        "baseline_disc_date": "2026-11-06",
+        "delta_pct": 0.0,
+        "direction": "unchanged",
+        "status": "ok",
+        "flags": [],
+        "sales": {
+          "current": 435000000000.0,
+          "baseline": 435000000000.0,
+          "delta_pct": 0.0,
+          "direction": "unchanged",
+          "status": "ok"
+        }
+      },
+      "price": 6315.0,
+      "as_of_price": "2026-12-03",
+      "liquidity": {
+        "adv20_jpy": 1919926110.0,
+        "vol_avg20": 307895
+      },
+      "volatility": {
+        "atr14": 144.29,
+        "atr_pct": 2.28,
+        "normal_range_pct": 2.4,
+        "normal_range_yen": 152,
+        "range_window": 20,
+        "bars_used": 20,
+        "stop_8pct_in_normal_days": 3.3,
+        "reference_multiplier": 1.69,
+        "reference_n": 6166
+      },
+      "next_earnings_estimate": {
+        "date": "2027-02-04",
+        "method": "same_quarter_prev_year",
+        "anchor_disc_date": "2026-02-05",
+        "basis_days": 364,
+        "label": "推定"
+      },
+      "streak": 1,
+      "flags": [],
+      "brief": {
+        "event": "2026-12-03 16:30(引け後)に 業績予想の修正／通期予想の数値は据え置き(他項目の修正)",
+        "volatility": "値動きは平均的(普段の1日の値幅 約2.4%＝約152円)／ATR14 144.3円(2.3%)／過去に業績予想の修正があった翌営業日は、その銘柄の普段の値幅の約1.7倍でした(2016-2026実測 n=6,166)／同じ倍率を当てはめた参考値は約4.1%(約257円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません",
+        "next_earnings": "次回決算(推定) 2027-02-04頃",
+        "link": "https://kabutan.jp/stock/?code=9401"
+      },
+      "label": "開示イベント(値幅が広がりやすい・方向は不明)",
+      "text": "【ＴＢＳホールディングス(9401)】\n📣 2026-12-03 16:30(引け後)に 業績予想の修正／通期予想の数値は据え置き(他項目の修正)\n📏 値動きは平均的(普段の1日の値幅 約2.4%＝約152円)／ATR14 144.3円(2.3%)／過去に業績予想の修正があった翌営業日は、その銘柄の普段の値幅の約1.7倍でした(2016-2026実測 n=6,166)／同じ倍率を当てはめた参考値は約4.1%(約257円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません\n📅 次回決算(推定) 2027-02-04頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=9401"
+    }
+  ]
 }
