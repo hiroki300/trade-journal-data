@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T23:56+09:00",
-  "as_of_date": "2026-12-03",
-  "as_of_price_date": "2026-12-03",
+  "generated_at": "2026-12-05T05:39+09:00",
+  "as_of_date": "2026-12-04",
+  "as_of_price_date": "2026-12-04",
   "is_business_day": true,
-  "fell_back_from": null,
+  "fell_back_from": "2026-12-05",
   "label": "開示イベント(値幅が広がりやすい・方向は不明)",
   "note": "その日に開示があった銘柄の機械抽出です。開示の内容は解釈していません。「この銘柄はふだんどれくらい動くか」は過去の実測にもとづく事実ですが、上がるか下がるかは分かりません。自前の survivorship-free 検証では、最も目立つ形 (寄りギャップ+4% かつ 出来高20日平均の2倍 かつ 陽線引け) のその後は市場調整後で +40日 -2.92% (n=16,362) でした。方向は予測できません。値幅の指標 (ATR・普段の値幅) は価格の派生量であり、表示のみで足切り・並び順・スコアには一切使っていません。閾値は pre-register 済で測定後に変更しません。値幅が大きいほど利益も損失も大きくなります。買いシグナルではありません。最終判断は決算短信等の一次情報でご自身で。",
   "direction_disclaimer": "※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。",
@@ -45,134 +45,172 @@
     }
   },
   "universe_size": 800,
-  "disclosures_fetched": 5,
-  "total_matched": 1,
-  "shown": 1,
+  "disclosures_fetched": 26,
+  "total_matched": 2,
+  "shown": 2,
   "truncated": false,
   "truncation_rule": "adv20_desc",
   "breadth": {
     "window": 20,
     "n_days": 20,
-    "today_candidates": 1,
-    "today_passed": 1,
-    "median_candidates": 3.5,
+    "today_candidates": 2,
+    "today_passed": 2,
+    "median_candidates": 2.5,
     "min_candidates": 0,
     "max_candidates": 60,
-    "rank_from_low": 6
+    "rank_from_low": 9
   },
   "diagnostics": {
-    "n_disclosures": 5,
+    "n_disclosures": 26,
     "doc_type_counts": {
-      "EarnForecastRevision": 2,
-      "3QFinancialStatements_NonConsolidated_JP": 1,
-      "2QFinancialStatements_Consolidated_JP": 1,
-      "1QFinancialStatements_Consolidated_JP": 1
+      "1QFinancialStatements_Consolidated_JP": 7,
+      "EarnForecastRevision": 6,
+      "2QFinancialStatements_Consolidated_JP": 4,
+      "FYFinancialStatements_Consolidated_JP": 3,
+      "3QFinancialStatements_Consolidated_JP": 3,
+      "DividendForecastRevision": 1,
+      "FYFinancialStatements_NonConsolidated_JP": 1,
+      "2QFinancialStatements_NonConsolidated_IFRS": 1
     },
     "class_counts": {
-      "earnings": 3,
-      "forecast_revision": 2
+      "earnings": 19,
+      "forecast_revision": 6,
+      "dividend_revision": 1
     },
     "excluded": {
-      "before_close": 0,
+      "before_close": 6,
       "no_disc_time": 0,
       "class_not_shown": 0,
-      "not_in_universe": 4,
+      "not_in_universe": 18,
       "price_floor": 0,
       "no_bars": 0
     },
-    "revision_status_counts": {
-      "ok": 1
-    },
-    "revision_direction_counts": {
-      "unchanged": 1
-    },
-    "revision_baseline_source": {
-      "same_fy": 1
-    },
+    "revision_status_counts": {},
+    "revision_direction_counts": {},
+    "revision_baseline_source": {},
     "volatility_populated": {
-      "atr14": 1,
-      "atr_pct": 1,
-      "normal_range_pct": 1
+      "atr14": 2,
+      "atr_pct": 2,
+      "normal_range_pct": 2
     },
     "ned_method_counts": {
-      "same_quarter_prev_year": 1
+      "same_quarter_prev_year": 2
     }
   },
   "events": [
     {
-      "code": "94010",
-      "ticker": "9401",
-      "name": "ＴＢＳホールディングス",
-      "sector": "情報･通信業",
+      "code": "90690",
+      "ticker": "9069",
+      "name": "センコーグループホールディングス",
+      "sector": "陸運業",
       "scale_cat": "TOPIX Mid400",
       "market": "プライム",
       "margin_type": "貸借",
       "event": {
-        "class": "forecast_revision",
-        "label_ja": "業績予想の修正",
-        "doc_type": "EarnForecastRevision",
-        "accounting": null,
-        "consolidated": null,
-        "period_type": "FY",
+        "class": "earnings",
+        "label_ja": "決算発表(2Q)",
+        "doc_type": "2QFinancialStatements_Consolidated_JP",
+        "accounting": "JP",
+        "consolidated": true,
+        "period_type": "2Q",
         "fy_end": "2027-03-31",
-        "disc_date": "2026-12-03",
+        "disc_date": "2026-12-04",
         "disc_time": "16:30",
         "after_close": true,
-        "disc_no": "20261202590752"
+        "disc_no": "20261204591779"
       },
-      "revision": {
-        "metric": "営業利益",
-        "field": "FOP",
-        "current": 23000000000.0,
-        "baseline": 23000000000.0,
-        "baseline_source": "same_fy",
-        "baseline_disc_date": "2026-11-06",
-        "delta_pct": 0.0,
-        "direction": "unchanged",
-        "status": "ok",
-        "flags": [],
-        "sales": {
-          "current": 435000000000.0,
-          "baseline": 435000000000.0,
-          "delta_pct": 0.0,
-          "direction": "unchanged",
-          "status": "ok"
-        }
-      },
-      "price": 6315.0,
-      "as_of_price": "2026-12-03",
+      "revision": null,
+      "price": 2252.5,
+      "as_of_price": "2026-12-04",
       "liquidity": {
-        "adv20_jpy": 1919926110.0,
-        "vol_avg20": 307895
+        "adv20_jpy": 955601972.5,
+        "vol_avg20": 408705
       },
       "volatility": {
-        "atr14": 144.29,
-        "atr_pct": 2.28,
-        "normal_range_pct": 2.4,
-        "normal_range_yen": 152,
+        "atr14": 53.21,
+        "atr_pct": 2.36,
+        "normal_range_pct": 2.35,
+        "normal_range_yen": 53,
         "range_window": 20,
         "bars_used": 20,
-        "stop_8pct_in_normal_days": 3.3,
-        "reference_multiplier": 1.69,
-        "reference_n": 6166
+        "stop_8pct_in_normal_days": 3.4,
+        "reference_multiplier": 2.03,
+        "reference_n": 40083
       },
       "next_earnings_estimate": {
-        "date": "2027-02-04",
+        "date": "2027-02-12",
         "method": "same_quarter_prev_year",
-        "anchor_disc_date": "2026-02-05",
+        "anchor_disc_date": "2026-02-13",
         "basis_days": 364,
         "label": "推定"
       },
       "streak": 1,
       "flags": [],
       "brief": {
-        "event": "2026-12-03 16:30(引け後)に 業績予想の修正／通期予想の数値は据え置き(他項目の修正)",
-        "volatility": "値動きは平均的(普段の1日の値幅 約2.4%＝約152円)／ATR14 144.3円(2.3%)／過去に業績予想の修正があった翌営業日は、その銘柄の普段の値幅の約1.7倍でした(2016-2026実測 n=6,166)／同じ倍率を当てはめた参考値は約4.1%(約257円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません",
-        "next_earnings": "次回決算(推定) 2027-02-04頃",
-        "link": "https://kabutan.jp/stock/?code=9401"
+        "event": "2026-12-04 16:30(引け後)に 決算発表(2Q)",
+        "volatility": "値動きは平均的(普段の1日の値幅 約2.4%＝約53円)／ATR14 53.2円(2.4%)／過去に決算発表(2Q)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約4.8%(約108円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません",
+        "next_earnings": "次回決算(推定) 2027-02-12頃",
+        "link": "https://kabutan.jp/stock/?code=9069"
       },
       "label": "開示イベント(値幅が広がりやすい・方向は不明)",
-      "text": "【ＴＢＳホールディングス(9401)】\n📣 2026-12-03 16:30(引け後)に 業績予想の修正／通期予想の数値は据え置き(他項目の修正)\n📏 値動きは平均的(普段の1日の値幅 約2.4%＝約152円)／ATR14 144.3円(2.3%)／過去に業績予想の修正があった翌営業日は、その銘柄の普段の値幅の約1.7倍でした(2016-2026実測 n=6,166)／同じ倍率を当てはめた参考値は約4.1%(約257円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません\n📅 次回決算(推定) 2027-02-04頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=9401"
+      "text": "【センコーグループホールディングス(9069)】\n📣 2026-12-04 16:30(引け後)に 決算発表(2Q)\n📏 値動きは平均的(普段の1日の値幅 約2.4%＝約53円)／ATR14 53.2円(2.4%)／過去に決算発表(2Q)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約4.8%(約108円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません\n📅 次回決算(推定) 2027-02-12頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=9069"
+    },
+    {
+      "code": "90080",
+      "ticker": "9008",
+      "name": "京王電鉄",
+      "sector": "陸運業",
+      "scale_cat": "TOPIX Mid400",
+      "market": "プライム",
+      "margin_type": "貸借",
+      "event": {
+        "class": "earnings",
+        "label_ja": "決算発表(2Q)",
+        "doc_type": "2QFinancialStatements_Consolidated_JP",
+        "accounting": "JP",
+        "consolidated": true,
+        "period_type": "2Q",
+        "fy_end": "2027-03-31",
+        "disc_date": "2026-12-04",
+        "disc_time": "15:30",
+        "after_close": true,
+        "disc_no": "20261203591514"
+      },
+      "revision": null,
+      "price": 729.2,
+      "as_of_price": "2026-12-04",
+      "liquidity": {
+        "adv20_jpy": 1617328233.5,
+        "vol_avg20": 2153720
+      },
+      "volatility": {
+        "atr14": 15.88,
+        "atr_pct": 2.18,
+        "normal_range_pct": 2.29,
+        "normal_range_yen": 17,
+        "range_window": 20,
+        "bars_used": 20,
+        "stop_8pct_in_normal_days": 3.5,
+        "reference_multiplier": 2.03,
+        "reference_n": 40083
+      },
+      "next_earnings_estimate": {
+        "date": "2027-02-08",
+        "method": "same_quarter_prev_year",
+        "anchor_disc_date": "2026-02-09",
+        "basis_days": 364,
+        "label": "推定"
+      },
+      "streak": 1,
+      "flags": [],
+      "brief": {
+        "event": "2026-12-04 15:30(引け後)に 決算発表(2Q)",
+        "volatility": "値動きは平均的(普段の1日の値幅 約2.3%＝約17円)／ATR14 15.9円(2.2%)／過去に決算発表(2Q)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約4.6%(約35円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません",
+        "next_earnings": "次回決算(推定) 2027-02-08頃",
+        "link": "https://kabutan.jp/stock/?code=9008"
+      },
+      "label": "開示イベント(値幅が広がりやすい・方向は不明)",
+      "text": "【京王電鉄(9008)】\n📣 2026-12-04 15:30(引け後)に 決算発表(2Q)\n📏 値動きは平均的(普段の1日の値幅 約2.3%＝約17円)／ATR14 15.9円(2.2%)／過去に決算発表(2Q)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約4.6%(約35円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません\n📅 次回決算(推定) 2027-02-08頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=9008"
     }
   ]
 }
