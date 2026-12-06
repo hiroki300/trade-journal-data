@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:54+09:00",
+  "generated_at": "2026-12-06T18:56+09:00",
   "n_trades": 50,
   "n_trades_in_window": 38,
   "n_trades_out_of_window": 12,
@@ -15,7 +15,7 @@
     "sd": 1.294,
     "se": 0.236
   },
-  "baseline_avg_rr": -0.035,
+  "baseline_avg_rr": -0.079,
   "paired": {
     "n_paired": 28,
     "n_unmatched": 2,
@@ -30,14 +30,14 @@
     "_note": "主ゲート: 同週baselineを差引いた人間の超過R (レジーム相殺・N=トレード数。同週baseline 3件未満の縮退週は unmatched 扱い)"
   },
   "decomposition": {
-    "n": 29,
-    "avg_rr_after_friction": 0.057,
+    "n": 30,
+    "avg_rr_after_friction": 0.014,
     "ci95": {
-      "lo": -0.404,
-      "hi": 0.509
+      "lo": -0.432,
+      "hi": 0.478
     },
-    "sd": 1.281,
-    "se": 0.238,
+    "sd": 1.28,
+    "se": 0.234,
     "_note": "分析専用: 人間選定×機械執行。選定エッジの切り分け (選定に還流しない)"
   },
   "out_of_window": {
@@ -57,10 +57,10 @@
     "_note": "計測母集団 = entry_date ≥ 2026-06-08 (機械baseline の最初の entry 日 = 初回snapshot 2026-06-06/06-07 の翌営業日)。これより前の entry は同週baselineが存在せず主ゲート(週マッチ)で永久にペア化できないため、母集団から外し out_of_window に別掲する (記録は消さない=見送りと同じ別カウント扱い)。2026-07-28 固定 — 当時 n_paired=1 で停止規則の読み値節目に未到達、かつ除外側の平均は母集団側より高い (=ゲートは厳しくなる方向) ため goalpost 移動に当たらない。"
   },
   "direct": {
-    "delta_vs_baseline": 0.262,
+    "delta_vs_baseline": 0.306,
     "_note": "参考: 独立2標本の差 (レジーム未調整=ノイズ最大)"
   },
-  "delta_vs_baseline": 0.262,
+  "delta_vs_baseline": 0.306,
   "beats_baseline": true,
   "meets_criterion": true,
   "meets_expansion": false,
