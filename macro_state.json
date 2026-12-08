@@ -1,13 +1,13 @@
 {
-  "regime": "storm",
-  "threshold_adjustment": 2,
-  "hv_20d": 34.2,
-  "ma25_dev": 1.25,
+  "regime": "caution",
+  "threshold_adjustment": 1,
+  "hv_20d": 23.8,
+  "ma25_dev": 0.84,
   "trend": "uptrend",
-  "trend_spread_pct": 1.35,
+  "trend_spread_pct": 1.56,
   "reasons": [
-    "⛈HV34.2% (ストーム域、乱高下相場)"
+    "⚠️HV23.8% (警戒域)"
   ],
-  "summary": "⛈ レジーム:STORM | TOPIX HV34.2% / MA25乖離1.25% / uptrend\n⛈HV34.2% (ストーム域、乱高下相場)",
-  "evaluated_at": "2026-12-07T13:25+09:00"
+  "summary": "🟡 レジーム:CAUTION | TOPIX HV23.8% / MA25乖離0.84% / uptrend\n⚠️HV23.8% (警戒域)",
+  "evaluated_at": "2026-12-08T16:49+09:00"
 }
