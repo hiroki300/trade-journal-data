@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T08:27+09:00",
-  "as_of_date": "2026-12-08",
-  "as_of_price_date": "2026-12-08",
+  "generated_at": "2026-12-10T11:49+09:00",
+  "as_of_date": "2026-12-09",
+  "as_of_price_date": "2026-12-09",
   "is_business_day": true,
-  "fell_back_from": "2026-12-09",
+  "fell_back_from": "2026-12-10",
   "label": "開示イベント(値幅が広がりやすい・方向は不明)",
   "note": "その日に開示があった銘柄の機械抽出です。開示の内容は解釈していません。「この銘柄はふだんどれくらい動くか」は過去の実測にもとづく事実ですが、上がるか下がるかは分かりません。自前の survivorship-free 検証では、最も目立つ形 (寄りギャップ+4% かつ 出来高20日平均の2倍 かつ 陽線引け) のその後は市場調整後で +40日 -2.92% (n=16,362) でした。方向は予測できません。値幅の指標 (ATR・普段の値幅) は価格の派生量であり、表示のみで足切り・並び順・スコアには一切使っていません。閾値は pre-register 済で測定後に変更しません。値幅が大きいほど利益も損失も大きくなります。買いシグナルではありません。最終判断は決算短信等の一次情報でご自身で。",
   "direction_disclaimer": "※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。",
@@ -45,39 +45,45 @@
     }
   },
   "universe_size": 800,
-  "disclosures_fetched": 12,
-  "total_matched": 1,
-  "shown": 1,
+  "disclosures_fetched": 14,
+  "total_matched": 2,
+  "shown": 2,
   "truncated": false,
   "truncation_rule": "adv20_desc",
   "breadth": {
     "window": 20,
     "n_days": 20,
-    "today_candidates": 1,
-    "today_passed": 1,
+    "today_candidates": 2,
+    "today_passed": 2,
     "median_candidates": 1.5,
     "min_candidates": 0,
     "max_candidates": 60,
-    "rank_from_low": 6
+    "rank_from_low": 11
   },
   "diagnostics": {
-    "n_disclosures": 12,
+    "n_disclosures": 14,
     "doc_type_counts": {
-      "EarnForecastRevision": 4,
-      "3QFinancialStatements_Consolidated_JP": 3,
-      "2QFinancialStatements_Consolidated_JP": 3,
-      "1QFinancialStatements_NonConsolidated_JP": 1,
-      "FYFinancialStatements_Consolidated_JP": 1
+      "2QFinancialStatements_Consolidated_JP": 2,
+      "DividendForecastRevision": 2,
+      "3QFinancialStatements_Consolidated_JP": 2,
+      "EarnForecastRevision": 2,
+      "3QFinancialStatements_NonConsolidated_JP": 1,
+      "FYFinancialStatements_Consolidated_JP": 1,
+      "2QFinancialStatements_NonConsolidated_JP": 1,
+      "FYFinancialStatements_NonConsolidated_JP": 1,
+      "FYFinancialStatements_Consolidated_IFRS": 1,
+      "1QFinancialStatements_NonConsolidated_JP": 1
     },
     "class_counts": {
-      "earnings": 8,
-      "forecast_revision": 4
+      "earnings": 10,
+      "dividend_revision": 2,
+      "forecast_revision": 2
     },
     "excluded": {
       "before_close": 3,
       "no_disc_time": 0,
       "class_not_shown": 0,
-      "not_in_universe": 8,
+      "not_in_universe": 9,
       "price_floor": 0,
       "no_bars": 0
     },
@@ -85,71 +91,128 @@
     "revision_direction_counts": {},
     "revision_baseline_source": {},
     "volatility_populated": {
-      "atr14": 1,
-      "atr_pct": 1,
-      "normal_range_pct": 1
+      "atr14": 2,
+      "atr_pct": 2,
+      "normal_range_pct": 2
     },
     "ned_method_counts": {
-      "same_quarter_prev_year": 1
+      "same_quarter_prev_year": 2
     }
   },
   "events": [
     {
-      "code": "63870",
-      "ticker": "6387",
-      "name": "サムコ",
-      "sector": "機械",
-      "scale_cat": "TOPIX Small 2",
+      "code": "79360",
+      "ticker": "7936",
+      "name": "アシックス",
+      "sector": "その他製品",
+      "scale_cat": "TOPIX Large70",
       "market": "プライム",
-      "margin_type": "信用",
+      "margin_type": "貸借",
       "event": {
-        "class": "earnings",
-        "label_ja": "決算発表(1Q)",
-        "doc_type": "1QFinancialStatements_NonConsolidated_JP",
-        "accounting": "JP",
-        "consolidated": false,
-        "period_type": "1Q",
-        "fy_end": "2027-07-31",
-        "disc_date": "2026-12-08",
+        "class": "dividend_revision",
+        "label_ja": "配当予想の修正",
+        "doc_type": "DividendForecastRevision",
+        "accounting": null,
+        "consolidated": null,
+        "period_type": "FY",
+        "fy_end": "2026-12-31",
+        "disc_date": "2026-12-09",
         "disc_time": "15:30",
         "after_close": true,
-        "disc_no": "20261208592967"
+        "disc_no": "20261208592969"
       },
       "revision": null,
-      "price": 6470.0,
-      "as_of_price": "2026-12-08",
+      "price": 4158.0,
+      "as_of_price": "2026-12-09",
       "liquidity": {
-        "adv20_jpy": 821669300.0,
-        "vol_avg20": 134890
+        "adv20_jpy": 32730744085.0,
+        "vol_avg20": 7561505
       },
       "volatility": {
-        "atr14": 591.43,
-        "atr_pct": 9.14,
-        "normal_range_pct": 8.17,
-        "normal_range_yen": 528,
+        "atr14": 148.93,
+        "atr_pct": 3.58,
+        "normal_range_pct": 4.54,
+        "normal_range_yen": 189,
         "range_window": 20,
         "bars_used": 20,
-        "stop_8pct_in_normal_days": 1.0,
-        "reference_multiplier": 2.03,
-        "reference_n": 40083
+        "stop_8pct_in_normal_days": 1.8,
+        "reference_multiplier": null,
+        "reference_n": null
       },
       "next_earnings_estimate": {
-        "date": "2027-03-11",
+        "date": "2027-02-12",
         "method": "same_quarter_prev_year",
-        "anchor_disc_date": "2026-03-12",
+        "anchor_disc_date": "2026-02-13",
         "basis_days": 364,
         "label": "推定"
       },
       "streak": 1,
       "flags": [],
       "brief": {
-        "event": "2026-12-08 15:30(引け後)に 決算発表(1Q)",
-        "volatility": "値動きはかなり大きい(普段の1日の値幅 約8.2%＝約528円)／ATR14 591.4円(9.1%)／過去に決算発表(1Q)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約16.6%(約1,072円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません",
-        "next_earnings": "次回決算(推定) 2027-03-11頃",
-        "link": "https://kabutan.jp/stock/?code=6387"
+        "event": "2026-12-09 15:30(引け後)に 配当予想の修正",
+        "volatility": "値動きはかなり大きい(普段の1日の値幅 約4.5%＝約189円)／ATR14 148.9円(3.6%)",
+        "next_earnings": "次回決算(推定) 2027-02-12頃",
+        "link": "https://kabutan.jp/stock/?code=7936"
       },
       "label": "開示イベント(値幅が広がりやすい・方向は不明)",
-      "text": "【サムコ(6387)】\n📣 2026-12-08 15:30(引け後)に 決算発表(1Q)\n📏 値動きはかなり大きい(普段の1日の値幅 約8.2%＝約528円)／ATR14 591.4円(9.1%)／過去に決算発表(1Q)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約16.6%(約1,072円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません\n📅 次回決算(推定) 2027-03-11頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=6387"
+      "text": "【アシックス(7936)】\n📣 2026-12-09 15:30(引け後)に 配当予想の修正\n📏 値動きはかなり大きい(普段の1日の値幅 約4.5%＝約189円)／ATR14 148.9円(3.6%)\n📅 次回決算(推定) 2027-02-12頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=7936"
+    },
+    {
+      "code": "50320",
+      "ticker": "5032",
+      "name": "ＡＮＹＣＯＬＯＲ",
+      "sector": "情報･通信業",
+      "scale_cat": "TOPIX Small 1",
+      "market": "プライム",
+      "margin_type": "貸借",
+      "event": {
+        "class": "earnings",
+        "label_ja": "決算発表(2Q)",
+        "doc_type": "2QFinancialStatements_NonConsolidated_JP",
+        "accounting": "JP",
+        "consolidated": false,
+        "period_type": "2Q",
+        "fy_end": "2027-04-30",
+        "disc_date": "2026-12-09",
+        "disc_time": "15:30",
+        "after_close": true,
+        "disc_no": "20261209593705"
+      },
+      "revision": null,
+      "price": 2900.0,
+      "as_of_price": "2026-12-09",
+      "liquidity": {
+        "adv20_jpy": 1156280605.0,
+        "vol_avg20": 386175
+      },
+      "volatility": {
+        "atr14": 83.0,
+        "atr_pct": 2.86,
+        "normal_range_pct": 2.89,
+        "normal_range_yen": 84,
+        "range_window": 20,
+        "bars_used": 20,
+        "stop_8pct_in_normal_days": 2.8,
+        "reference_multiplier": 2.03,
+        "reference_n": 40083
+      },
+      "next_earnings_estimate": {
+        "date": "2027-03-10",
+        "method": "same_quarter_prev_year",
+        "anchor_disc_date": "2026-03-11",
+        "basis_days": 364,
+        "label": "推定"
+      },
+      "streak": 1,
+      "flags": [],
+      "brief": {
+        "event": "2026-12-09 15:30(引け後)に 決算発表(2Q)",
+        "volatility": "値動きは大きい方(普段の1日の値幅 約2.9%＝約84円)／ATR14 83.0円(2.9%)／過去に決算発表(2Q)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約5.9%(約171円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません",
+        "next_earnings": "次回決算(推定) 2027-03-10頃",
+        "link": "https://kabutan.jp/stock/?code=5032"
+      },
+      "label": "開示イベント(値幅が広がりやすい・方向は不明)",
+      "text": "【ＡＮＹＣＯＬＯＲ(5032)】\n📣 2026-12-09 15:30(引け後)に 決算発表(2Q)\n📏 値動きは大きい方(普段の1日の値幅 約2.9%＝約84円)／ATR14 83.0円(2.9%)／過去に決算発表(2Q)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約5.9%(約171円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません\n📅 次回決算(推定) 2027-03-10頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=5032"
     }
   ]
 }
