@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T11:49+09:00",
-  "as_of_date": "2026-12-09",
-  "as_of_price_date": "2026-12-09",
+  "generated_at": "2026-12-11T14:43+09:00",
+  "as_of_date": "2026-12-10",
+  "as_of_price_date": "2026-12-10",
   "is_business_day": true,
-  "fell_back_from": "2026-12-10",
+  "fell_back_from": "2026-12-11",
   "label": "開示イベント(値幅が広がりやすい・方向は不明)",
   "note": "その日に開示があった銘柄の機械抽出です。開示の内容は解釈していません。「この銘柄はふだんどれくらい動くか」は過去の実測にもとづく事実ですが、上がるか下がるかは分かりません。自前の survivorship-free 検証では、最も目立つ形 (寄りギャップ+4% かつ 出来高20日平均の2倍 かつ 陽線引け) のその後は市場調整後で +40日 -2.92% (n=16,362) でした。方向は予測できません。値幅の指標 (ATR・普段の値幅) は価格の派生量であり、表示のみで足切り・並び順・スコアには一切使っていません。閾値は pre-register 済で測定後に変更しません。値幅が大きいほど利益も損失も大きくなります。買いシグナルではありません。最終判断は決算短信等の一次情報でご自身で。",
   "direction_disclaimer": "※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。",
@@ -45,154 +45,159 @@
     }
   },
   "universe_size": 800,
-  "disclosures_fetched": 14,
-  "total_matched": 2,
-  "shown": 2,
+  "disclosures_fetched": 43,
+  "total_matched": 6,
+  "shown": 6,
   "truncated": false,
   "truncation_rule": "adv20_desc",
   "breadth": {
     "window": 20,
     "n_days": 20,
-    "today_candidates": 2,
-    "today_passed": 2,
+    "today_candidates": 6,
+    "today_passed": 6,
     "median_candidates": 1.5,
     "min_candidates": 0,
     "max_candidates": 60,
-    "rank_from_low": 11
+    "rank_from_low": 16
   },
   "diagnostics": {
-    "n_disclosures": 14,
+    "n_disclosures": 43,
     "doc_type_counts": {
-      "2QFinancialStatements_Consolidated_JP": 2,
-      "DividendForecastRevision": 2,
-      "3QFinancialStatements_Consolidated_JP": 2,
-      "EarnForecastRevision": 2,
-      "3QFinancialStatements_NonConsolidated_JP": 1,
-      "FYFinancialStatements_Consolidated_JP": 1,
-      "2QFinancialStatements_NonConsolidated_JP": 1,
+      "3QFinancialStatements_Consolidated_JP": 13,
+      "1QFinancialStatements_Consolidated_JP": 8,
+      "FYFinancialStatements_Consolidated_JP": 5,
+      "EarnForecastRevision": 5,
+      "2QFinancialStatements_Consolidated_JP": 4,
+      "3QFinancialStatements_NonConsolidated_JP": 3,
       "FYFinancialStatements_NonConsolidated_JP": 1,
-      "FYFinancialStatements_Consolidated_IFRS": 1,
-      "1QFinancialStatements_NonConsolidated_JP": 1
+      "2QFinancialStatements_NonConsolidated_JP": 1,
+      "DividendForecastRevision": 1,
+      "1QFinancialStatements_NonConsolidated_JP": 1,
+      "FYFinancialStatements_Consolidated_IFRS": 1
     },
     "class_counts": {
-      "earnings": 10,
-      "dividend_revision": 2,
-      "forecast_revision": 2
+      "earnings": 37,
+      "forecast_revision": 5,
+      "dividend_revision": 1
     },
     "excluded": {
-      "before_close": 3,
+      "before_close": 9,
       "no_disc_time": 0,
       "class_not_shown": 0,
-      "not_in_universe": 9,
+      "not_in_universe": 28,
       "price_floor": 0,
       "no_bars": 0
     },
-    "revision_status_counts": {},
+    "revision_status_counts": {
+      "no_fop": 1
+    },
     "revision_direction_counts": {},
     "revision_baseline_source": {},
     "volatility_populated": {
-      "atr14": 2,
-      "atr_pct": 2,
-      "normal_range_pct": 2
+      "atr14": 5,
+      "atr_pct": 5,
+      "normal_range_pct": 5
     },
     "ned_method_counts": {
-      "same_quarter_prev_year": 2
+      "same_quarter_prev_year": 4,
+      "none": 1,
+      "median_interval": 1
     }
   },
   "events": [
     {
-      "code": "79360",
-      "ticker": "7936",
-      "name": "アシックス",
-      "sector": "その他製品",
-      "scale_cat": "TOPIX Large70",
-      "market": "プライム",
-      "margin_type": "貸借",
-      "event": {
-        "class": "dividend_revision",
-        "label_ja": "配当予想の修正",
-        "doc_type": "DividendForecastRevision",
-        "accounting": null,
-        "consolidated": null,
-        "period_type": "FY",
-        "fy_end": "2026-12-31",
-        "disc_date": "2026-12-09",
-        "disc_time": "15:30",
-        "after_close": true,
-        "disc_no": "20261208592969"
-      },
-      "revision": null,
-      "price": 4158.0,
-      "as_of_price": "2026-12-09",
-      "liquidity": {
-        "adv20_jpy": 32730744085.0,
-        "vol_avg20": 7561505
-      },
-      "volatility": {
-        "atr14": 148.93,
-        "atr_pct": 3.58,
-        "normal_range_pct": 4.54,
-        "normal_range_yen": 189,
-        "range_window": 20,
-        "bars_used": 20,
-        "stop_8pct_in_normal_days": 1.8,
-        "reference_multiplier": null,
-        "reference_n": null
-      },
-      "next_earnings_estimate": {
-        "date": "2027-02-12",
-        "method": "same_quarter_prev_year",
-        "anchor_disc_date": "2026-02-13",
-        "basis_days": 364,
-        "label": "推定"
-      },
-      "streak": 1,
-      "flags": [],
-      "brief": {
-        "event": "2026-12-09 15:30(引け後)に 配当予想の修正",
-        "volatility": "値動きはかなり大きい(普段の1日の値幅 約4.5%＝約189円)／ATR14 148.9円(3.6%)",
-        "next_earnings": "次回決算(推定) 2027-02-12頃",
-        "link": "https://kabutan.jp/stock/?code=7936"
-      },
-      "label": "開示イベント(値幅が広がりやすい・方向は不明)",
-      "text": "【アシックス(7936)】\n📣 2026-12-09 15:30(引け後)に 配当予想の修正\n📏 値動きはかなり大きい(普段の1日の値幅 約4.5%＝約189円)／ATR14 148.9円(3.6%)\n📅 次回決算(推定) 2027-02-12頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=7936"
-    },
-    {
-      "code": "50320",
-      "ticker": "5032",
-      "name": "ＡＮＹＣＯＬＯＲ",
-      "sector": "情報･通信業",
+      "code": "96270",
+      "ticker": "9627",
+      "name": "アインホールディングス",
+      "sector": "小売業",
       "scale_cat": "TOPIX Small 1",
       "market": "プライム",
       "margin_type": "貸借",
       "event": {
         "class": "earnings",
         "label_ja": "決算発表(2Q)",
-        "doc_type": "2QFinancialStatements_NonConsolidated_JP",
+        "doc_type": "2QFinancialStatements_Consolidated_JP",
         "accounting": "JP",
-        "consolidated": false,
+        "consolidated": true,
         "period_type": "2Q",
         "fy_end": "2027-04-30",
-        "disc_date": "2026-12-09",
+        "disc_date": "2026-12-10",
         "disc_time": "15:30",
         "after_close": true,
-        "disc_no": "20261209593705"
+        "disc_no": "20261210594275"
       },
       "revision": null,
-      "price": 2900.0,
-      "as_of_price": "2026-12-09",
+      "price": 5300.0,
+      "as_of_price": "2026-12-10",
       "liquidity": {
-        "adv20_jpy": 1156280605.0,
-        "vol_avg20": 386175
+        "adv20_jpy": 623688250.0,
+        "vol_avg20": 118455
       },
       "volatility": {
-        "atr14": 83.0,
-        "atr_pct": 2.86,
-        "normal_range_pct": 2.89,
-        "normal_range_yen": 84,
+        "atr14": 156.79,
+        "atr_pct": 2.96,
+        "normal_range_pct": 2.68,
+        "normal_range_yen": 142,
         "range_window": 20,
         "bars_used": 20,
-        "stop_8pct_in_normal_days": 2.8,
+        "stop_8pct_in_normal_days": 3.0,
+        "reference_multiplier": 2.03,
+        "reference_n": 40083
+      },
+      "next_earnings_estimate": {
+        "date": "2027-03-16",
+        "method": "same_quarter_prev_year",
+        "anchor_disc_date": "2026-03-17",
+        "basis_days": 364,
+        "label": "推定"
+      },
+      "streak": 1,
+      "flags": [],
+      "brief": {
+        "event": "2026-12-10 15:30(引け後)に 決算発表(2Q)",
+        "volatility": "値動きは大きい方(普段の1日の値幅 約2.7%＝約142円)／ATR14 156.8円(3.0%)／過去に決算発表(2Q)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約5.4%(約288円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません",
+        "next_earnings": "次回決算(推定) 2027-03-16頃",
+        "link": "https://kabutan.jp/stock/?code=9627"
+      },
+      "label": "開示イベント(値幅が広がりやすい・方向は不明)",
+      "text": "【アインホールディングス(9627)】\n📣 2026-12-10 15:30(引け後)に 決算発表(2Q)\n📏 値動きは大きい方(普段の1日の値幅 約2.7%＝約142円)／ATR14 156.8円(3.0%)／過去に決算発表(2Q)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約5.4%(約288円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません\n📅 次回決算(推定) 2027-03-16頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=9627"
+    },
+    {
+      "code": "69660",
+      "ticker": "6966",
+      "name": "三井ハイテック",
+      "sector": "電気機器",
+      "scale_cat": "TOPIX Small 1",
+      "market": "プライム",
+      "margin_type": "貸借",
+      "event": {
+        "class": "earnings",
+        "label_ja": "決算発表(3Q)",
+        "doc_type": "3QFinancialStatements_Consolidated_JP",
+        "accounting": "JP",
+        "consolidated": true,
+        "period_type": "3Q",
+        "fy_end": "2027-01-31",
+        "disc_date": "2026-12-10",
+        "disc_time": "15:30",
+        "after_close": true,
+        "disc_no": "20261209594055"
+      },
+      "revision": null,
+      "price": 749.0,
+      "as_of_price": "2026-12-10",
+      "liquidity": {
+        "adv20_jpy": 1171319050.0,
+        "vol_avg20": 1561475
+      },
+      "volatility": {
+        "atr14": 37.36,
+        "atr_pct": 4.99,
+        "normal_range_pct": 4.23,
+        "normal_range_yen": 32,
+        "range_window": 20,
+        "bars_used": 20,
+        "stop_8pct_in_normal_days": 1.9,
         "reference_multiplier": 2.03,
         "reference_n": 40083
       },
@@ -206,13 +211,253 @@
       "streak": 1,
       "flags": [],
       "brief": {
-        "event": "2026-12-09 15:30(引け後)に 決算発表(2Q)",
-        "volatility": "値動きは大きい方(普段の1日の値幅 約2.9%＝約84円)／ATR14 83.0円(2.9%)／過去に決算発表(2Q)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約5.9%(約171円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません",
+        "event": "2026-12-10 15:30(引け後)に 決算発表(3Q)",
+        "volatility": "値動きはかなり大きい(普段の1日の値幅 約4.2%＝約32円)／ATR14 37.4円(5.0%)／過去に決算発表(3Q)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約8.6%(約65円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません",
         "next_earnings": "次回決算(推定) 2027-03-10頃",
-        "link": "https://kabutan.jp/stock/?code=5032"
+        "link": "https://kabutan.jp/stock/?code=6966"
       },
       "label": "開示イベント(値幅が広がりやすい・方向は不明)",
-      "text": "【ＡＮＹＣＯＬＯＲ(5032)】\n📣 2026-12-09 15:30(引け後)に 決算発表(2Q)\n📏 値動きは大きい方(普段の1日の値幅 約2.9%＝約84円)／ATR14 83.0円(2.9%)／過去に決算発表(2Q)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約5.9%(約171円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません\n📅 次回決算(推定) 2027-03-10頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=5032"
+      "text": "【三井ハイテック(6966)】\n📣 2026-12-10 15:30(引け後)に 決算発表(3Q)\n📏 値動きはかなり大きい(普段の1日の値幅 約4.2%＝約32円)／ATR14 37.4円(5.0%)／過去に決算発表(3Q)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約8.6%(約65円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません\n📅 次回決算(推定) 2027-03-10頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=6966"
+    },
+    {
+      "code": "657A0",
+      "ticker": "657A",
+      "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎｅｒｓ",
+      "sector": "証券･商品先物取引業",
+      "scale_cat": "-",
+      "market": "グロース",
+      "margin_type": "信用",
+      "event": {
+        "class": "earnings",
+        "label_ja": "決算発表(通期)",
+        "doc_type": "FYFinancialStatements_Consolidated_JP",
+        "accounting": "JP",
+        "consolidated": true,
+        "period_type": "FY",
+        "fy_end": "2026-10-31",
+        "disc_date": "2026-12-10",
+        "disc_time": "15:30",
+        "after_close": true,
+        "disc_no": "20261207592857"
+      },
+      "revision": null,
+      "price": 559.0,
+      "as_of_price": "2026-12-10",
+      "liquidity": {
+        "adv20_jpy": 1289560264.2857144,
+        "vol_avg20": 2904893
+      },
+      "volatility": {
+        "atr14": null,
+        "atr_pct": null,
+        "normal_range_pct": null,
+        "normal_range_yen": null,
+        "range_window": 20,
+        "bars_used": 14,
+        "stop_8pct_in_normal_days": null,
+        "reference_multiplier": 2.03,
+        "reference_n": 40083
+      },
+      "next_earnings_estimate": null,
+      "streak": 1,
+      "flags": [],
+      "brief": {
+        "event": "2026-12-10 15:30(引け後)に 決算発表(通期)",
+        "volatility": "値幅データ不足(バーが足りません)",
+        "next_earnings": "",
+        "link": "https://kabutan.jp/stock/?code=657A"
+      },
+      "label": "開示イベント(値幅が広がりやすい・方向は不明)",
+      "text": "【ＨｉＪｏＪｏ　Ｐａｒｔｎｅｒｓ(657A)】\n📣 2026-12-10 15:30(引け後)に 決算発表(通期)\n📏 値幅データ不足(バーが足りません)\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=657A"
+    },
+    {
+      "code": "34910",
+      "ticker": "3491",
+      "name": "ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
+      "sector": "不動産業",
+      "scale_cat": "TOPIX Small 2",
+      "market": "プライム",
+      "margin_type": "信用",
+      "event": {
+        "class": "earnings",
+        "label_ja": "決算発表(通期)",
+        "doc_type": "FYFinancialStatements_Consolidated_IFRS",
+        "accounting": "IFRS",
+        "consolidated": true,
+        "period_type": "FY",
+        "fy_end": "2026-10-31",
+        "disc_date": "2026-12-10",
+        "disc_time": "15:30",
+        "after_close": true,
+        "disc_no": "20261210594329"
+      },
+      "revision": null,
+      "price": 1372.0,
+      "as_of_price": "2026-12-10",
+      "liquidity": {
+        "adv20_jpy": 781548255.0,
+        "vol_avg20": 568595
+      },
+      "volatility": {
+        "atr14": 82.07,
+        "atr_pct": 5.98,
+        "normal_range_pct": 5.11,
+        "normal_range_yen": 70,
+        "range_window": 20,
+        "bars_used": 20,
+        "stop_8pct_in_normal_days": 1.6,
+        "reference_multiplier": 2.03,
+        "reference_n": 40083
+      },
+      "next_earnings_estimate": {
+        "date": "2027-03-16",
+        "method": "same_quarter_prev_year",
+        "anchor_disc_date": "2026-03-17",
+        "basis_days": 364,
+        "label": "推定"
+      },
+      "streak": 1,
+      "flags": [],
+      "brief": {
+        "event": "2026-12-10 15:30(引け後)に 決算発表(通期)",
+        "volatility": "値動きはかなり大きい(普段の1日の値幅 約5.1%＝約70円)／ATR14 82.1円(6.0%)／過去に決算発表(通期)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約10.4%(約142円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません",
+        "next_earnings": "次回決算(推定) 2027-03-16頃",
+        "link": "https://kabutan.jp/stock/?code=3491"
+      },
+      "label": "開示イベント(値幅が広がりやすい・方向は不明)",
+      "text": "【ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ(3491)】\n📣 2026-12-10 15:30(引け後)に 決算発表(通期)\n📏 値動きはかなり大きい(普段の1日の値幅 約5.1%＝約70円)／ATR14 82.1円(6.0%)／過去に決算発表(通期)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約10.4%(約142円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません\n📅 次回決算(推定) 2027-03-16頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=3491"
+    },
+    {
+      "code": "34910",
+      "ticker": "3491",
+      "name": "ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
+      "sector": "不動産業",
+      "scale_cat": "TOPIX Small 2",
+      "market": "プライム",
+      "margin_type": "信用",
+      "event": {
+        "class": "forecast_revision",
+        "label_ja": "業績予想の修正",
+        "doc_type": "EarnForecastRevision",
+        "accounting": null,
+        "consolidated": null,
+        "period_type": "FY",
+        "fy_end": "2026-10-31",
+        "disc_date": "2026-12-10",
+        "disc_time": "15:30",
+        "after_close": true,
+        "disc_no": "20261210594603"
+      },
+      "revision": {
+        "metric": null,
+        "field": null,
+        "current": null,
+        "baseline": null,
+        "baseline_source": null,
+        "baseline_disc_date": null,
+        "delta_pct": null,
+        "direction": null,
+        "status": "no_fop",
+        "flags": [],
+        "sales": {
+          "current": null,
+          "baseline": null,
+          "delta_pct": null,
+          "direction": null,
+          "status": "no_fop"
+        }
+      },
+      "price": 1372.0,
+      "as_of_price": "2026-12-10",
+      "liquidity": {
+        "adv20_jpy": 781548255.0,
+        "vol_avg20": 568595
+      },
+      "volatility": {
+        "atr14": 82.07,
+        "atr_pct": 5.98,
+        "normal_range_pct": 5.11,
+        "normal_range_yen": 70,
+        "range_window": 20,
+        "bars_used": 20,
+        "stop_8pct_in_normal_days": 1.6,
+        "reference_multiplier": 1.69,
+        "reference_n": 6166
+      },
+      "next_earnings_estimate": {
+        "date": "2027-03-16",
+        "method": "same_quarter_prev_year",
+        "anchor_disc_date": "2026-03-17",
+        "basis_days": 364,
+        "label": "推定"
+      },
+      "streak": 1,
+      "flags": [],
+      "brief": {
+        "event": "2026-12-10 15:30(引け後)に 業績予想の修正／修正幅は取得できませんでした(通期の数値が開示に含まれていません)",
+        "volatility": "値動きはかなり大きい(普段の1日の値幅 約5.1%＝約70円)／ATR14 82.1円(6.0%)／過去に業績予想の修正があった翌営業日は、その銘柄の普段の値幅の約1.7倍でした(2016-2026実測 n=6,166)／同じ倍率を当てはめた参考値は約8.6%(約118円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません",
+        "next_earnings": "次回決算(推定) 2027-03-16頃",
+        "link": "https://kabutan.jp/stock/?code=3491"
+      },
+      "label": "開示イベント(値幅が広がりやすい・方向は不明)",
+      "text": "【ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ(3491)】\n📣 2026-12-10 15:30(引け後)に 業績予想の修正／修正幅は取得できませんでした(通期の数値が開示に含まれていません)\n📏 値動きはかなり大きい(普段の1日の値幅 約5.1%＝約70円)／ATR14 82.1円(6.0%)／過去に業績予想の修正があった翌営業日は、その銘柄の普段の値幅の約1.7倍でした(2016-2026実測 n=6,166)／同じ倍率を当てはめた参考値は約8.6%(約118円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません\n📅 次回決算(推定) 2027-03-16頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=3491"
+    },
+    {
+      "code": "215A0",
+      "ticker": "215A",
+      "name": "タイミー",
+      "sector": "サービス業",
+      "scale_cat": "TOPIX Small 1",
+      "market": "グロース",
+      "margin_type": "貸借",
+      "event": {
+        "class": "earnings",
+        "label_ja": "決算発表(2Q)",
+        "doc_type": "2QFinancialStatements_Consolidated_JP",
+        "accounting": "JP",
+        "consolidated": true,
+        "period_type": "2Q",
+        "fy_end": "2027-04-30",
+        "disc_date": "2026-12-10",
+        "disc_time": "15:30",
+        "after_close": true,
+        "disc_no": "20261210594444"
+      },
+      "revision": null,
+      "price": 1315.0,
+      "as_of_price": "2026-12-10",
+      "liquidity": {
+        "adv20_jpy": 1593474240.0,
+        "vol_avg20": 1219980
+      },
+      "volatility": {
+        "atr14": 52.36,
+        "atr_pct": 3.98,
+        "normal_range_pct": 3.57,
+        "normal_range_yen": 47,
+        "range_window": 20,
+        "bars_used": 20,
+        "stop_8pct_in_normal_days": 2.2,
+        "reference_multiplier": 2.03,
+        "reference_n": 40083
+      },
+      "next_earnings_estimate": {
+        "date": "2027-03-11",
+        "method": "median_interval",
+        "anchor_disc_date": "2026-12-10",
+        "basis_days": 91,
+        "label": "推定"
+      },
+      "streak": 1,
+      "flags": [],
+      "brief": {
+        "event": "2026-12-10 15:30(引け後)に 決算発表(2Q)",
+        "volatility": "値動きは大きい方(普段の1日の値幅 約3.6%＝約47円)／ATR14 52.4円(4.0%)／過去に決算発表(2Q)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約7.2%(約95円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません",
+        "next_earnings": "次回決算(推定) 2027-03-11頃",
+        "link": "https://kabutan.jp/stock/?code=215A"
+      },
+      "label": "開示イベント(値幅が広がりやすい・方向は不明)",
+      "text": "【タイミー(215A)】\n📣 2026-12-10 15:30(引け後)に 決算発表(2Q)\n📏 値動きは大きい方(普段の1日の値幅 約3.6%＝約47円)／ATR14 52.4円(4.0%)／過去に決算発表(2Q)があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした(2016-2026実測 n=40,083)／同じ倍率を当てはめた参考値は約7.2%(約95円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません\n📅 次回決算(推定) 2027-03-11頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=215A"
     }
   ]
 }
