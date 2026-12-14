@@ -3,15 +3,15 @@
     "code": "6857",
     "name": "アドバンテスト",
     "current_price": 25500.0,
-    "atr": 2666.07,
+    "atr": 2468.21,
     "rank": "👀",
     "total_score": 0,
-    "ma25": 29028.0,
+    "ma25": 27563.0,
     "recent_low_20d": 23280.0,
-    "minus_2sigma": 23762.0,
-    "macro_multiplier": 1.4,
+    "minus_2sigma": 23842.0,
+    "macro_multiplier": 1.0,
     "next_earnings": "2027-01-27",
-    "vol_ratio": 1.11,
+    "vol_ratio": 0.81,
     "mr_trend_pct": null,
     "margin_ratio": null,
     "short_balance_available": false,
@@ -21,8 +21,8 @@
     "squeeze_candidate": false,
     "levels": [
       {
-        "price": 16753.0,
-        "discount_pct": 34.3,
+        "price": 18095.0,
+        "discount_pct": 29.0,
         "tag": "💎絶好",
         "notified": false
       },
@@ -33,21 +33,50 @@
         "notified": false
       }
     ],
-    "generated_at": "2026-12-06",
-    "price_as_of": "2026-12-11"
+    "generated_at": "2026-12-14"
   },
   {
     "code": "4784",
     "name": "ＧＭＯインターネット",
     "current_price": 313.0,
-    "atr": 13.14,
+    "atr": 12.79,
     "rank": "👀",
     "total_score": 0,
-    "ma25": 386.0,
-    "recent_low_20d": 352.0,
-    "minus_2sigma": 347.0,
-    "macro_multiplier": 1.4,
+    "ma25": 370.0,
+    "recent_low_20d": 313.0,
+    "minus_2sigma": 318.0,
+    "macro_multiplier": 1.0,
     "next_earnings": "2027-02-11",
+    "vol_ratio": 1.81,
+    "mr_trend_pct": null,
+    "margin_ratio": null,
+    "short_balance_available": false,
+    "short_balance_pct": null,
+    "short_balance_trend_pct": null,
+    "short_balance_as_of": null,
+    "squeeze_candidate": false,
+    "levels": [
+      {
+        "price": 275.0,
+        "discount_pct": 12.1,
+        "tag": "💎絶好",
+        "notified": false
+      }
+    ],
+    "generated_at": "2026-12-14"
+  },
+  {
+    "code": "5714",
+    "name": "ＤＯＷＡホールディングス",
+    "current_price": 7224.0,
+    "atr": 336.07,
+    "rank": "👀",
+    "total_score": 0,
+    "ma25": 7741.0,
+    "recent_low_20d": 7052.0,
+    "minus_2sigma": 7022.0,
+    "macro_multiplier": 1.0,
+    "next_earnings": "2027-02-09",
     "vol_ratio": 1.27,
     "mr_trend_pct": null,
     "margin_ratio": null,
@@ -58,77 +87,33 @@
     "squeeze_candidate": false,
     "levels": [
       {
-        "price": 301.0,
-        "discount_pct": 3.8,
+        "price": 6216.0,
+        "discount_pct": 14.0,
         "tag": "💎絶好",
         "notified": false
       },
       {
-        "price": 352.0,
-        "discount_pct": -12.5,
-        "tag": "🎯本命",
-        "notified": true
-      }
-    ],
-    "generated_at": "2026-12-06",
-    "price_as_of": "2026-12-11"
-  },
-  {
-    "code": "5714",
-    "name": "ＤＯＷＡホールディングス",
-    "current_price": 7224.0,
-    "atr": 347.21,
-    "rank": "👀",
-    "total_score": 0,
-    "ma25": 7813.0,
-    "recent_low_20d": 7052.0,
-    "minus_2sigma": 7014.0,
-    "macro_multiplier": 1.4,
-    "next_earnings": "2027-02-09",
-    "vol_ratio": 0.98,
-    "mr_trend_pct": null,
-    "margin_ratio": null,
-    "short_balance_available": false,
-    "short_balance_pct": null,
-    "short_balance_trend_pct": null,
-    "short_balance_as_of": null,
-    "squeeze_candidate": false,
-    "levels": [
-      {
-        "price": 6385.0,
-        "discount_pct": 11.6,
-        "tag": "💎絶好",
-        "notified": false
-      },
-      {
-        "price": 7114.0,
-        "discount_pct": 1.5,
+        "price": 7052.0,
+        "discount_pct": 2.4,
         "tag": "🎯本命",
         "notified": false
-      },
-      {
-        "price": 7813.0,
-        "discount_pct": -8.2,
-        "tag": "🔸軽め",
-        "notified": true
       }
     ],
-    "generated_at": "2026-12-06",
-    "price_as_of": "2026-12-11"
+    "generated_at": "2026-12-14"
   },
   {
     "code": "7826",
     "name": "フルヤ金属",
     "current_price": 8240.0,
-    "atr": 715.71,
+    "atr": 699.29,
     "rank": "👀",
     "total_score": 0,
-    "ma25": 8474.0,
+    "ma25": 8328.0,
     "recent_low_20d": 6720.0,
-    "minus_2sigma": 6939.0,
-    "macro_multiplier": 1.4,
+    "minus_2sigma": 6995.0,
+    "macro_multiplier": 1.0,
     "next_earnings": "2027-02-05",
-    "vol_ratio": 1.03,
+    "vol_ratio": 0.63,
     "mr_trend_pct": null,
     "margin_ratio": null,
     "short_balance_available": false,
@@ -138,40 +123,33 @@
     "squeeze_candidate": false,
     "levels": [
       {
-        "price": 5594.0,
-        "discount_pct": 32.1,
+        "price": 6142.0,
+        "discount_pct": 25.5,
         "tag": "💎絶好",
         "notified": false
       },
       {
-        "price": 7097.0,
-        "discount_pct": 13.9,
+        "price": 7191.0,
+        "discount_pct": 12.7,
         "tag": "🎯本命",
         "notified": false
-      },
-      {
-        "price": 8474.0,
-        "discount_pct": -2.8,
-        "tag": "🔸軽め",
-        "notified": true
       }
     ],
-    "generated_at": "2026-12-06",
-    "price_as_of": "2026-12-11"
+    "generated_at": "2026-12-14"
   },
   {
     "code": "5016",
     "name": "ＪＸ金属",
     "current_price": 1831.0,
-    "atr": 178.96,
+    "atr": 171.18,
     "rank": "👀",
     "total_score": 0,
-    "ma25": 2331.0,
+    "ma25": 2149.0,
     "recent_low_20d": 1700.5,
-    "minus_2sigma": 1636.0,
-    "macro_multiplier": 1.4,
+    "minus_2sigma": 1696.0,
+    "macro_multiplier": 1.0,
     "next_earnings": "2027-02-09",
-    "vol_ratio": 1.29,
+    "vol_ratio": 1.08,
     "mr_trend_pct": null,
     "margin_ratio": null,
     "short_balance_available": false,
@@ -181,8 +159,8 @@
     "squeeze_candidate": false,
     "levels": [
       {
-        "price": 1281.0,
-        "discount_pct": 30.0,
+        "price": 1317.0,
+        "discount_pct": 28.1,
         "tag": "💎絶好",
         "notified": false
       },
@@ -193,106 +171,19 @@
         "notified": false
       }
     ],
-    "generated_at": "2026-12-06",
-    "price_as_of": "2026-12-11"
+    "generated_at": "2026-12-14"
   },
   {
     "code": "6269",
     "name": "三井海洋開発",
     "current_price": 8213.0,
-    "atr": 322.64,
+    "atr": 304.93,
     "rank": "👀",
     "total_score": 0,
-    "ma25": 8025.0,
-    "recent_low_20d": 6926.0,
-    "minus_2sigma": 7215.0,
-    "macro_multiplier": 1.4,
-    "next_earnings": "2027-02-12",
-    "vol_ratio": 0.71,
-    "mr_trend_pct": null,
-    "margin_ratio": null,
-    "short_balance_available": false,
-    "short_balance_pct": null,
-    "short_balance_trend_pct": null,
-    "short_balance_as_of": null,
-    "squeeze_candidate": false,
-    "levels": [
-      {
-        "price": 6785.0,
-        "discount_pct": 17.4,
-        "tag": "💎絶好",
-        "notified": false
-      },
-      {
-        "price": 7462.0,
-        "discount_pct": 9.1,
-        "tag": "🎯本命",
-        "notified": false
-      },
-      {
-        "price": 8025.0,
-        "discount_pct": 2.3,
-        "tag": "🔸軽め",
-        "notified": true
-      }
-    ],
-    "generated_at": "2026-12-06",
-    "price_as_of": "2026-12-11"
-  },
-  {
-    "code": "4971",
-    "name": "メック",
-    "current_price": 5180.0,
-    "atr": 391.79,
-    "rank": "👀",
-    "total_score": 0,
-    "ma25": 5415.0,
-    "recent_low_20d": 4505.0,
-    "minus_2sigma": 4513.0,
-    "macro_multiplier": 1.4,
-    "next_earnings": "2027-02-12",
-    "vol_ratio": 0.95,
-    "mr_trend_pct": null,
-    "margin_ratio": null,
-    "short_balance_available": false,
-    "short_balance_pct": null,
-    "short_balance_trend_pct": null,
-    "short_balance_as_of": null,
-    "squeeze_candidate": false,
-    "levels": [
-      {
-        "price": 3964.0,
-        "discount_pct": 23.5,
-        "tag": "💎絶好",
-        "notified": false
-      },
-      {
-        "price": 4787.0,
-        "discount_pct": 7.6,
-        "tag": "🎯本命",
-        "notified": false
-      },
-      {
-        "price": 5415.0,
-        "discount_pct": -4.5,
-        "tag": "🔸軽め",
-        "notified": true
-      }
-    ],
-    "generated_at": "2026-12-06",
-    "price_as_of": "2026-12-11"
-  },
-  {
-    "code": "7936",
-    "name": "アシックス",
-    "current_price": 4083.0,
-    "atr": 186.14,
-    "rank": "👀",
-    "total_score": 0,
-    "ma25": 4544.0,
-    "recent_low_20d": 4074.0,
-    "minus_2sigma": 3792.0,
-    "macro_multiplier": 1.4,
+    "ma25": 8080.0,
+    "recent_low_20d": 7501.0,
+    "minus_2sigma": 7625.0,
+    "macro_multiplier": 1.0,
     "next_earnings": "2027-02-12",
     "vol_ratio": 0.74,
     "mr_trend_pct": null,
@@ -304,113 +195,38 @@
     "squeeze_candidate": false,
     "levels": [
       {
-        "price": 3359.0,
-        "discount_pct": 17.7,
+        "price": 7298.0,
+        "discount_pct": 11.1,
         "tag": "💎絶好",
         "notified": false
       },
       {
-        "price": 4074.0,
-        "discount_pct": 0.2,
-        "tag": "🎯本命",
-        "notified": true
-      }
-    ],
-    "generated_at": "2026-12-06",
-    "price_as_of": "2026-12-11"
-  },
-  {
-    "code": "6871",
-    "name": "日本マイクロニクス",
-    "current_price": 9436.0,
-    "atr": 1012.64,
-    "rank": "👀",
-    "total_score": 0,
-    "ma25": 9995.0,
-    "recent_low_20d": 7710.0,
-    "minus_2sigma": 8152.0,
-    "macro_multiplier": 1.4,
-    "next_earnings": "2027-02-12",
-    "vol_ratio": 1.06,
-    "mr_trend_pct": null,
-    "margin_ratio": null,
-    "short_balance_available": false,
-    "short_balance_pct": null,
-    "short_balance_trend_pct": null,
-    "short_balance_as_of": null,
-    "squeeze_candidate": false,
-    "levels": [
-      {
-        "price": 6152.0,
-        "discount_pct": 34.8,
-        "tag": "💎絶好",
-        "notified": false
-      },
-      {
-        "price": 8278.0,
-        "discount_pct": 12.3,
+        "price": 7756.0,
+        "discount_pct": 5.6,
         "tag": "🎯本命",
         "notified": false
       },
       {
-        "price": 9995.0,
-        "discount_pct": -5.9,
+        "price": 8080.0,
+        "discount_pct": 1.6,
         "tag": "🔸軽め",
-        "notified": true
-      }
-    ],
-    "generated_at": "2026-12-06",
-    "price_as_of": "2026-12-11"
-  },
-  {
-    "code": "7014",
-    "name": "名村造船所",
-    "current_price": 3675.0,
-    "atr": 181.43,
-    "rank": "👀",
-    "total_score": 0,
-    "ma25": 3596.0,
-    "recent_low_20d": 3110.0,
-    "minus_2sigma": 3090.0,
-    "macro_multiplier": 1.4,
-    "next_earnings": "2027-02-11",
-    "vol_ratio": 0.66,
-    "mr_trend_pct": null,
-    "margin_ratio": null,
-    "short_balance_available": false,
-    "short_balance_pct": null,
-    "short_balance_trend_pct": null,
-    "short_balance_as_of": null,
-    "squeeze_candidate": false,
-    "levels": [
-      {
-        "price": 2823.0,
-        "discount_pct": 23.2,
-        "tag": "💎絶好",
-        "notified": false
-      },
-      {
-        "price": 3204.0,
-        "discount_pct": 12.8,
-        "tag": "🎯本命",
         "notified": false
       }
     ],
-    "generated_at": "2026-12-06",
-    "price_as_of": "2026-12-11"
+    "generated_at": "2026-12-14"
   },
   {
-    "code": "4259",
-    "name": "エクサウィザーズ",
-    "current_price": 457.0,
-    "atr": 28.29,
+    "code": "4971",
+    "name": "メック",
+    "current_price": 5180.0,
+    "atr": 394.29,
     "rank": "👀",
     "total_score": 0,
-    "ma25": 590.0,
-    "recent_low_20d": 456.0,
-    "minus_2sigma": 400.0,
-    "macro_multiplier": 1.4,
-    "next_earnings": "2027-02-11",
+    "ma25": 5320.0,
+    "recent_low_20d": 4590.0,
+    "minus_2sigma": 4579.0,
+    "macro_multiplier": 1.0,
+    "next_earnings": "2027-02-12",
     "vol_ratio": 0.73,
     "mr_trend_pct": null,
     "margin_ratio": null,
@@ -421,33 +237,146 @@
     "squeeze_candidate": false,
     "levels": [
       {
-        "price": 378.0,
-        "discount_pct": 17.3,
+        "price": 3997.0,
+        "discount_pct": 22.8,
         "tag": "💎絶好",
         "notified": false
       },
       {
-        "price": 456.0,
-        "discount_pct": 0.2,
+        "price": 4590.0,
+        "discount_pct": 11.4,
         "tag": "🎯本命",
-        "notified": true
+        "notified": false
       }
     ],
-    "generated_at": "2026-12-06",
-    "price_as_of": "2026-12-11"
+    "generated_at": "2026-12-14"
   },
   {
-    "code": "7184",
-    "name": "富山第一銀行",
-    "current_price": 2553.0,
-    "atr": 113.14,
+    "code": "7936",
+    "name": "アシックス",
+    "current_price": 4083.0,
+    "atr": 156.29,
     "rank": "👀",
     "total_score": 0,
-    "ma25": 2908.0,
-    "recent_low_20d": 2619.0,
-    "minus_2sigma": 2496.0,
-    "macro_multiplier": 1.4,
-    "next_earnings": "2027-02-05",
+    "ma25": 4408.0,
+    "recent_low_20d": 4036.0,
+    "minus_2sigma": 4022.0,
+    "macro_multiplier": 1.0,
+    "next_earnings": "2027-02-12",
+    "vol_ratio": 0.62,
+    "mr_trend_pct": null,
+    "margin_ratio": null,
+    "short_balance_available": false,
+    "short_balance_pct": null,
+    "short_balance_trend_pct": null,
+    "short_balance_as_of": null,
+    "squeeze_candidate": false,
+    "levels": [
+      {
+        "price": 3614.0,
+        "discount_pct": 11.5,
+        "tag": "💎絶好",
+        "notified": false
+      },
+      {
+        "price": 4036.0,
+        "discount_pct": 1.2,
+        "tag": "🎯本命",
+        "notified": false
+      }
+    ],
+    "generated_at": "2026-12-14"
+  },
+  {
+    "code": "6871",
+    "name": "日本マイクロニクス",
+    "current_price": 9436.0,
+    "atr": 994.86,
+    "rank": "👀",
+    "total_score": 0,
+    "ma25": 9819.0,
+    "recent_low_20d": 8101.0,
+    "minus_2sigma": 8390.0,
+    "macro_multiplier": 1.0,
+    "next_earnings": "2027-02-12",
+    "vol_ratio": 0.7,
+    "mr_trend_pct": null,
+    "margin_ratio": null,
+    "short_balance_available": false,
+    "short_balance_pct": null,
+    "short_balance_trend_pct": null,
+    "short_balance_as_of": null,
+    "squeeze_candidate": false,
+    "levels": [
+      {
+        "price": 6451.0,
+        "discount_pct": 31.6,
+        "tag": "💎絶好",
+        "notified": false
+      },
+      {
+        "price": 8101.0,
+        "discount_pct": 14.1,
+        "tag": "🎯本命",
+        "notified": false
+      }
+    ],
+    "generated_at": "2026-12-14"
+  },
+  {
+    "code": "7014",
+    "name": "名村造船所",
+    "current_price": 3675.0,
+    "atr": 166.43,
+    "rank": "👀",
+    "total_score": 0,
+    "ma25": 3532.0,
+    "recent_low_20d": 3110.0,
+    "minus_2sigma": 3107.0,
+    "macro_multiplier": 1.0,
+    "next_earnings": "2027-02-11",
+    "vol_ratio": 0.51,
+    "mr_trend_pct": null,
+    "margin_ratio": null,
+    "short_balance_available": false,
+    "short_balance_pct": null,
+    "short_balance_trend_pct": null,
+    "short_balance_as_of": null,
+    "squeeze_candidate": false,
+    "levels": [
+      {
+        "price": 3107.0,
+        "discount_pct": 15.5,
+        "tag": "💎絶好",
+        "notified": false
+      },
+      {
+        "price": 3425.0,
+        "discount_pct": 6.8,
+        "tag": "🎯本命",
+        "notified": false
+      },
+      {
+        "price": 3532.0,
+        "discount_pct": 3.9,
+        "tag": "🔸軽め",
+        "notified": false
+      }
+    ],
+    "generated_at": "2026-12-14"
+  },
+  {
+    "code": "4259",
+    "name": "エクサウィザーズ",
+    "current_price": 457.0,
+    "atr": 25.07,
+    "rank": "👀",
+    "total_score": 0,
+    "ma25": 536.0,
+    "recent_low_20d": 455.0,
+    "minus_2sigma": 443.0,
+    "macro_multiplier": 1.0,
+    "next_earnings": "2027-02-11",
     "vol_ratio": 0.93,
     "mr_trend_pct": null,
     "margin_ratio": null,
@@ -458,19 +387,96 @@
     "squeeze_candidate": false,
     "levels": [
       {
-        "price": 2218.0,
-        "discount_pct": 13.1,
+        "price": 382.0,
+        "discount_pct": 16.4,
         "tag": "💎絶好",
         "notified": false
       },
       {
-        "price": 2619.0,
-        "discount_pct": -2.6,
+        "price": 455.0,
+        "discount_pct": 0.4,
         "tag": "🎯本命",
-        "notified": true
+        "notified": false
       }
     ],
-    "generated_at": "2026-12-06",
-    "price_as_of": "2026-12-11"
+    "generated_at": "2026-12-14"
+  },
+  {
+    "code": "7777",
+    "name": "スリー・ディー・マトリックス",
+    "current_price": 346.0,
+    "atr": 16.36,
+    "rank": "👀",
+    "total_score": 0,
+    "ma25": 308.0,
+    "recent_low_20d": 277.0,
+    "minus_2sigma": 278.0,
+    "macro_multiplier": 1.0,
+    "next_earnings": "2027-03-11",
+    "vol_ratio": 4.44,
+    "mr_trend_pct": null,
+    "margin_ratio": null,
+    "short_balance_available": false,
+    "short_balance_pct": null,
+    "short_balance_trend_pct": null,
+    "short_balance_as_of": null,
+    "squeeze_candidate": false,
+    "levels": [
+      {
+        "price": 278.0,
+        "discount_pct": 19.7,
+        "tag": "💎絶好",
+        "notified": false
+      },
+      {
+        "price": 308.0,
+        "discount_pct": 11.0,
+        "tag": "🔸軽め",
+        "notified": false
+      },
+      {
+        "price": 321.0,
+        "discount_pct": 7.2,
+        "tag": "🎯本命",
+        "notified": false
+      }
+    ],
+    "generated_at": "2026-12-14"
+  },
+  {
+    "code": "7184",
+    "name": "富山第一銀行",
+    "current_price": 2553.0,
+    "atr": 96.93,
+    "rank": "👀",
+    "total_score": 0,
+    "ma25": 2790.0,
+    "recent_low_20d": 2550.0,
+    "minus_2sigma": 2491.0,
+    "macro_multiplier": 1.0,
+    "next_earnings": "2027-02-05",
+    "vol_ratio": 1.06,
+    "mr_trend_pct": null,
+    "margin_ratio": null,
+    "short_balance_available": false,
+    "short_balance_pct": null,
+    "short_balance_trend_pct": null,
+    "short_balance_as_of": null,
+    "squeeze_candidate": false,
+    "levels": [
+      {
+        "price": 2262.0,
+        "discount_pct": 11.4,
+        "tag": "💎絶好",
+        "notified": false
+      },
+      {
+        "price": 2550.0,
+        "discount_pct": 0.1,
+        "tag": "🎯本命",
+        "notified": false
+      }
+    ],
+    "generated_at": "2026-12-14"
   }
 ]
