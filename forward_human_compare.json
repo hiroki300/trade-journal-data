@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-14T00:35+09:00",
-  "n_trades": 50,
-  "n_trades_in_window": 38,
-  "n_trades_out_of_window": 12,
+  "generated_at": "2026-12-20T16:39+09:00",
+  "n_trades": 49,
+  "n_trades_in_window": 36,
+  "n_trades_out_of_window": 13,
   "trades_source": "private(trade-journal-private)",
   "human": {
-    "n": 30,
-    "avg_rr_after_friction": 0.227,
-    "win_rate": 0.7,
+    "n": 32,
+    "avg_rr_after_friction": 0.234,
+    "win_rate": 0.719,
     "ci95": {
-      "lo": -0.207,
-      "hi": 0.685
+      "lo": -0.212,
+      "hi": 0.668
     },
-    "sd": 1.294,
-    "se": 0.236
+    "sd": 1.253,
+    "se": 0.222
   },
-  "baseline_avg_rr": -0.111,
+  "baseline_avg_rr": -0.151,
   "paired": {
     "n_paired": 28,
-    "n_unmatched": 2,
+    "n_unmatched": 4,
     "mean_excess_rr": 0.187,
     "ci95": {
       "lo": -0.25,
@@ -41,15 +41,15 @@
     "_note": "分析専用: 人間選定×機械執行。選定エッジの切り分け (選定に還流しない)"
   },
   "out_of_window": {
-    "n": 12,
-    "avg_rr_after_friction": 0.31,
-    "win_rate": 0.583,
+    "n": 13,
+    "avg_rr_after_friction": -0.275,
+    "win_rate": 0.538,
     "ci95": {
-      "lo": -0.581,
-      "hi": 1.375
+      "lo": -1.683,
+      "hi": 1.106
     },
-    "sd": 1.81,
-    "se": 0.522,
+    "sd": 2.73,
+    "se": 0.757,
     "_note": "別掲 (判定に使わない): entry が計測開始 2026-06-08 より前のトレード。同週baselineが無くペア化不能なため母集団外。記録として保持するだけで go/no-go には入れない。"
   },
   "measurement_window": {
@@ -57,10 +57,10 @@
     "_note": "計測母集団 = entry_date ≥ 2026-06-08 (機械baseline の最初の entry 日 = 初回snapshot 2026-06-06/06-07 の翌営業日)。これより前の entry は同週baselineが存在せず主ゲート(週マッチ)で永久にペア化できないため、母集団から外し out_of_window に別掲する (記録は消さない=見送りと同じ別カウント扱い)。2026-07-28 固定 — 当時 n_paired=1 で停止規則の読み値節目に未到達、かつ除外側の平均は母集団側より高い (=ゲートは厳しくなる方向) ため goalpost 移動に当たらない。"
   },
   "direct": {
-    "delta_vs_baseline": 0.338,
+    "delta_vs_baseline": 0.385,
     "_note": "参考: 独立2標本の差 (レジーム未調整=ノイズ最大)"
   },
-  "delta_vs_baseline": 0.338,
+  "delta_vs_baseline": 0.385,
   "beats_baseline": true,
   "meets_criterion": true,
   "meets_expansion": false,
@@ -77,6 +77,6 @@
     "discipline": "質>件数: N不足なら期間延長が正。見送りも記録(R対象外で別カウント=習慣維持)。本ゲートは仮説検定でなく方向性デシジョンルール — 点推定はノイズ下、必ず±CIで解釈。"
   },
   "verdict": "保留:ペア化成熟待ち",
-  "status": "判定保留: 人間 N=30 は揃ったが主ゲート(ペア化)の成熟ペアが 28/30。baseline は人間より~6週遅れて成熟する — 紙トレを継続して成熟を待つ (撤退判定ではない)。",
+  "status": "判定保留: 人間 N=32 は揃ったが主ゲート(ペア化)の成熟ペアが 28/30。baseline は人間より~6週遅れて成熟する — 紙トレを継続して成熟を待つ (撤退判定ではない)。",
   "label": "B3本命: 人間判断がエッジを足すかの検証 (検証中)。主ゲート=週マッチ matched-control (同週baseline差引・N=トレード数)、分解=選定エッジの分析専用、直接比較=参考。比較は方向性判断(仮説検定でない)・±CI併記。"
 }
