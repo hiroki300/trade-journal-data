@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-13T12:49",
+  "generated_at": "2026-12-20T04:38",
   "universe_mode": "broad",
   "universe_size": 800,
-  "candidate_count": 62,
+  "candidate_count": 57,
   "split_adjusted_count": 0,
   "note": "候補(要人間深掘り・エッジ未検証)。閾値は井村流の素直な既定値で固定(チューニング禁止)。PER/PEG は株式分割で真値補正済(split_factor)。",
   "diagnostics": {
     "n": 800,
-    "passed": 62,
+    "passed": 57,
     "raw_field_populated": {
       "price": 800,
       "vol_avg20": 800,
-      "sales_yoy_pct": 779,
-      "eps_yoy_pct": 783,
+      "sales_yoy_pct": 776,
+      "eps_yoy_pct": 780,
       "fc_eps": 736,
-      "fc_np": 713,
-      "equity": 793
+      "fc_np": 708,
+      "equity": 789
     },
     "metric_populated": {
-      "per": 722,
-      "roe_pct": 792,
-      "peg": 470,
-      "growth_yoy_pct": 779,
+      "per": 720,
+      "roe_pct": 788,
+      "peg": 465,
+      "growth_yoy_pct": 776,
       "adv_jpy": 800
     },
     "fail_reason_counts": {
-      "roe_ge_min": 596,
-      "growth_gt_per": 519,
-      "peg_le_max": 450
+      "roe_ge_min": 603,
+      "growth_gt_per": 530,
+      "peg_le_max": 453
     }
   },
   "candidates": [
@@ -35,16 +35,16 @@
       "code": "57110",
       "name": "三菱マテリアル",
       "passed": true,
-      "price": 3619.0,
+      "price": 3776.0,
       "metrics": {
-        "per": 2.96,
+        "per": 3.08,
         "roe_pct": 18.5,
         "peg": 0.0,
         "growth_yoy_pct": 50.3,
         "eps_growth_yoy_pct": 2102.9,
         "pbr": null,
-        "dividend_yield": 3.21,
-        "adv_jpy": 5832893300,
+        "dividend_yield": 3.07,
+        "adv_jpy": 4944594715,
         "upward_revision": true
       },
       "flags": [
@@ -60,41 +60,16 @@
       "code": "68620",
       "name": "ミナトホールディングス",
       "passed": true,
-      "price": 2873.0,
+      "price": 3080.0,
       "metrics": {
-        "per": 2.74,
+        "per": 2.94,
         "roe_pct": 54.3,
         "peg": 0.0,
         "growth_yoy_pct": 282.1,
         "eps_growth_yoy_pct": 1381.0,
         "pbr": null,
-        "dividend_yield": 1.46,
-        "adv_jpy": 920279978,
-        "upward_revision": true
-      },
-      "flags": [
-        "上方修正"
-      ],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-02-09",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
-      "code": "29800",
-      "name": "ＳＲＥホールディングス",
-      "passed": true,
-      "price": 1466.0,
-      "metrics": {
-        "per": 8.35,
-        "roe_pct": 16.5,
-        "peg": 0.0,
-        "growth_yoy_pct": 69.3,
-        "eps_growth_yoy_pct": 3938.9,
-        "pbr": null,
         "dividend_yield": 1.36,
-        "adv_jpy": 620026547,
+        "adv_jpy": 754489484,
         "upward_revision": true
       },
       "flags": [
@@ -110,16 +85,16 @@
       "code": "50190",
       "name": "出光興産",
       "passed": true,
-      "price": 1108.0,
+      "price": 1090.0,
       "metrics": {
-        "per": 4.52,
+        "per": 4.45,
         "roe_pct": 16.8,
         "peg": 0.01,
         "growth_yoy_pct": 32.9,
         "eps_growth_yoy_pct": 808.5,
         "pbr": null,
-        "dividend_yield": 3.61,
-        "adv_jpy": 7895380705,
+        "dividend_yield": 3.67,
+        "adv_jpy": 8001296497,
         "upward_revision": true
       },
       "flags": [
@@ -135,16 +110,16 @@
       "code": "62270",
       "name": "ＡＩメカテック",
       "passed": true,
-      "price": 3765.0,
+      "price": 4175.0,
       "metrics": {
-        "per": 14.27,
+        "per": 15.82,
         "roe_pct": 30.9,
         "peg": 0.01,
         "growth_yoy_pct": 219.1,
         "eps_growth_yoy_pct": 1455.3,
         "pbr": null,
-        "dividend_yield": 0.58,
-        "adv_jpy": 7793179684,
+        "dividend_yield": 0.53,
+        "adv_jpy": 5864444473,
         "upward_revision": true
       },
       "flags": [
@@ -160,16 +135,16 @@
       "code": "27370",
       "name": "トーメンデバイス",
       "passed": true,
-      "price": 23830.0,
+      "price": 25000.0,
       "metrics": {
-        "per": 5.4,
+        "per": 5.67,
         "roe_pct": 37.3,
         "peg": 0.01,
         "growth_yoy_pct": 223.3,
         "eps_growth_yoy_pct": 425.5,
-        "pbr": 2.01,
-        "dividend_yield": 6.88,
-        "adv_jpy": 3667451052,
+        "pbr": 2.11,
+        "dividend_yield": 6.56,
+        "adv_jpy": 3476607368,
         "upward_revision": true
       },
       "flags": [
@@ -185,16 +160,16 @@
       "code": "23340",
       "name": "イオレ",
       "passed": true,
-      "price": 431.0,
+      "price": 484.0,
       "metrics": {
-        "per": 8.96,
+        "per": 10.07,
         "roe_pct": 43.0,
         "peg": 0.01,
         "growth_yoy_pct": 291.7,
         "eps_growth_yoy_pct": 807.6,
         "pbr": null,
         "dividend_yield": 0.0,
-        "adv_jpy": 1850721957,
+        "adv_jpy": 1026277000,
         "upward_revision": true
       },
       "flags": [
@@ -207,44 +182,42 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
-      "code": "68380",
-      "name": "多摩川ホールディングス",
+      "code": "65940",
+      "name": "ニデック",
       "passed": true,
-      "price": 982.0,
+      "price": 2105.0,
       "metrics": {
-        "per": 4.88,
-        "roe_pct": 19.3,
-        "peg": 0.01,
-        "growth_yoy_pct": 32.9,
-        "eps_growth_yoy_pct": 768.9,
+        "per": 15.08,
+        "roe_pct": 19.2,
+        "peg": 0.03,
+        "growth_yoy_pct": 18.5,
+        "eps_growth_yoy_pct": 525.2,
         "pbr": null,
-        "dividend_yield": 1.02,
-        "adv_jpy": 803917015,
-        "upward_revision": true
+        "dividend_yield": null,
+        "adv_jpy": 15013068036,
+        "upward_revision": false
       },
-      "flags": [
-        "上方修正"
-      ],
+      "flags": [],
       "fail_reasons": [],
       "split_factor": 1.0,
-      "next_earnings": "2026-12-14",
-      "next_earnings_source": "same_quarter_prev_year",
+      "next_earnings": "2027-03-03",
+      "next_earnings_source": "median_interval",
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
       "code": "63870",
       "name": "サムコ",
       "passed": true,
-      "price": 5770.0,
+      "price": 6950.0,
       "metrics": {
-        "per": 16.91,
+        "per": 20.37,
         "roe_pct": 17.2,
         "peg": 0.03,
         "growth_yoy_pct": 151.6,
         "eps_growth_yoy_pct": 604.9,
-        "pbr": 2.91,
-        "dividend_yield": 1.3,
-        "adv_jpy": 1278397842,
+        "pbr": 3.51,
+        "dividend_yield": 1.08,
+        "adv_jpy": 1410299894,
         "upward_revision": true
       },
       "flags": [
@@ -257,19 +230,67 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
+      "code": "68380",
+      "name": "多摩川ホールディングス",
+      "passed": true,
+      "price": 930.0,
+      "metrics": {
+        "per": 15.43,
+        "roe_pct": 17.6,
+        "peg": 0.04,
+        "growth_yoy_pct": 23.0,
+        "eps_growth_yoy_pct": 371.1,
+        "pbr": 0.94,
+        "dividend_yield": 1.29,
+        "adv_jpy": 1260880094,
+        "upward_revision": false
+      },
+      "flags": [],
+      "fail_reasons": [],
+      "split_factor": 1.0,
+      "next_earnings": "2027-03-15",
+      "next_earnings_source": "same_quarter_prev_year",
+      "label": "候補(要人間深掘り・エッジ未検証)"
+    },
+    {
+      "code": "61340",
+      "name": "ＦＵＪＩ",
+      "passed": true,
+      "price": 5452.0,
+      "metrics": {
+        "per": 9.94,
+        "roe_pct": 18.9,
+        "peg": 0.05,
+        "growth_yoy_pct": 60.7,
+        "eps_growth_yoy_pct": 186.5,
+        "pbr": null,
+        "dividend_yield": 3.48,
+        "adv_jpy": 3907064405,
+        "upward_revision": true
+      },
+      "flags": [
+        "上方修正"
+      ],
+      "fail_reasons": [],
+      "split_factor": 1.0,
+      "next_earnings": "2027-02-09",
+      "next_earnings_source": "same_quarter_prev_year",
+      "label": "候補(要人間深掘り・エッジ未検証)"
+    },
+    {
       "code": "78260",
       "name": "フルヤ金属",
       "passed": true,
-      "price": 8240.0,
+      "price": 9180.0,
       "metrics": {
-        "per": 11.45,
+        "per": 12.76,
         "roe_pct": 21.3,
-        "peg": 0.04,
+        "peg": 0.05,
         "growth_yoy_pct": 62.0,
         "eps_growth_yoy_pct": 280.2,
         "pbr": null,
-        "dividend_yield": 2.18,
-        "adv_jpy": 3398398421,
+        "dividend_yield": 1.96,
+        "adv_jpy": 3200781315,
         "upward_revision": true
       },
       "flags": [
@@ -282,44 +303,19 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
-      "code": "61340",
-      "name": "ＦＵＪＩ",
-      "passed": true,
-      "price": 4906.0,
-      "metrics": {
-        "per": 8.95,
-        "roe_pct": 18.9,
-        "peg": 0.05,
-        "growth_yoy_pct": 60.7,
-        "eps_growth_yoy_pct": 186.5,
-        "pbr": null,
-        "dividend_yield": 3.87,
-        "adv_jpy": 4406273589,
-        "upward_revision": true
-      },
-      "flags": [
-        "上方修正"
-      ],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-02-09",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
       "code": "18030",
       "name": "清水建設",
       "passed": true,
-      "price": 2218.0,
+      "price": 2297.0,
       "metrics": {
-        "per": 8.06,
+        "per": 8.34,
         "roe_pct": 17.5,
         "peg": 0.06,
         "growth_yoy_pct": 18.4,
         "eps_growth_yoy_pct": 134.3,
         "pbr": null,
-        "dividend_yield": 4.01,
-        "adv_jpy": 7237613231,
+        "dividend_yield": 3.87,
+        "adv_jpy": 7387704439,
         "upward_revision": true
       },
       "flags": [
@@ -332,69 +328,19 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
-      "code": "74560",
-      "name": "松田産業",
-      "passed": true,
-      "price": 4910.0,
-      "metrics": {
-        "per": 6.16,
-        "roe_pct": 15.9,
-        "peg": 0.06,
-        "growth_yoy_pct": 35.8,
-        "eps_growth_yoy_pct": 100.9,
-        "pbr": null,
-        "dividend_yield": 2.44,
-        "adv_jpy": 614796394,
-        "upward_revision": true
-      },
-      "flags": [
-        "上方修正"
-      ],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-02-12",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
-      "code": "64070",
-      "name": "ＣＫＤ",
-      "passed": true,
-      "price": 3884.0,
-      "metrics": {
-        "per": 9.8,
-        "roe_pct": 15.4,
-        "peg": 0.07,
-        "growth_yoy_pct": 48.7,
-        "eps_growth_yoy_pct": 142.9,
-        "pbr": null,
-        "dividend_yield": 3.96,
-        "adv_jpy": 4924811831,
-        "upward_revision": true
-      },
-      "flags": [
-        "上方修正"
-      ],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-02-12",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
       "code": "50160",
       "name": "ＪＸ金属",
       "passed": true,
-      "price": 1831.0,
+      "price": 1955.0,
       "metrics": {
-        "per": 10.36,
+        "per": 11.06,
         "roe_pct": 21.3,
         "peg": 0.08,
         "growth_yoy_pct": 34.1,
         "eps_growth_yoy_pct": 130.7,
         "pbr": null,
-        "dividend_yield": 1.09,
-        "adv_jpy": 45418171060,
+        "dividend_yield": 1.02,
+        "adv_jpy": 41180668200,
         "upward_revision": true
       },
       "flags": [
@@ -407,19 +353,19 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
-      "code": "68710",
-      "name": "日本マイクロニクス",
+      "code": "64070",
+      "name": "ＣＫＤ",
       "passed": true,
-      "price": 9436.0,
+      "price": 4385.0,
       "metrics": {
-        "per": 13.65,
-        "roe_pct": 27.1,
+        "per": 11.06,
+        "roe_pct": 15.4,
         "peg": 0.08,
-        "growth_yoy_pct": 62.6,
-        "eps_growth_yoy_pct": 174.9,
+        "growth_yoy_pct": 48.7,
+        "eps_growth_yoy_pct": 142.9,
         "pbr": null,
-        "dividend_yield": 2.2,
-        "adv_jpy": 18502893268,
+        "dividend_yield": 3.51,
+        "adv_jpy": 3713607257,
         "upward_revision": true
       },
       "flags": [
@@ -432,19 +378,19 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
-      "code": "68550",
-      "name": "日本電子材料",
+      "code": "68710",
+      "name": "日本マイクロニクス",
       "passed": true,
-      "price": 6050.0,
+      "price": 10280.0,
       "metrics": {
-        "per": 10.81,
-        "roe_pct": 16.8,
+        "per": 14.87,
+        "roe_pct": 27.1,
         "peg": 0.09,
-        "growth_yoy_pct": 66.3,
-        "eps_growth_yoy_pct": 114.3,
+        "growth_yoy_pct": 62.6,
+        "eps_growth_yoy_pct": 174.9,
         "pbr": null,
-        "dividend_yield": 1.98,
-        "adv_jpy": 5420888315,
+        "dividend_yield": 2.02,
+        "adv_jpy": 16909887436,
         "upward_revision": true
       },
       "flags": [
@@ -452,7 +398,7 @@
       ],
       "fail_reasons": [],
       "split_factor": 1.0,
-      "next_earnings": "2027-02-24",
+      "next_earnings": "2027-02-12",
       "next_earnings_source": "same_quarter_prev_year",
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
@@ -460,16 +406,16 @@
       "code": "61010",
       "name": "ツガミ",
       "passed": true,
-      "price": 3405.0,
+      "price": 3765.0,
       "metrics": {
-        "per": 6.91,
+        "per": 7.64,
         "roe_pct": 18.8,
-        "peg": 0.09,
+        "peg": 0.1,
         "growth_yoy_pct": 35.2,
         "eps_growth_yoy_pct": 74.9,
         "pbr": null,
-        "dividend_yield": 3.58,
-        "adv_jpy": 1221420894,
+        "dividend_yield": 3.24,
+        "adv_jpy": 1131007710,
         "upward_revision": true
       },
       "flags": [
@@ -485,16 +431,16 @@
       "code": "38910",
       "name": "ニッポン高度紙工業",
       "passed": true,
-      "price": 5060.0,
+      "price": 5670.0,
       "metrics": {
-        "per": 9.7,
+        "per": 10.87,
         "roe_pct": 19.3,
-        "peg": 0.09,
+        "peg": 0.1,
         "growth_yoy_pct": 33.6,
         "eps_growth_yoy_pct": 109.9,
         "pbr": null,
-        "dividend_yield": 3.16,
-        "adv_jpy": 678577184,
+        "dividend_yield": 2.82,
+        "adv_jpy": 663677657,
         "upward_revision": true
       },
       "flags": [
@@ -507,19 +453,44 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
+      "code": "68550",
+      "name": "日本電子材料",
+      "passed": true,
+      "price": 6730.0,
+      "metrics": {
+        "per": 12.03,
+        "roe_pct": 16.8,
+        "peg": 0.11,
+        "growth_yoy_pct": 66.3,
+        "eps_growth_yoy_pct": 114.3,
+        "pbr": null,
+        "dividend_yield": 1.78,
+        "adv_jpy": 4304294000,
+        "upward_revision": true
+      },
+      "flags": [
+        "上方修正"
+      ],
+      "fail_reasons": [],
+      "split_factor": 1.0,
+      "next_earnings": "2027-02-24",
+      "next_earnings_source": "same_quarter_prev_year",
+      "label": "候補(要人間深掘り・エッジ未検証)"
+    },
+    {
       "code": "58570",
       "name": "ＡＲＥホールディングス",
       "passed": true,
-      "price": 3375.0,
+      "price": 3545.0,
       "metrics": {
-        "per": 7.98,
+        "per": 8.38,
         "roe_pct": 18.1,
-        "peg": 0.11,
+        "peg": 0.12,
         "growth_yoy_pct": 53.3,
         "eps_growth_yoy_pct": 72.0,
         "pbr": null,
-        "dividend_yield": 4.59,
-        "adv_jpy": 1507137578,
+        "dividend_yield": 4.37,
+        "adv_jpy": 1407306289,
         "upward_revision": true
       },
       "flags": [
@@ -532,44 +503,19 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
-      "code": "31320",
-      "name": "マクニカホールディングス",
-      "passed": true,
-      "price": 3159.0,
-      "metrics": {
-        "per": 12.27,
-        "roe_pct": 15.0,
-        "peg": 0.12,
-        "growth_yoy_pct": 44.5,
-        "eps_growth_yoy_pct": 102.0,
-        "pbr": null,
-        "dividend_yield": 2.85,
-        "adv_jpy": 5296633071,
-        "upward_revision": true
-      },
-      "flags": [
-        "上方修正"
-      ],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-02-01",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
       "code": "60130",
       "name": "タクマ",
       "passed": true,
-      "price": 3215.0,
+      "price": 3405.0,
       "metrics": {
-        "per": 13.57,
+        "per": 14.37,
         "roe_pct": 15.0,
         "peg": 0.12,
         "growth_yoy_pct": 28.8,
         "eps_growth_yoy_pct": 115.7,
         "pbr": null,
-        "dividend_yield": 3.7,
-        "adv_jpy": 695626400,
+        "dividend_yield": 3.49,
+        "adv_jpy": 594088410,
         "upward_revision": true
       },
       "flags": [
@@ -582,19 +528,44 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
+      "code": "31320",
+      "name": "マクニカホールディングス",
+      "passed": true,
+      "price": 3372.0,
+      "metrics": {
+        "per": 13.09,
+        "roe_pct": 15.0,
+        "peg": 0.13,
+        "growth_yoy_pct": 44.5,
+        "eps_growth_yoy_pct": 102.0,
+        "pbr": null,
+        "dividend_yield": 2.67,
+        "adv_jpy": 4648023797,
+        "upward_revision": true
+      },
+      "flags": [
+        "上方修正"
+      ],
+      "fail_reasons": [],
+      "split_factor": 1.0,
+      "next_earnings": "2027-02-01",
+      "next_earnings_source": "same_quarter_prev_year",
+      "label": "候補(要人間深掘り・エッジ未検証)"
+    },
+    {
       "code": "69460",
       "name": "日本アビオニクス",
       "passed": true,
-      "price": 4475.0,
+      "price": 4350.0,
       "metrics": {
-        "per": 13.51,
+        "per": 13.13,
         "roe_pct": 26.5,
         "peg": 0.13,
         "growth_yoy_pct": 41.3,
         "eps_growth_yoy_pct": 102.9,
         "pbr": null,
         "dividend_yield": 0.34,
-        "adv_jpy": 1471369210,
+        "adv_jpy": 1147544921,
         "upward_revision": true
       },
       "flags": [
@@ -610,16 +581,16 @@
       "code": "31860",
       "name": "ネクステージ",
       "passed": true,
-      "price": 2410.0,
+      "price": 2456.0,
       "metrics": {
-        "per": 11.04,
+        "per": 11.25,
         "roe_pct": 19.0,
         "peg": 0.14,
         "growth_yoy_pct": 26.0,
         "eps_growth_yoy_pct": 77.7,
         "pbr": null,
-        "dividend_yield": 2.07,
-        "adv_jpy": 1215593036,
+        "dividend_yield": 2.04,
+        "adv_jpy": 1163493815,
         "upward_revision": true
       },
       "flags": [
@@ -632,69 +603,19 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
-      "code": "14070",
-      "name": "ウエストホールディングス",
-      "passed": true,
-      "price": 1672.0,
-      "metrics": {
-        "per": 7.07,
-        "roe_pct": 19.3,
-        "peg": 0.14,
-        "growth_yoy_pct": 19.9,
-        "eps_growth_yoy_pct": 50.1,
-        "pbr": 1.6,
-        "dividend_yield": 4.19,
-        "adv_jpy": 695489636,
-        "upward_revision": true
-      },
-      "flags": [
-        "上方修正"
-      ],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-01-13",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
-      "code": "67770",
-      "name": "ｓａｎｔｅｃ　Ｈｏｌｄｉｎｇｓ",
-      "passed": true,
-      "price": 16320.0,
-      "metrics": {
-        "per": 15.35,
-        "roe_pct": 39.2,
-        "peg": 0.16,
-        "growth_yoy_pct": 65.6,
-        "eps_growth_yoy_pct": 98.8,
-        "pbr": 6.02,
-        "dividend_yield": 2.02,
-        "adv_jpy": 3042901000,
-        "upward_revision": true
-      },
-      "flags": [
-        "上方修正"
-      ],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-01-29",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
       "code": "34910",
       "name": "ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
       "passed": true,
-      "price": 1385.0,
+      "price": 1361.0,
       "metrics": {
-        "per": 7.63,
+        "per": 7.5,
         "roe_pct": 16.1,
-        "peg": 0.16,
+        "peg": 0.15,
         "growth_yoy_pct": 23.1,
         "eps_growth_yoy_pct": 48.4,
-        "pbr": 1.56,
-        "dividend_yield": 1.3,
-        "adv_jpy": 883572873,
+        "pbr": 1.54,
+        "dividend_yield": 1.32,
+        "adv_jpy": 884404473,
         "upward_revision": true
       },
       "flags": [
@@ -707,19 +628,44 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
+      "code": "67770",
+      "name": "ｓａｎｔｅｃ　Ｈｏｌｄｉｎｇｓ",
+      "passed": true,
+      "price": 18250.0,
+      "metrics": {
+        "per": 17.17,
+        "roe_pct": 39.2,
+        "peg": 0.17,
+        "growth_yoy_pct": 65.6,
+        "eps_growth_yoy_pct": 98.8,
+        "pbr": 6.73,
+        "dividend_yield": 1.81,
+        "adv_jpy": 2592029684,
+        "upward_revision": true
+      },
+      "flags": [
+        "上方修正"
+      ],
+      "fail_reasons": [],
+      "split_factor": 1.0,
+      "next_earnings": "2027-01-29",
+      "next_earnings_source": "same_quarter_prev_year",
+      "label": "候補(要人間深掘り・エッジ未検証)"
+    },
+    {
       "code": "34980",
       "name": "霞ヶ関キャピタル",
       "passed": true,
-      "price": 5940.0,
+      "price": 5960.0,
       "metrics": {
-        "per": 6.08,
+        "per": 6.1,
         "roe_pct": 19.0,
         "peg": 0.17,
         "growth_yoy_pct": 69.7,
         "eps_growth_yoy_pct": 36.3,
-        "pbr": 1.68,
-        "dividend_yield": 3.37,
-        "adv_jpy": 1497372842,
+        "pbr": 1.69,
+        "dividend_yield": 3.36,
+        "adv_jpy": 1387921210,
         "upward_revision": true
       },
       "flags": [
@@ -732,19 +678,44 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
+      "code": "45030",
+      "name": "アステラス製薬",
+      "passed": true,
+      "price": 2678.5,
+      "metrics": {
+        "per": 13.72,
+        "roe_pct": 17.6,
+        "peg": 0.22,
+        "growth_yoy_pct": 23.4,
+        "eps_growth_yoy_pct": 63.5,
+        "pbr": null,
+        "dividend_yield": 2.99,
+        "adv_jpy": 21961685236,
+        "upward_revision": true
+      },
+      "flags": [
+        "上方修正"
+      ],
+      "fail_reasons": [],
+      "split_factor": 1.0,
+      "next_earnings": "2027-02-03",
+      "next_earnings_source": "same_quarter_prev_year",
+      "label": "候補(要人間深掘り・エッジ未検証)"
+    },
+    {
       "code": "69410",
       "name": "山一電機",
       "passed": true,
-      "price": 6830.0,
+      "price": 7380.0,
       "metrics": {
-        "per": 11.21,
+        "per": 12.11,
         "roe_pct": 21.6,
-        "peg": 0.2,
+        "peg": 0.22,
         "growth_yoy_pct": 40.3,
         "eps_growth_yoy_pct": 56.3,
         "pbr": null,
-        "dividend_yield": 2.97,
-        "adv_jpy": 3091768052,
+        "dividend_yield": 2.75,
+        "adv_jpy": 2501675263,
         "upward_revision": true
       },
       "flags": [
@@ -760,16 +731,16 @@
       "code": "68570",
       "name": "アドバンテスト",
       "passed": true,
-      "price": 25500.0,
+      "price": 29285.0,
       "metrics": {
-        "per": 24.83,
+        "per": 28.51,
         "roe_pct": 64.8,
-        "peg": 0.21,
+        "peg": 0.24,
         "growth_yoy_pct": 60.5,
         "eps_growth_yoy_pct": 119.2,
         "pbr": null,
         "dividend_yield": null,
-        "adv_jpy": 629261591552,
+        "adv_jpy": 575313135105,
         "upward_revision": true
       },
       "flags": [
@@ -782,69 +753,19 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
-      "code": "39680",
-      "name": "セグエグループ",
+      "code": "70140",
+      "name": "名村造船所",
       "passed": true,
-      "price": 860.0,
+      "price": 3670.0,
       "metrics": {
-        "per": 15.71,
-        "roe_pct": 24.1,
-        "peg": 0.21,
-        "growth_yoy_pct": 24.6,
-        "eps_growth_yoy_pct": 73.4,
+        "per": 11.09,
+        "roe_pct": 15.2,
+        "peg": 0.24,
+        "growth_yoy_pct": 13.9,
+        "eps_growth_yoy_pct": 47.1,
         "pbr": null,
-        "dividend_yield": 3.26,
-        "adv_jpy": 615706726,
-        "upward_revision": true
-      },
-      "flags": [
-        "上方修正"
-      ],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-02-12",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
-      "code": "45030",
-      "name": "アステラス製薬",
-      "passed": true,
-      "price": 2789.5,
-      "metrics": {
-        "per": 14.29,
-        "roe_pct": 17.6,
-        "peg": 0.23,
-        "growth_yoy_pct": 23.4,
-        "eps_growth_yoy_pct": 63.5,
-        "pbr": null,
-        "dividend_yield": 2.87,
-        "adv_jpy": 21312127057,
-        "upward_revision": true
-      },
-      "flags": [
-        "上方修正"
-      ],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-02-03",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
-      "code": "65240",
-      "name": "湖北工業",
-      "passed": true,
-      "price": 4275.0,
-      "metrics": {
-        "per": 23.98,
-        "roe_pct": 17.8,
-        "peg": 0.23,
-        "growth_yoy_pct": 29.6,
-        "eps_growth_yoy_pct": 102.8,
-        "pbr": null,
-        "dividend_yield": 0.94,
-        "adv_jpy": 1592355078,
+        "dividend_yield": 1.91,
+        "adv_jpy": 2192162315,
         "upward_revision": true
       },
       "flags": [
@@ -860,16 +781,16 @@
       "code": "98240",
       "name": "泉州電業",
       "passed": true,
-      "price": 6880.0,
+      "price": 7100.0,
       "metrics": {
-        "per": 11.43,
+        "per": 11.8,
         "roe_pct": 15.1,
-        "peg": 0.23,
+        "peg": 0.24,
         "growth_yoy_pct": 24.2,
         "eps_growth_yoy_pct": 50.0,
-        "pbr": 1.79,
-        "dividend_yield": 2.91,
-        "adv_jpy": 595512421,
+        "pbr": 1.85,
+        "dividend_yield": 2.82,
+        "adv_jpy": 550367578,
         "upward_revision": true
       },
       "flags": [
@@ -882,19 +803,19 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
-      "code": "70140",
-      "name": "名村造船所",
+      "code": "65240",
+      "name": "湖北工業",
       "passed": true,
-      "price": 3675.0,
+      "price": 4550.0,
       "metrics": {
-        "per": 11.11,
-        "roe_pct": 15.2,
-        "peg": 0.24,
-        "growth_yoy_pct": 13.9,
-        "eps_growth_yoy_pct": 47.1,
+        "per": 25.52,
+        "roe_pct": 17.8,
+        "peg": 0.25,
+        "growth_yoy_pct": 29.6,
+        "eps_growth_yoy_pct": 102.8,
         "pbr": null,
-        "dividend_yield": 1.9,
-        "adv_jpy": 2568990921,
+        "dividend_yield": 0.88,
+        "adv_jpy": 1495312684,
         "upward_revision": true
       },
       "flags": [
@@ -907,94 +828,19 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
-      "code": "77290",
-      "name": "東京精密",
-      "passed": true,
-      "price": 12000.0,
-      "metrics": {
-        "per": 15.22,
-        "roe_pct": 15.7,
-        "peg": 0.25,
-        "growth_yoy_pct": 19.9,
-        "eps_growth_yoy_pct": 60.9,
-        "pbr": null,
-        "dividend_yield": 2.63,
-        "adv_jpy": 5805970947,
-        "upward_revision": true
-      },
-      "flags": [
-        "上方修正"
-      ],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-02-05",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
-      "code": "80150",
-      "name": "豊田通商",
-      "passed": true,
-      "price": 6106.0,
-      "metrics": {
-        "per": 13.32,
-        "roe_pct": 15.3,
-        "peg": 0.27,
-        "growth_yoy_pct": 32.6,
-        "eps_growth_yoy_pct": 49.9,
-        "pbr": null,
-        "dividend_yield": 2.05,
-        "adv_jpy": 13130487042,
-        "upward_revision": true
-      },
-      "flags": [
-        "上方修正"
-      ],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-02-02",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
-      "code": "63230",
-      "name": "ローツェ",
-      "passed": true,
-      "price": 2753.0,
-      "metrics": {
-        "per": 12.64,
-        "roe_pct": 24.2,
-        "peg": 0.27,
-        "growth_yoy_pct": 21.5,
-        "eps_growth_yoy_pct": 47.0,
-        "pbr": null,
-        "dividend_yield": 1.02,
-        "adv_jpy": 7344770289,
-        "upward_revision": true
-      },
-      "flags": [
-        "上方修正"
-      ],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-01-08",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
       "code": "62690",
       "name": "三井海洋開発",
       "passed": true,
-      "price": 8213.0,
+      "price": 7762.0,
       "metrics": {
-        "per": 8.7,
+        "per": 8.22,
         "roe_pct": 23.2,
-        "peg": 0.27,
+        "peg": 0.26,
         "growth_yoy_pct": 16.4,
         "eps_growth_yoy_pct": 31.9,
         "pbr": null,
-        "dividend_yield": 2.44,
-        "adv_jpy": 4740893710,
+        "dividend_yield": 2.58,
+        "adv_jpy": 4854780563,
         "upward_revision": true
       },
       "flags": [
@@ -1007,19 +853,119 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
+      "code": "80150",
+      "name": "豊田通商",
+      "passed": true,
+      "price": 6082.0,
+      "metrics": {
+        "per": 13.26,
+        "roe_pct": 15.3,
+        "peg": 0.27,
+        "growth_yoy_pct": 32.6,
+        "eps_growth_yoy_pct": 49.9,
+        "pbr": null,
+        "dividend_yield": 2.06,
+        "adv_jpy": 12719653705,
+        "upward_revision": true
+      },
+      "flags": [
+        "上方修正"
+      ],
+      "fail_reasons": [],
+      "split_factor": 1.0,
+      "next_earnings": "2027-02-02",
+      "next_earnings_source": "same_quarter_prev_year",
+      "label": "候補(要人間深掘り・エッジ未検証)"
+    },
+    {
+      "code": "212A0",
+      "name": "フィットイージー",
+      "passed": true,
+      "price": 3415.0,
+      "metrics": {
+        "per": 16.0,
+        "roe_pct": 33.5,
+        "peg": 0.27,
+        "growth_yoy_pct": 57.9,
+        "eps_growth_yoy_pct": 58.6,
+        "pbr": 7.53,
+        "dividend_yield": 1.87,
+        "adv_jpy": 793811457,
+        "upward_revision": true
+      },
+      "flags": [
+        "上方修正"
+      ],
+      "fail_reasons": [],
+      "split_factor": 1.0,
+      "next_earnings": "2027-03-12",
+      "next_earnings_source": "same_quarter_prev_year",
+      "label": "候補(要人間深掘り・エッジ未検証)"
+    },
+    {
+      "code": "77290",
+      "name": "東京精密",
+      "passed": true,
+      "price": 13665.0,
+      "metrics": {
+        "per": 17.33,
+        "roe_pct": 15.7,
+        "peg": 0.28,
+        "growth_yoy_pct": 19.9,
+        "eps_growth_yoy_pct": 60.9,
+        "pbr": null,
+        "dividend_yield": 2.31,
+        "adv_jpy": 5848277973,
+        "upward_revision": true
+      },
+      "flags": [
+        "上方修正"
+      ],
+      "fail_reasons": [],
+      "split_factor": 1.0,
+      "next_earnings": "2027-02-05",
+      "next_earnings_source": "same_quarter_prev_year",
+      "label": "候補(要人間深掘り・エッジ未検証)"
+    },
+    {
+      "code": "63230",
+      "name": "ローツェ",
+      "passed": true,
+      "price": 3000.0,
+      "metrics": {
+        "per": 13.77,
+        "roe_pct": 24.2,
+        "peg": 0.29,
+        "growth_yoy_pct": 21.5,
+        "eps_growth_yoy_pct": 47.0,
+        "pbr": null,
+        "dividend_yield": 0.93,
+        "adv_jpy": 6609386452,
+        "upward_revision": true
+      },
+      "flags": [
+        "上方修正"
+      ],
+      "fail_reasons": [],
+      "split_factor": 1.0,
+      "next_earnings": "2027-01-08",
+      "next_earnings_source": "same_quarter_prev_year",
+      "label": "候補(要人間深掘り・エッジ未検証)"
+    },
+    {
       "code": "32880",
       "name": "オープンハウスグループ",
       "passed": true,
-      "price": 7010.0,
+      "price": 7000.0,
       "metrics": {
-        "per": 6.42,
+        "per": 6.41,
         "roe_pct": 19.2,
         "peg": 0.29,
         "growth_yoy_pct": 10.6,
         "eps_growth_yoy_pct": 22.4,
         "pbr": 1.24,
         "dividend_yield": 3.14,
-        "adv_jpy": 2354483431,
+        "adv_jpy": 2192287342,
         "upward_revision": true
       },
       "flags": [
@@ -1032,44 +978,19 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
-      "code": "65250",
-      "name": "ＫＯＫＵＳＡＩ　ＥＬＥＣＴＲＩＣ",
-      "passed": true,
-      "price": 4690.0,
-      "metrics": {
-        "per": 19.72,
-        "roe_pct": 23.4,
-        "peg": 0.3,
-        "growth_yoy_pct": 40.0,
-        "eps_growth_yoy_pct": 66.2,
-        "pbr": null,
-        "dividend_yield": 1.39,
-        "adv_jpy": 56750189389,
-        "upward_revision": true
-      },
-      "flags": [
-        "上方修正"
-      ],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-02-11",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
       "code": "86970",
       "name": "日本取引所グループ",
       "passed": true,
-      "price": 2193.5,
+      "price": 2163.0,
       "metrics": {
-        "per": 21.32,
+        "per": 21.02,
         "roe_pct": 29.2,
-        "peg": 0.32,
+        "peg": 0.31,
         "growth_yoy_pct": 46.7,
         "eps_growth_yoy_pct": 67.2,
         "pbr": null,
-        "dividend_yield": 3.74,
-        "adv_jpy": 7132806239,
+        "dividend_yield": 3.79,
+        "adv_jpy": 7997893923,
         "upward_revision": true
       },
       "flags": [
@@ -1082,19 +1003,44 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
+      "code": "65250",
+      "name": "ＫＯＫＵＳＡＩ　ＥＬＥＣＴＲＩＣ",
+      "passed": true,
+      "price": 5349.0,
+      "metrics": {
+        "per": 22.49,
+        "roe_pct": 23.4,
+        "peg": 0.34,
+        "growth_yoy_pct": 40.0,
+        "eps_growth_yoy_pct": 66.2,
+        "pbr": null,
+        "dividend_yield": 1.22,
+        "adv_jpy": 58055982184,
+        "upward_revision": true
+      },
+      "flags": [
+        "上方修正"
+      ],
+      "fail_reasons": [],
+      "split_factor": 1.0,
+      "next_earnings": "2027-02-11",
+      "next_earnings_source": "same_quarter_prev_year",
+      "label": "候補(要人間深掘り・エッジ未検証)"
+    },
+    {
       "code": "18010",
       "name": "大成建設",
       "passed": true,
-      "price": 11435.0,
+      "price": 12075.0,
       "metrics": {
-        "per": 10.95,
+        "per": 11.56,
         "roe_pct": 16.8,
-        "peg": 0.33,
+        "peg": 0.35,
         "growth_yoy_pct": 18.5,
         "eps_growth_yoy_pct": 32.7,
         "pbr": null,
-        "dividend_yield": 3.67,
-        "adv_jpy": 11585314342,
+        "dividend_yield": 3.48,
+        "adv_jpy": 11190313000,
         "upward_revision": true
       },
       "flags": [
@@ -1110,16 +1056,16 @@
       "code": "53440",
       "name": "ＭＡＲＵＷＡ",
       "passed": true,
-      "price": 43490.0,
+      "price": 46460.0,
       "metrics": {
-        "per": 20.64,
+        "per": 22.05,
         "roe_pct": 16.4,
-        "peg": 0.33,
+        "peg": 0.35,
         "growth_yoy_pct": 41.7,
         "eps_growth_yoy_pct": 63.5,
         "pbr": null,
-        "dividend_yield": 0.25,
-        "adv_jpy": 9655489052,
+        "dividend_yield": 0.24,
+        "adv_jpy": 9210272473,
         "upward_revision": false
       },
       "flags": [],
@@ -1133,16 +1079,16 @@
       "code": "49710",
       "name": "メック",
       "passed": true,
-      "price": 5180.0,
+      "price": 5600.0,
       "metrics": {
-        "per": 15.51,
+        "per": 16.76,
         "roe_pct": 16.8,
-        "peg": 0.33,
+        "peg": 0.36,
         "growth_yoy_pct": 31.6,
         "eps_growth_yoy_pct": 47.1,
         "pbr": null,
-        "dividend_yield": 2.12,
-        "adv_jpy": 1810158210,
+        "dividend_yield": 1.96,
+        "adv_jpy": 1662088289,
         "upward_revision": true
       },
       "flags": [
@@ -1158,16 +1104,16 @@
       "code": "58380",
       "name": "楽天銀行",
       "passed": true,
-      "price": 3729.0,
+      "price": 3980.0,
       "metrics": {
-        "per": 9.39,
+        "per": 10.02,
         "roe_pct": 26.4,
-        "peg": 0.35,
+        "peg": 0.37,
         "growth_yoy_pct": 38.5,
         "eps_growth_yoy_pct": 26.9,
         "pbr": null,
         "dividend_yield": 0.0,
-        "adv_jpy": 16171595694,
+        "adv_jpy": 12830410615,
         "upward_revision": true
       },
       "flags": [
@@ -1180,27 +1126,25 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
-      "code": "44180",
-      "name": "ＪＤＳＣ",
+      "code": "64900",
+      "name": "ＰＩＬＬＡＲ",
       "passed": true,
-      "price": 1007.0,
+      "price": 10780.0,
       "metrics": {
-        "per": 15.15,
-        "roe_pct": 15.1,
-        "peg": 0.37,
-        "growth_yoy_pct": 19.7,
-        "eps_growth_yoy_pct": 40.5,
+        "per": 45.1,
+        "roe_pct": 18.7,
+        "peg": 0.43,
+        "growth_yoy_pct": 48.5,
+        "eps_growth_yoy_pct": 103.8,
         "pbr": null,
-        "dividend_yield": 0.0,
-        "adv_jpy": 646429484,
-        "upward_revision": true
+        "dividend_yield": null,
+        "adv_jpy": 1700861473,
+        "upward_revision": false
       },
-      "flags": [
-        "上方修正"
-      ],
+      "flags": [],
       "fail_reasons": [],
       "split_factor": 1.0,
-      "next_earnings": "2027-02-11",
+      "next_earnings": "2027-02-08",
       "next_earnings_source": "same_quarter_prev_year",
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
@@ -1208,16 +1152,16 @@
       "code": "62640",
       "name": "マルマエ",
       "passed": true,
-      "price": 1340.0,
+      "price": 1527.0,
       "metrics": {
-        "per": 9.05,
+        "per": 10.31,
         "roe_pct": 20.5,
-        "peg": 0.38,
+        "peg": 0.43,
         "growth_yoy_pct": 79.2,
         "eps_growth_yoy_pct": 23.8,
-        "pbr": 2.25,
-        "dividend_yield": 3.88,
-        "adv_jpy": 854640931,
+        "pbr": 2.57,
+        "dividend_yield": 3.41,
+        "adv_jpy": 832098436,
         "upward_revision": true
       },
       "flags": [
@@ -1230,92 +1174,19 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
-      "code": "64900",
-      "name": "ＰＩＬＬＡＲ",
-      "passed": true,
-      "price": 9970.0,
-      "metrics": {
-        "per": 41.71,
-        "roe_pct": 18.7,
-        "peg": 0.4,
-        "growth_yoy_pct": 48.5,
-        "eps_growth_yoy_pct": 103.8,
-        "pbr": null,
-        "dividend_yield": null,
-        "adv_jpy": 2289197210,
-        "upward_revision": false
-      },
-      "flags": [],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-02-08",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
-      "code": "41860",
-      "name": "東京応化工業",
-      "passed": true,
-      "price": 6837.0,
-      "metrics": {
-        "per": 18.43,
-        "roe_pct": 16.5,
-        "peg": 0.41,
-        "growth_yoy_pct": 25.9,
-        "eps_growth_yoy_pct": 45.4,
-        "pbr": null,
-        "dividend_yield": 1.17,
-        "adv_jpy": 7555364894,
-        "upward_revision": true
-      },
-      "flags": [
-        "上方修正"
-      ],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-02-08",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
-      "code": "60550",
-      "name": "ジャパンマテリアル",
-      "passed": true,
-      "price": 1600.0,
-      "metrics": {
-        "per": 15.23,
-        "roe_pct": 16.7,
-        "peg": 0.41,
-        "growth_yoy_pct": 20.4,
-        "eps_growth_yoy_pct": 37.5,
-        "pbr": null,
-        "dividend_yield": 2.19,
-        "adv_jpy": 904770247,
-        "upward_revision": true
-      },
-      "flags": [
-        "上方修正"
-      ],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-02-09",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
       "code": "97660",
       "name": "コナミグループ",
       "passed": true,
-      "price": 31820.0,
+      "price": 31510.0,
       "metrics": {
-        "per": 31.95,
+        "per": 31.64,
         "roe_pct": 21.7,
         "peg": 0.45,
         "growth_yoy_pct": 37.0,
         "eps_growth_yoy_pct": 70.5,
         "pbr": null,
-        "dividend_yield": 0.94,
-        "adv_jpy": 21340641157,
+        "dividend_yield": 0.95,
+        "adv_jpy": 22105059447,
         "upward_revision": true
       },
       "flags": [
@@ -1328,19 +1199,69 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
+      "code": "41860",
+      "name": "東京応化工業",
+      "passed": true,
+      "price": 7647.0,
+      "metrics": {
+        "per": 20.61,
+        "roe_pct": 16.5,
+        "peg": 0.45,
+        "growth_yoy_pct": 25.9,
+        "eps_growth_yoy_pct": 45.4,
+        "pbr": null,
+        "dividend_yield": 1.05,
+        "adv_jpy": 6675556589,
+        "upward_revision": true
+      },
+      "flags": [
+        "上方修正"
+      ],
+      "fail_reasons": [],
+      "split_factor": 1.0,
+      "next_earnings": "2027-02-08",
+      "next_earnings_source": "same_quarter_prev_year",
+      "label": "候補(要人間深掘り・エッジ未検証)"
+    },
+    {
       "code": "79060",
       "name": "ヨネックス",
       "passed": true,
-      "price": 2143.0,
+      "price": 2127.0,
       "metrics": {
-        "per": 12.91,
+        "per": 12.81,
         "roe_pct": 15.9,
         "peg": 0.45,
         "growth_yoy_pct": 15.5,
         "eps_growth_yoy_pct": 28.7,
         "pbr": null,
-        "dividend_yield": 1.45,
-        "adv_jpy": 1083576542,
+        "dividend_yield": 1.46,
+        "adv_jpy": 1014472989,
+        "upward_revision": true
+      },
+      "flags": [
+        "上方修正"
+      ],
+      "fail_reasons": [],
+      "split_factor": 1.0,
+      "next_earnings": "2027-02-09",
+      "next_earnings_source": "same_quarter_prev_year",
+      "label": "候補(要人間深掘り・エッジ未検証)"
+    },
+    {
+      "code": "60550",
+      "name": "ジャパンマテリアル",
+      "passed": true,
+      "price": 1772.0,
+      "metrics": {
+        "per": 16.86,
+        "roe_pct": 16.7,
+        "peg": 0.45,
+        "growth_yoy_pct": 20.4,
+        "eps_growth_yoy_pct": 37.5,
+        "pbr": null,
+        "dividend_yield": 1.98,
+        "adv_jpy": 794773847,
         "upward_revision": true
       },
       "flags": [
@@ -1356,16 +1277,16 @@
       "code": "78060",
       "name": "ＭＴＧ",
       "passed": true,
-      "price": 5870.0,
+      "price": 6200.0,
       "metrics": {
-        "per": 18.51,
+        "per": 19.55,
         "roe_pct": 18.0,
-        "peg": 0.46,
+        "peg": 0.49,
         "growth_yoy_pct": 45.3,
         "eps_growth_yoy_pct": 40.3,
-        "pbr": 3.74,
-        "dividend_yield": 0.72,
-        "adv_jpy": 2113539789,
+        "pbr": 3.95,
+        "dividend_yield": 0.68,
+        "adv_jpy": 1959142105,
         "upward_revision": true
       },
       "flags": [
@@ -1378,69 +1299,19 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
-      "code": "44190",
-      "name": "Ｆｉｎａｔｅｘｔホールディングス",
-      "passed": true,
-      "price": 1093.0,
-      "metrics": {
-        "per": 24.43,
-        "roe_pct": 18.3,
-        "peg": 0.46,
-        "growth_yoy_pct": 36.5,
-        "eps_growth_yoy_pct": 53.5,
-        "pbr": null,
-        "dividend_yield": 0.0,
-        "adv_jpy": 660327373,
-        "upward_revision": true
-      },
-      "flags": [
-        "上方修正"
-      ],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-02-18",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
-      "code": "446A0",
-      "name": "ノースサンド",
-      "passed": true,
-      "price": 2887.0,
-      "metrics": {
-        "per": 29.19,
-        "roe_pct": 32.4,
-        "peg": 0.52,
-        "growth_yoy_pct": 59.5,
-        "eps_growth_yoy_pct": 55.7,
-        "pbr": null,
-        "dividend_yield": 1.21,
-        "adv_jpy": 6127811710,
-        "upward_revision": true
-      },
-      "flags": [
-        "上方修正"
-      ],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-03-12",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
       "code": "89190",
       "name": "カチタス",
       "passed": true,
-      "price": 2771.0,
+      "price": 2739.0,
       "metrics": {
-        "per": 15.49,
+        "per": 15.31,
         "roe_pct": 24.3,
         "peg": 0.57,
         "growth_yoy_pct": 24.3,
         "eps_growth_yoy_pct": 27.0,
         "pbr": null,
-        "dividend_yield": 3.25,
-        "adv_jpy": 922559778,
+        "dividend_yield": 3.29,
+        "adv_jpy": 771289600,
         "upward_revision": true
       },
       "flags": [
@@ -1456,16 +1327,16 @@
       "code": "96970",
       "name": "カプコン",
       "passed": true,
-      "price": 4543.0,
+      "price": 4560.0,
       "metrics": {
-        "per": 32.77,
+        "per": 32.89,
         "roe_pct": 19.4,
         "peg": 0.58,
         "growth_yoy_pct": 49.0,
         "eps_growth_yoy_pct": 56.6,
         "pbr": null,
         "dividend_yield": 1.01,
-        "adv_jpy": 10232377321,
+        "adv_jpy": 9501841889,
         "upward_revision": true
       },
       "flags": [
@@ -1478,19 +1349,44 @@
       "label": "候補(要人間深掘り・エッジ未検証)"
     },
     {
+      "code": "446A0",
+      "name": "ノースサンド",
+      "passed": true,
+      "price": 3200.0,
+      "metrics": {
+        "per": 32.36,
+        "roe_pct": 32.4,
+        "peg": 0.58,
+        "growth_yoy_pct": 59.5,
+        "eps_growth_yoy_pct": 55.7,
+        "pbr": null,
+        "dividend_yield": 1.09,
+        "adv_jpy": 4842059100,
+        "upward_revision": true
+      },
+      "flags": [
+        "上方修正"
+      ],
+      "fail_reasons": [],
+      "split_factor": 1.0,
+      "next_earnings": "2027-03-12",
+      "next_earnings_source": "same_quarter_prev_year",
+      "label": "候補(要人間深掘り・エッジ未検証)"
+    },
+    {
       "code": "43690",
       "name": "トリケミカル研究所",
       "passed": true,
-      "price": 2430.0,
+      "price": 2594.0,
       "metrics": {
-        "per": 12.02,
+        "per": 12.83,
         "roe_pct": 16.3,
-        "peg": 0.59,
+        "peg": 0.63,
         "growth_yoy_pct": 23.6,
         "eps_growth_yoy_pct": 20.3,
         "pbr": null,
-        "dividend_yield": 1.44,
-        "adv_jpy": 2064271126,
+        "dividend_yield": 1.35,
+        "adv_jpy": 1944851752,
         "upward_revision": true
       },
       "flags": [
@@ -1506,16 +1402,16 @@
       "code": "79360",
       "name": "アシックス",
       "passed": true,
-      "price": 4083.0,
+      "price": 3931.0,
       "metrics": {
-        "per": 24.12,
+        "per": 23.22,
         "roe_pct": 33.8,
-        "peg": 0.71,
+        "peg": 0.68,
         "growth_yoy_pct": 28.8,
         "eps_growth_yoy_pct": 34.2,
         "pbr": null,
-        "dividend_yield": 1.08,
-        "adv_jpy": 28944978747,
+        "dividend_yield": 1.12,
+        "adv_jpy": 19326739989,
         "upward_revision": true
       },
       "flags": [
@@ -1531,47 +1427,22 @@
       "code": "50320",
       "name": "ＡＮＹＣＯＬＯＲ",
       "passed": true,
-      "price": 3465.0,
+      "price": 3335.0,
       "metrics": {
-        "per": 13.08,
+        "per": 12.59,
         "roe_pct": 49.7,
-        "peg": 0.87,
+        "peg": 0.84,
         "growth_yoy_pct": 24.1,
         "eps_growth_yoy_pct": 15.0,
         "pbr": null,
-        "dividend_yield": 2.31,
-        "adv_jpy": 2034547873,
+        "dividend_yield": 2.4,
+        "adv_jpy": 2040658026,
         "upward_revision": false
       },
       "flags": [],
       "fail_reasons": [],
       "split_factor": 1.0,
       "next_earnings": "2027-03-10",
-      "next_earnings_source": "same_quarter_prev_year",
-      "label": "候補(要人間深掘り・エッジ未検証)"
-    },
-    {
-      "code": "34960",
-      "name": "アズーム",
-      "passed": true,
-      "price": 3535.0,
-      "metrics": {
-        "per": 15.79,
-        "roe_pct": 31.6,
-        "peg": 0.91,
-        "growth_yoy_pct": 26.4,
-        "eps_growth_yoy_pct": 17.3,
-        "pbr": 6.23,
-        "dividend_yield": 3.96,
-        "adv_jpy": 574275684,
-        "upward_revision": true
-      },
-      "flags": [
-        "上方修正"
-      ],
-      "fail_reasons": [],
-      "split_factor": 1.0,
-      "next_earnings": "2027-01-29",
       "next_earnings_source": "same_quarter_prev_year",
       "label": "候補(要人間深掘り・エッジ未検証)"
     }
