@@ -1,14 +1,5 @@
 [
   {
-    "regime": "caution",
-    "changed_at": "2026-06-24T08:36:36+09:00",
-    "from": "normal",
-    "hv_20d": 22.4,
-    "ma25_dev": 1.31,
-    "trend": "uptrend",
-    "summary": "🟡 レジーム:CAUTION | 日経HV22.4% / MA25乖離1.31% / uptrend\n⚠️HV22.4% (警戒域)"
-  },
-  {
     "regime": "normal",
     "changed_at": "2026-06-24T16:00:53+09:00",
     "from": "caution",
@@ -268,5 +259,14 @@
     "ma25_dev": -2.62,
     "trend": "downtrend",
     "summary": "⛈ レジーム:STORM | TOPIX HV24.9% / MA25乖離-2.62% / downtrend\n⚠️HV24.9% (警戒域)\n⚠️短期下降トレンド(5MA vs 25MA: -1.16%)"
+  },
+  {
+    "regime": "normal",
+    "changed_at": "2026-12-22T12:26:57+09:00",
+    "from": "storm",
+    "hv_20d": 21.8,
+    "ma25_dev": 1.82,
+    "trend": "sideways",
+    "summary": "🟢 レジーム:NORMAL | TOPIX HV21.8% / MA25乖離1.82% / sideways"
   }
 ]
