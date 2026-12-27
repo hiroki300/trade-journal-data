@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-20T16:38+09:00",
+  "generated_at": "2026-12-27T17:15+09:00",
   "label": "検証中・エッジ未確定 (機械baseline=人間が超えるべきバー / 主=整合レンズ単一決済)",
-  "n_snapshots": 1238,
-  "n_matured": 1061,
+  "n_snapshots": 1296,
+  "n_matured": 1119,
   "n_matured_note": "参考値: いずれかのレンズ(学術10日が先に成熟)が採点できた snapshot 数。判定/進捗の母数はこれでなく summary.consistency_lens.n (整合レンズ=30日単一決済)。",
   "summary": {
     "academic_market_adj": {
       "10": {
-        "n": 1029,
-        "mean_market_adj": -0.0026
+        "n": 1087,
+        "mean_market_adj": -0.0002
       },
       "20": {
-        "n": 916,
-        "mean_market_adj": -0.0146
+        "n": 973,
+        "mean_market_adj": -0.012
       },
       "40": {
-        "n": 721,
-        "mean_market_adj": -0.0173
+        "n": 766,
+        "mean_market_adj": -0.0198
       }
     },
     "consistency_lens": {
-      "n": 812,
-      "avg_rr_after_friction": -0.151,
-      "win_rate": 0.342,
+      "n": 862,
+      "avg_rr_after_friction": -0.111,
+      "win_rate": 0.354,
       "ci95": {
-        "lo": -0.237,
-        "hi": -0.057
+        "lo": -0.193,
+        "hi": -0.015
       },
-      "sd": 1.336,
-      "se": 0.047,
+      "sd": 1.353,
+      "se": 0.046,
       "_note": "主: 単一決済R (人間の単一往復とR構造を一致)"
     },
     "trade_lens": {
-      "n": 812,
-      "avg_rr_after_friction": -0.13,
-      "win_rate": 0.469,
+      "n": 862,
+      "avg_rr_after_friction": -0.089,
+      "win_rate": 0.487,
       "_note": "参考: scale-out混成R (主ゲートは consistency_lens=単一決済)"
     },
     "weekly_baseline": {
@@ -125,6 +125,10 @@
       "2026-W45": {
         "n": 46,
         "mean_rr": -0.821
+      },
+      "2026-W46": {
+        "n": 50,
+        "mean_rr": 0.542
       }
     },
     "n_dedup_collapsed": 32,
@@ -142,7 +146,7 @@
       "discipline": "質>件数: N不足なら期間延長が正。見送りも記録(R対象外で別カウント=習慣維持)。本ゲートは仮説検定でなく方向性デシジョンルール — 点推定はノイズ下、必ず±CIで解釈。"
     },
     "verdict": "baseline成熟",
-    "status": "機械baseline 整合R(単一決済・摩擦後)=-0.151 CI95=-0.237〜-0.057 / N=812。※人間判断ゼロの参照値(基準達成/未達でなく『人間が超えるべきバー』)。go/no-go は人間紙トレが週マッチで本値を上回るかで判定 (forward_human_compare)。",
+    "status": "機械baseline 整合R(単一決済・摩擦後)=-0.111 CI95=-0.193〜-0.015 / N=862。※人間判断ゼロの参照値(基準達成/未達でなく『人間が超えるべきバー』)。go/no-go は人間紙トレが週マッチで本値を上回るかで判定 (forward_human_compare)。",
     "label": "検証中・エッジ未確定 (機械baseline=人間が超えるべきバー / 主=整合レンズ単一決済)"
   },
   "results": [
@@ -26515,7 +26519,10 @@
           "raw": -0.1739,
           "market_adj": -0.1173
         },
-        "40": null
+        "40": {
+          "raw": -0.1045,
+          "market_adj": -0.0833
+        }
       },
       "consistency": {
         "realized_rr": -1.452,
@@ -26547,7 +26554,10 @@
           "raw": -0.438,
           "market_adj": -0.3814
         },
-        "40": null
+        "40": {
+          "raw": -0.2506,
+          "market_adj": -0.2293
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -26579,7 +26589,10 @@
           "raw": -0.3474,
           "market_adj": -0.2907
         },
-        "40": null
+        "40": {
+          "raw": -0.2321,
+          "market_adj": -0.2108
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -26611,7 +26624,10 @@
           "raw": 0.0327,
           "market_adj": 0.0894
         },
-        "40": null
+        "40": {
+          "raw": 0.1456,
+          "market_adj": 0.1668
+        }
       },
       "consistency": {
         "realized_rr": 1.042,
@@ -26643,7 +26659,10 @@
           "raw": -0.3641,
           "market_adj": -0.3075
         },
-        "40": null
+        "40": {
+          "raw": -0.2808,
+          "market_adj": -0.2595
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -26675,7 +26694,10 @@
           "raw": -0.2411,
           "market_adj": -0.1845
         },
-        "40": null
+        "40": {
+          "raw": -0.0344,
+          "market_adj": -0.0132
+        }
       },
       "consistency": {
         "realized_rr": 2.0,
@@ -26707,7 +26729,10 @@
           "raw": -0.0499,
           "market_adj": 0.0067
         },
-        "40": null
+        "40": {
+          "raw": 0.2266,
+          "market_adj": 0.2478
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -26739,7 +26764,10 @@
           "raw": -0.3879,
           "market_adj": -0.3313
         },
-        "40": null
+        "40": {
+          "raw": -0.3292,
+          "market_adj": -0.3079
+        }
       },
       "consistency": {
         "realized_rr": -2.692,
@@ -26771,7 +26799,10 @@
           "raw": -0.2715,
           "market_adj": -0.2148
         },
-        "40": null
+        "40": {
+          "raw": -0.0998,
+          "market_adj": -0.0785
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -26803,7 +26834,10 @@
           "raw": -0.1691,
           "market_adj": -0.1125
         },
-        "40": null
+        "40": {
+          "raw": 0.0216,
+          "market_adj": 0.0428
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -26835,7 +26869,10 @@
           "raw": -0.4898,
           "market_adj": -0.4331
         },
-        "40": null
+        "40": {
+          "raw": -0.2488,
+          "market_adj": -0.2275
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -26867,7 +26904,10 @@
           "raw": -0.0558,
           "market_adj": 0.0008
         },
-        "40": null
+        "40": {
+          "raw": 0.0039,
+          "market_adj": 0.0252
+        }
       },
       "consistency": {
         "realized_rr": -1.25,
@@ -26899,7 +26939,10 @@
           "raw": -0.2,
           "market_adj": -0.1434
         },
-        "40": null
+        "40": {
+          "raw": -0.027,
+          "market_adj": -0.0057
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -26931,7 +26974,10 @@
           "raw": -0.1739,
           "market_adj": -0.1172
         },
-        "40": null
+        "40": {
+          "raw": 0.0198,
+          "market_adj": 0.0411
+        }
       },
       "consistency": {
         "realized_rr": 2.0,
@@ -26963,7 +27009,10 @@
           "raw": -0.2565,
           "market_adj": -0.1998
         },
-        "40": null
+        "40": {
+          "raw": -0.137,
+          "market_adj": -0.1157
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -26995,7 +27044,10 @@
           "raw": 0.1511,
           "market_adj": 0.2077
         },
-        "40": null
+        "40": {
+          "raw": 0.0485,
+          "market_adj": 0.0697
+        }
       },
       "consistency": {
         "realized_rr": 2.0,
@@ -27027,7 +27079,10 @@
           "raw": -0.0687,
           "market_adj": -0.0121
         },
-        "40": null
+        "40": {
+          "raw": 0.0985,
+          "market_adj": 0.1198
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27059,7 +27114,10 @@
           "raw": -0.0117,
           "market_adj": 0.045
         },
-        "40": null
+        "40": {
+          "raw": 0.0282,
+          "market_adj": 0.0495
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27091,7 +27149,10 @@
           "raw": -0.2805,
           "market_adj": -0.2239
         },
-        "40": null
+        "40": {
+          "raw": -0.0656,
+          "market_adj": -0.0443
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27123,7 +27184,10 @@
           "raw": -0.2061,
           "market_adj": -0.1495
         },
-        "40": null
+        "40": {
+          "raw": -0.1466,
+          "market_adj": -0.1253
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27155,7 +27219,10 @@
           "raw": -0.0426,
           "market_adj": 0.014
         },
-        "40": null
+        "40": {
+          "raw": 0.0301,
+          "market_adj": 0.0514
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27187,7 +27254,10 @@
           "raw": -0.152,
           "market_adj": -0.0953
         },
-        "40": null
+        "40": {
+          "raw": -0.1967,
+          "market_adj": -0.1755
+        }
       },
       "consistency": {
         "realized_rr": 2.0,
@@ -27219,7 +27289,10 @@
           "raw": -0.2402,
           "market_adj": -0.1835
         },
-        "40": null
+        "40": {
+          "raw": -0.0844,
+          "market_adj": -0.0632
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27251,7 +27324,10 @@
           "raw": -0.0973,
           "market_adj": -0.0406
         },
-        "40": null
+        "40": {
+          "raw": -0.0178,
+          "market_adj": 0.0035
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27283,7 +27359,10 @@
           "raw": -0.0922,
           "market_adj": -0.0355
         },
-        "40": null
+        "40": {
+          "raw": 0.0219,
+          "market_adj": 0.0432
+        }
       },
       "consistency": {
         "realized_rr": -1.21,
@@ -27315,7 +27394,10 @@
           "raw": -0.1943,
           "market_adj": -0.1377
         },
-        "40": null
+        "40": {
+          "raw": -0.0057,
+          "market_adj": 0.0156
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27347,7 +27429,10 @@
           "raw": 0.0441,
           "market_adj": 0.1007
         },
-        "40": null
+        "40": {
+          "raw": -0.0008,
+          "market_adj": 0.0205
+        }
       },
       "consistency": {
         "realized_rr": 2.0,
@@ -27379,7 +27464,10 @@
           "raw": -0.1894,
           "market_adj": -0.1328
         },
-        "40": null
+        "40": {
+          "raw": -0.1003,
+          "market_adj": -0.0791
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27411,7 +27499,10 @@
           "raw": -0.0205,
           "market_adj": 0.0361
         },
-        "40": null
+        "40": {
+          "raw": 0.0107,
+          "market_adj": 0.032
+        }
       },
       "consistency": {
         "realized_rr": 0.173,
@@ -27443,7 +27534,10 @@
           "raw": -0.2703,
           "market_adj": -0.2137
         },
-        "40": null
+        "40": {
+          "raw": -0.1155,
+          "market_adj": -0.0942
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27475,7 +27569,10 @@
           "raw": -0.2328,
           "market_adj": -0.1762
         },
-        "40": null
+        "40": {
+          "raw": -0.1808,
+          "market_adj": -0.1595
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27507,7 +27604,10 @@
           "raw": -0.2358,
           "market_adj": -0.1791
         },
-        "40": null
+        "40": {
+          "raw": -0.126,
+          "market_adj": -0.1047
+        }
       },
       "consistency": {
         "realized_rr": 2.0,
@@ -27539,7 +27639,10 @@
           "raw": -0.2111,
           "market_adj": -0.1545
         },
-        "40": null
+        "40": {
+          "raw": -0.1659,
+          "market_adj": -0.1446
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27571,7 +27674,10 @@
           "raw": -0.0875,
           "market_adj": -0.0308
         },
-        "40": null
+        "40": {
+          "raw": -0.1136,
+          "market_adj": -0.0923
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27603,7 +27709,10 @@
           "raw": -0.2909,
           "market_adj": -0.2342
         },
-        "40": null
+        "40": {
+          "raw": -0.2556,
+          "market_adj": -0.2344
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27635,7 +27744,10 @@
           "raw": -0.1701,
           "market_adj": -0.1135
         },
-        "40": null
+        "40": {
+          "raw": -0.0288,
+          "market_adj": -0.0075
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27667,7 +27779,10 @@
           "raw": 0.029,
           "market_adj": 0.0857
         },
-        "40": null
+        "40": {
+          "raw": 0.0661,
+          "market_adj": 0.0874
+        }
       },
       "consistency": {
         "realized_rr": -1.148,
@@ -27699,7 +27814,10 @@
           "raw": -0.2828,
           "market_adj": -0.2261
         },
-        "40": null
+        "40": {
+          "raw": -0.2965,
+          "market_adj": -0.2752
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27731,7 +27849,10 @@
           "raw": -0.3502,
           "market_adj": -0.2935
         },
-        "40": null
+        "40": {
+          "raw": -0.2893,
+          "market_adj": -0.268
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27763,7 +27884,10 @@
           "raw": -0.2359,
           "market_adj": -0.1793
         },
-        "40": null
+        "40": {
+          "raw": -0.0828,
+          "market_adj": -0.0615
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27795,7 +27919,10 @@
           "raw": 0.2525,
           "market_adj": 0.3091
         },
-        "40": null
+        "40": {
+          "raw": 0.2871,
+          "market_adj": 0.3084
+        }
       },
       "consistency": {
         "realized_rr": -1.088,
@@ -27827,7 +27954,10 @@
           "raw": -0.0579,
           "market_adj": -0.0013
         },
-        "40": null
+        "40": {
+          "raw": -0.1489,
+          "market_adj": -0.1276
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27859,7 +27989,10 @@
           "raw": -0.2657,
           "market_adj": -0.209
         },
-        "40": null
+        "40": {
+          "raw": -0.1526,
+          "market_adj": -0.1313
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27891,7 +28024,10 @@
           "raw": -0.1276,
           "market_adj": -0.0709
         },
-        "40": null
+        "40": {
+          "raw": -0.2213,
+          "market_adj": -0.2
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -27923,7 +28059,10 @@
           "raw": -0.1602,
           "market_adj": -0.1035
         },
-        "40": null
+        "40": {
+          "raw": -0.1146,
+          "market_adj": -0.0933
+        }
       },
       "consistency": {
         "realized_rr": -1.0,
@@ -29429,8 +29568,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-20"
+      },
+      "trade": {
+        "realized_rr": 0.33,
+        "rr_after_friction": 0.3,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 9
+      },
       "matured": true
     },
     {
@@ -29449,8 +29600,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-10"
+      },
+      "trade": {
+        "realized_rr": 2.01,
+        "rr_after_friction": 1.98,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 2
+      },
       "matured": true
     },
     {
@@ -29469,8 +29632,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-11"
+      },
+      "trade": {
+        "realized_rr": 0.99,
+        "rr_after_friction": 0.96,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 11
+      },
       "matured": true
     },
     {
@@ -29489,8 +29664,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-12-18"
+      },
+      "trade": {
+        "realized_rr": 1.7,
+        "rr_after_friction": 1.67,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 42
+      },
       "matured": true
     },
     {
@@ -29509,8 +29696,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-20"
+      },
+      "trade": {
+        "realized_rr": 0.23,
+        "rr_after_friction": 0.2,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 8
+      },
       "matured": true
     },
     {
@@ -29529,8 +29728,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-09"
+      },
+      "trade": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "days_held": 0
+      },
       "matured": true
     },
     {
@@ -29549,8 +29760,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.116,
+        "rr_after_friction": -1.146,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-20"
+      },
+      "trade": {
+        "realized_rr": 0.33,
+        "rr_after_friction": 0.3,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 7
+      },
       "matured": true
     },
     {
@@ -29569,8 +29792,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-10"
+      },
+      "trade": {
+        "realized_rr": 2.01,
+        "rr_after_friction": 1.98,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 2
+      },
       "matured": true
     },
     {
@@ -29589,8 +29824,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-11"
+      },
+      "trade": {
+        "realized_rr": 0.99,
+        "rr_after_friction": 0.96,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 11
+      },
       "matured": true
     },
     {
@@ -29609,8 +29856,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-12"
+      },
+      "trade": {
+        "realized_rr": 0.85,
+        "rr_after_friction": 0.82,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 7
+      },
       "matured": true
     },
     {
@@ -29629,8 +29888,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-13"
+      },
+      "trade": {
+        "realized_rr": 2.01,
+        "rr_after_friction": 1.98,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 7
+      },
       "matured": true
     },
     {
@@ -29649,8 +29920,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.018,
+        "rr_after_friction": -1.048,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-17"
+      },
+      "trade": {
+        "realized_rr": 0.33,
+        "rr_after_friction": 0.3,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 7
+      },
       "matured": true
     },
     {
@@ -29669,8 +29952,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-11"
+      },
+      "trade": {
+        "realized_rr": 0.99,
+        "rr_after_friction": 0.96,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 11
+      },
       "matured": true
     },
     {
@@ -29689,8 +29984,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-11"
+      },
+      "trade": {
+        "realized_rr": 2.01,
+        "rr_after_friction": 1.98,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 4
+      },
       "matured": true
     },
     {
@@ -29709,8 +30016,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-12"
+      },
+      "trade": {
+        "realized_rr": 2.01,
+        "rr_after_friction": 1.98,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 25
+      },
       "matured": true
     },
     {
@@ -29729,8 +30048,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-12-04"
+      },
+      "trade": {
+        "realized_rr": 0.33,
+        "rr_after_friction": 0.3,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 7
+      },
       "matured": true
     },
     {
@@ -29749,8 +30080,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-10"
+      },
+      "trade": {
+        "realized_rr": 1.45,
+        "rr_after_friction": 1.42,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 42
+      },
       "matured": true
     },
     {
@@ -29769,8 +30112,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-18"
+      },
+      "trade": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "days_held": 9
+      },
       "matured": true
     },
     {
@@ -29789,8 +30144,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-11"
+      },
+      "trade": {
+        "realized_rr": 2.01,
+        "rr_after_friction": 1.98,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 2
+      },
       "matured": true
     },
     {
@@ -29809,8 +30176,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-10"
+      },
+      "trade": {
+        "realized_rr": 2.01,
+        "rr_after_friction": 1.98,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 2
+      },
       "matured": true
     },
     {
@@ -29829,8 +30208,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-16"
+      },
+      "trade": {
+        "realized_rr": 0.33,
+        "rr_after_friction": 0.3,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 4
+      },
       "matured": true
     },
     {
@@ -29849,8 +30240,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-20"
+      },
+      "trade": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "days_held": 11
+      },
       "matured": true
     },
     {
@@ -29869,8 +30272,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-11"
+      },
+      "trade": {
+        "realized_rr": 2.01,
+        "rr_after_friction": 1.98,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 21
+      },
       "matured": true
     },
     {
@@ -29889,8 +30304,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-19"
+      },
+      "trade": {
+        "realized_rr": 0.33,
+        "rr_after_friction": 0.3,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 7
+      },
       "matured": true
     },
     {
@@ -29909,8 +30336,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-11"
+      },
+      "trade": {
+        "realized_rr": 2.01,
+        "rr_after_friction": 1.98,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 18
+      },
       "matured": true
     },
     {
@@ -29929,8 +30368,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.276,
+        "rr_after_friction": -1.306,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-17"
+      },
+      "trade": {
+        "realized_rr": -1.28,
+        "rr_after_friction": -1.31,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "days_held": 8
+      },
       "matured": true
     },
     {
@@ -29949,8 +30400,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-25"
+      },
+      "trade": {
+        "realized_rr": 1.23,
+        "rr_after_friction": 1.2,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 42
+      },
       "matured": true
     },
     {
@@ -29969,8 +30432,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-18"
+      },
+      "trade": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "days_held": 9
+      },
       "matured": true
     },
     {
@@ -29989,8 +30464,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-20"
+      },
+      "trade": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "days_held": 11
+      },
       "matured": true
     },
     {
@@ -30009,8 +30496,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-17"
+      },
+      "trade": {
+        "realized_rr": 0.33,
+        "rr_after_friction": 0.3,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 7
+      },
       "matured": true
     },
     {
@@ -30029,8 +30528,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-11"
+      },
+      "trade": {
+        "realized_rr": 0.99,
+        "rr_after_friction": 0.96,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 8
+      },
       "matured": true
     },
     {
@@ -30049,8 +30560,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-20"
+      },
+      "trade": {
+        "realized_rr": 0.33,
+        "rr_after_friction": 0.3,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 7
+      },
       "matured": true
     },
     {
@@ -30069,8 +30592,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-20"
+      },
+      "trade": {
+        "realized_rr": 0.33,
+        "rr_after_friction": 0.3,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 9
+      },
       "matured": true
     },
     {
@@ -30089,8 +30624,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-11"
+      },
+      "trade": {
+        "realized_rr": 0.99,
+        "rr_after_friction": 0.96,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 11
+      },
       "matured": true
     },
     {
@@ -30109,8 +30656,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-17"
+      },
+      "trade": {
+        "realized_rr": 0.33,
+        "rr_after_friction": 0.3,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 4
+      },
       "matured": true
     },
     {
@@ -30129,8 +30688,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-09"
+      },
+      "trade": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "days_held": 0
+      },
       "matured": true
     },
     {
@@ -30149,8 +30720,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-20"
+      },
+      "trade": {
+        "realized_rr": 0.33,
+        "rr_after_friction": 0.3,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 7
+      },
       "matured": true
     },
     {
@@ -30169,8 +30752,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 0.595,
+        "rr_after_friction": 0.565,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-12-21"
+      },
+      "trade": {
+        "realized_rr": 0.33,
+        "rr_after_friction": 0.3,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 37
+      },
       "matured": true
     },
     {
@@ -30189,8 +30784,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -0.382,
+        "rr_after_friction": -0.412,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-12-21"
+      },
+      "trade": {
+        "realized_rr": -0.38,
+        "rr_after_friction": -0.41,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "days_held": 42
+      },
       "matured": true
     },
     {
@@ -30209,8 +30816,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-11"
+      },
+      "trade": {
+        "realized_rr": 0.99,
+        "rr_after_friction": 0.96,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 11
+      },
       "matured": true
     },
     {
@@ -30229,8 +30848,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-11"
+      },
+      "trade": {
+        "realized_rr": 2.01,
+        "rr_after_friction": 1.98,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 4
+      },
       "matured": true
     },
     {
@@ -30249,8 +30880,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-12-09"
+      },
+      "trade": {
+        "realized_rr": 1.67,
+        "rr_after_friction": 1.64,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 42
+      },
       "matured": true
     },
     {
@@ -30269,8 +30912,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-13"
+      },
+      "trade": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "days_held": 4
+      },
       "matured": true
     },
     {
@@ -30289,8 +30944,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-13"
+      },
+      "trade": {
+        "realized_rr": 0.18,
+        "rr_after_friction": 0.15,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 3
+      },
       "matured": true
     },
     {
@@ -30309,8 +30976,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-12-04"
+      },
+      "trade": {
+        "realized_rr": 2.01,
+        "rr_after_friction": 1.98,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 28
+      },
       "matured": true
     },
     {
@@ -30329,8 +31008,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 1.371,
+        "rr_after_friction": 1.341,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-12-21"
+      },
+      "trade": {
+        "realized_rr": 0.27,
+        "rr_after_friction": 0.24,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 11
+      },
       "matured": true
     },
     {
@@ -30349,8 +31040,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-13"
+      },
+      "trade": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "days_held": 4
+      },
       "matured": true
     },
     {
@@ -30369,8 +31072,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 1.448,
+        "rr_after_friction": 1.418,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-12-21"
+      },
+      "trade": {
+        "realized_rr": 0.33,
+        "rr_after_friction": 0.3,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 25
+      },
       "matured": true
     },
     {
@@ -30389,8 +31104,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": 2.0,
+        "rr_after_friction": 1.97,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-11"
+      },
+      "trade": {
+        "realized_rr": 0.97,
+        "rr_after_friction": 0.94,
+        "is_win": true,
+        "entry_date": "2026-11-09",
+        "days_held": 11
+      },
       "matured": true
     },
     {
@@ -30409,8 +31136,20 @@
         },
         "40": null
       },
-      "consistency": null,
-      "trade": null,
+      "consistency": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "exit_date": "2026-11-18"
+      },
+      "trade": {
+        "realized_rr": -1.0,
+        "rr_after_friction": -1.03,
+        "is_win": false,
+        "entry_date": "2026-11-09",
+        "days_held": 9
+      },
       "matured": true
     },
     {
@@ -31503,7 +32242,10 @@
           "raw": 0.0728,
           "market_adj": 0.0382
         },
-        "20": null,
+        "20": {
+          "raw": 0.047,
+          "market_adj": 0.0056
+        },
         "40": null
       },
       "consistency": null,
@@ -31520,7 +32262,10 @@
           "raw": 0.0913,
           "market_adj": 0.0567
         },
-        "20": null,
+        "20": {
+          "raw": 0.129,
+          "market_adj": 0.0875
+        },
         "40": null
       },
       "consistency": null,
@@ -31537,7 +32282,10 @@
           "raw": 0.0,
           "market_adj": -0.0346
         },
-        "20": null,
+        "20": {
+          "raw": -0.0198,
+          "market_adj": -0.0612
+        },
         "40": null
       },
       "consistency": null,
@@ -31554,7 +32302,10 @@
           "raw": -0.0273,
           "market_adj": -0.0619
         },
-        "20": null,
+        "20": {
+          "raw": -0.0297,
+          "market_adj": -0.0711
+        },
         "40": null
       },
       "consistency": null,
@@ -31571,7 +32322,10 @@
           "raw": 0.0314,
           "market_adj": -0.0032
         },
-        "20": null,
+        "20": {
+          "raw": -0.037,
+          "market_adj": -0.0784
+        },
         "40": null
       },
       "consistency": null,
@@ -31588,7 +32342,10 @@
           "raw": 0.1504,
           "market_adj": 0.1158
         },
-        "20": null,
+        "20": {
+          "raw": 0.0741,
+          "market_adj": 0.0327
+        },
         "40": null
       },
       "consistency": null,
@@ -31605,7 +32362,10 @@
           "raw": 0.007,
           "market_adj": -0.0276
         },
-        "20": null,
+        "20": {
+          "raw": 0.2093,
+          "market_adj": 0.1679
+        },
         "40": null
       },
       "consistency": null,
@@ -31622,7 +32382,10 @@
           "raw": 0.1023,
           "market_adj": 0.0677
         },
-        "20": null,
+        "20": {
+          "raw": 0.1541,
+          "market_adj": 0.1127
+        },
         "40": null
       },
       "consistency": null,
@@ -31639,7 +32402,10 @@
           "raw": 0.1222,
           "market_adj": 0.0876
         },
-        "20": null,
+        "20": {
+          "raw": 0.1326,
+          "market_adj": 0.0912
+        },
         "40": null
       },
       "consistency": null,
@@ -31656,7 +32422,10 @@
           "raw": 0.0982,
           "market_adj": 0.0636
         },
-        "20": null,
+        "20": {
+          "raw": 0.1214,
+          "market_adj": 0.08
+        },
         "40": null
       },
       "consistency": null,
@@ -31673,7 +32442,10 @@
           "raw": 0.0438,
           "market_adj": 0.0092
         },
-        "20": null,
+        "20": {
+          "raw": 0.1425,
+          "market_adj": 0.101
+        },
         "40": null
       },
       "consistency": null,
@@ -31690,7 +32462,10 @@
           "raw": 0.0772,
           "market_adj": 0.0426
         },
-        "20": null,
+        "20": {
+          "raw": 0.1054,
+          "market_adj": 0.0639
+        },
         "40": null
       },
       "consistency": null,
@@ -31707,7 +32482,10 @@
           "raw": 0.104,
           "market_adj": 0.0694
         },
-        "20": null,
+        "20": {
+          "raw": 0.0236,
+          "market_adj": -0.0179
+        },
         "40": null
       },
       "consistency": null,
@@ -31724,7 +32502,10 @@
           "raw": 0.0893,
           "market_adj": 0.0547
         },
-        "20": null,
+        "20": {
+          "raw": -0.0104,
+          "market_adj": -0.0518
+        },
         "40": null
       },
       "consistency": null,
@@ -31741,7 +32522,10 @@
           "raw": 0.1687,
           "market_adj": 0.1341
         },
-        "20": null,
+        "20": {
+          "raw": 0.0637,
+          "market_adj": 0.0223
+        },
         "40": null
       },
       "consistency": null,
@@ -31758,7 +32542,10 @@
           "raw": 0.0654,
           "market_adj": 0.0308
         },
-        "20": null,
+        "20": {
+          "raw": 0.0788,
+          "market_adj": 0.0374
+        },
         "40": null
       },
       "consistency": null,
@@ -31775,7 +32562,10 @@
           "raw": 0.0359,
           "market_adj": 0.0013
         },
-        "20": null,
+        "20": {
+          "raw": 0.1004,
+          "market_adj": 0.059
+        },
         "40": null
       },
       "consistency": null,
@@ -31792,7 +32582,10 @@
           "raw": 0.1011,
           "market_adj": 0.0665
         },
-        "20": null,
+        "20": {
+          "raw": 0.0873,
+          "market_adj": 0.0459
+        },
         "40": null
       },
       "consistency": null,
@@ -31809,7 +32602,10 @@
           "raw": 0.0841,
           "market_adj": 0.0495
         },
-        "20": null,
+        "20": {
+          "raw": 0.119,
+          "market_adj": 0.0776
+        },
         "40": null
       },
       "consistency": null,
@@ -31826,7 +32622,10 @@
           "raw": 0.0673,
           "market_adj": 0.0327
         },
-        "20": null,
+        "20": {
+          "raw": 0.1914,
+          "market_adj": 0.1499
+        },
         "40": null
       },
       "consistency": null,
@@ -31843,7 +32642,10 @@
           "raw": 0.0996,
           "market_adj": 0.065
         },
-        "20": null,
+        "20": {
+          "raw": 0.1809,
+          "market_adj": 0.1395
+        },
         "40": null
       },
       "consistency": null,
@@ -31860,7 +32662,10 @@
           "raw": 0.1371,
           "market_adj": 0.1025
         },
-        "20": null,
+        "20": {
+          "raw": 0.2303,
+          "market_adj": 0.1888
+        },
         "40": null
       },
       "consistency": null,
@@ -31877,7 +32682,10 @@
           "raw": -0.0255,
           "market_adj": -0.0601
         },
-        "20": null,
+        "20": {
+          "raw": 0.0271,
+          "market_adj": -0.0144
+        },
         "40": null
       },
       "consistency": null,
@@ -31894,7 +32702,10 @@
           "raw": -0.0006,
           "market_adj": -0.0352
         },
-        "20": null,
+        "20": {
+          "raw": 0.0498,
+          "market_adj": 0.0084
+        },
         "40": null
       },
       "consistency": null,
@@ -31911,7 +32722,10 @@
           "raw": 0.015,
           "market_adj": -0.0196
         },
-        "20": null,
+        "20": {
+          "raw": 0.0219,
+          "market_adj": -0.0195
+        },
         "40": null
       },
       "consistency": null,
@@ -31928,7 +32742,10 @@
           "raw": -0.0177,
           "market_adj": -0.0523
         },
-        "20": null,
+        "20": {
+          "raw": -0.0339,
+          "market_adj": -0.0753
+        },
         "40": null
       },
       "consistency": null,
@@ -31945,7 +32762,10 @@
           "raw": 0.061,
           "market_adj": 0.0264
         },
-        "20": null,
+        "20": {
+          "raw": 0.045,
+          "market_adj": 0.0036
+        },
         "40": null
       },
       "consistency": null,
@@ -31962,7 +32782,10 @@
           "raw": 0.0279,
           "market_adj": -0.0067
         },
-        "20": null,
+        "20": {
+          "raw": 0.059,
+          "market_adj": 0.0176
+        },
         "40": null
       },
       "consistency": null,
@@ -31979,7 +32802,10 @@
           "raw": 0.1145,
           "market_adj": 0.0799
         },
-        "20": null,
+        "20": {
+          "raw": 0.1491,
+          "market_adj": 0.1077
+        },
         "40": null
       },
       "consistency": null,
@@ -31996,7 +32822,10 @@
           "raw": 0.0928,
           "market_adj": 0.0582
         },
-        "20": null,
+        "20": {
+          "raw": 0.3286,
+          "market_adj": 0.2872
+        },
         "40": null
       },
       "consistency": null,
@@ -32013,7 +32842,10 @@
           "raw": 0.1099,
           "market_adj": 0.0753
         },
-        "20": null,
+        "20": {
+          "raw": 0.1062,
+          "market_adj": 0.0647
+        },
         "40": null
       },
       "consistency": null,
@@ -32030,7 +32862,10 @@
           "raw": 0.0752,
           "market_adj": 0.0406
         },
-        "20": null,
+        "20": {
+          "raw": 0.0801,
+          "market_adj": 0.0387
+        },
         "40": null
       },
       "consistency": null,
@@ -32047,7 +32882,10 @@
           "raw": 0.0618,
           "market_adj": 0.0272
         },
-        "20": null,
+        "20": {
+          "raw": -0.026,
+          "market_adj": -0.0675
+        },
         "40": null
       },
       "consistency": null,
@@ -32064,7 +32902,10 @@
           "raw": 0.0647,
           "market_adj": 0.0301
         },
-        "20": null,
+        "20": {
+          "raw": 0.0923,
+          "market_adj": 0.0509
+        },
         "40": null
       },
       "consistency": null,
@@ -32081,7 +32922,10 @@
           "raw": 0.0529,
           "market_adj": 0.0183
         },
-        "20": null,
+        "20": {
+          "raw": 0.0543,
+          "market_adj": 0.0128
+        },
         "40": null
       },
       "consistency": null,
@@ -32098,7 +32942,10 @@
           "raw": 0.0611,
           "market_adj": 0.0265
         },
-        "20": null,
+        "20": {
+          "raw": 0.0417,
+          "market_adj": 0.0003
+        },
         "40": null
       },
       "consistency": null,
@@ -32115,7 +32962,10 @@
           "raw": -0.0279,
           "market_adj": -0.0625
         },
-        "20": null,
+        "20": {
+          "raw": -0.0609,
+          "market_adj": -0.1023
+        },
         "40": null
       },
       "consistency": null,
@@ -32132,7 +32982,10 @@
           "raw": 0.1573,
           "market_adj": 0.1227
         },
-        "20": null,
+        "20": {
+          "raw": 0.1197,
+          "market_adj": 0.0783
+        },
         "40": null
       },
       "consistency": null,
@@ -32149,7 +33002,10 @@
           "raw": -0.0007,
           "market_adj": -0.0353
         },
-        "20": null,
+        "20": {
+          "raw": 0.003,
+          "market_adj": -0.0385
+        },
         "40": null
       },
       "consistency": null,
@@ -32166,7 +33022,10 @@
           "raw": 0.0535,
           "market_adj": 0.0189
         },
-        "20": null,
+        "20": {
+          "raw": 0.0672,
+          "market_adj": 0.0258
+        },
         "40": null
       },
       "consistency": null,
@@ -32183,7 +33042,10 @@
           "raw": 0.0828,
           "market_adj": 0.0482
         },
-        "20": null,
+        "20": {
+          "raw": 0.0394,
+          "market_adj": -0.002
+        },
         "40": null
       },
       "consistency": null,
@@ -32200,7 +33062,10 @@
           "raw": 0.0043,
           "market_adj": -0.0303
         },
-        "20": null,
+        "20": {
+          "raw": -0.1038,
+          "market_adj": -0.1452
+        },
         "40": null
       },
       "consistency": null,
@@ -32217,7 +33082,10 @@
           "raw": 0.0358,
           "market_adj": 0.0012
         },
-        "20": null,
+        "20": {
+          "raw": 0.1554,
+          "market_adj": 0.114
+        },
         "40": null
       },
       "consistency": null,
@@ -32234,7 +33102,10 @@
           "raw": 0.122,
           "market_adj": 0.0874
         },
-        "20": null,
+        "20": {
+          "raw": 0.0375,
+          "market_adj": -0.0039
+        },
         "40": null
       },
       "consistency": null,
@@ -32251,7 +33122,10 @@
           "raw": 0.07,
           "market_adj": 0.0354
         },
-        "20": null,
+        "20": {
+          "raw": 0.1031,
+          "market_adj": 0.0617
+        },
         "40": null
       },
       "consistency": null,
@@ -32268,7 +33142,10 @@
           "raw": -0.091,
           "market_adj": -0.1256
         },
-        "20": null,
+        "20": {
+          "raw": 0.0191,
+          "market_adj": -0.0223
+        },
         "40": null
       },
       "consistency": null,
@@ -32285,7 +33162,10 @@
           "raw": 0.0909,
           "market_adj": 0.0562
         },
-        "20": null,
+        "20": {
+          "raw": 0.1237,
+          "market_adj": 0.0823
+        },
         "40": null
       },
       "consistency": null,
@@ -32302,7 +33182,10 @@
           "raw": 0.0704,
           "market_adj": 0.0358
         },
-        "20": null,
+        "20": {
+          "raw": 0.0673,
+          "market_adj": 0.0259
+        },
         "40": null
       },
       "consistency": null,
@@ -32319,7 +33202,10 @@
           "raw": 0.0212,
           "market_adj": -0.0134
         },
-        "20": null,
+        "20": {
+          "raw": 0.0038,
+          "market_adj": -0.0376
+        },
         "40": null
       },
       "consistency": null,
@@ -32336,7 +33222,10 @@
           "raw": 0.041,
           "market_adj": 0.0064
         },
-        "20": null,
+        "20": {
+          "raw": 0.0923,
+          "market_adj": 0.0509
+        },
         "40": null
       },
       "consistency": null,
@@ -32353,7 +33242,10 @@
           "raw": -0.0261,
           "market_adj": -0.0607
         },
-        "20": null,
+        "20": {
+          "raw": 0.0086,
+          "market_adj": -0.0329
+        },
         "40": null
       },
       "consistency": null,
@@ -32370,7 +33262,10 @@
           "raw": -0.0729,
           "market_adj": -0.1075
         },
-        "20": null,
+        "20": {
+          "raw": 0.0063,
+          "market_adj": -0.0351
+        },
         "40": null
       },
       "consistency": null,
@@ -32387,7 +33282,10 @@
           "raw": 0.1891,
           "market_adj": 0.1545
         },
-        "20": null,
+        "20": {
+          "raw": 0.3117,
+          "market_adj": 0.2703
+        },
         "40": null
       },
       "consistency": null,
@@ -32404,7 +33302,10 @@
           "raw": -0.0019,
           "market_adj": -0.0365
         },
-        "20": null,
+        "20": {
+          "raw": -0.0232,
+          "market_adj": -0.0647
+        },
         "40": null
       },
       "consistency": null,
@@ -32421,7 +33322,10 @@
           "raw": -0.0165,
           "market_adj": -0.0511
         },
-        "20": null,
+        "20": {
+          "raw": 0.0879,
+          "market_adj": 0.0465
+        },
         "40": null
       },
       "consistency": null,
@@ -32438,7 +33342,10 @@
           "raw": -0.0202,
           "market_adj": -0.0548
         },
-        "20": null,
+        "20": {
+          "raw": -0.0702,
+          "market_adj": -0.1116
+        },
         "40": null
       },
       "consistency": null,
@@ -32455,7 +33362,10 @@
           "raw": 0.0051,
           "market_adj": -0.0295
         },
-        "20": null,
+        "20": {
+          "raw": -0.0568,
+          "market_adj": -0.0982
+        },
         "40": null
       },
       "consistency": null,
@@ -33406,6 +34316,992 @@
         "10": {
           "raw": -0.0425,
           "market_adj": -0.0265
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#57110",
+      "snapshot_date": "2026-12-06",
+      "code": "57110",
+      "name": "三菱マテリアル",
+      "academic": {
+        "10": {
+          "raw": -0.0134,
+          "market_adj": -0.0181
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#68620",
+      "snapshot_date": "2026-12-06",
+      "code": "68620",
+      "name": "ミナトホールディングス",
+      "academic": {
+        "10": {
+          "raw": 0.1036,
+          "market_adj": 0.099
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#29800",
+      "snapshot_date": "2026-12-06",
+      "code": "29800",
+      "name": "ＳＲＥホールディングス",
+      "academic": {
+        "10": {
+          "raw": -0.0013,
+          "market_adj": -0.0059
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#62270",
+      "snapshot_date": "2026-12-06",
+      "code": "62270",
+      "name": "ＡＩメカテック",
+      "academic": {
+        "10": {
+          "raw": 0.0909,
+          "market_adj": 0.0863
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#50190",
+      "snapshot_date": "2026-12-06",
+      "code": "50190",
+      "name": "出光興産",
+      "academic": {
+        "10": {
+          "raw": -0.0998,
+          "market_adj": -0.1045
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#27370",
+      "snapshot_date": "2026-12-06",
+      "code": "27370",
+      "name": "トーメンデバイス",
+      "academic": {
+        "10": {
+          "raw": -0.0436,
+          "market_adj": -0.0483
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#23340",
+      "snapshot_date": "2026-12-06",
+      "code": "23340",
+      "name": "イオレ",
+      "academic": {
+        "10": {
+          "raw": 0.2227,
+          "market_adj": 0.2181
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#78260",
+      "snapshot_date": "2026-12-06",
+      "code": "78260",
+      "name": "フルヤ金属",
+      "academic": {
+        "10": {
+          "raw": 0.0861,
+          "market_adj": 0.0814
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#61340",
+      "snapshot_date": "2026-12-06",
+      "code": "61340",
+      "name": "ＦＵＪＩ",
+      "academic": {
+        "10": {
+          "raw": 0.1085,
+          "market_adj": 0.1038
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#18030",
+      "snapshot_date": "2026-12-06",
+      "code": "18030",
+      "name": "清水建設",
+      "academic": {
+        "10": {
+          "raw": 0.0581,
+          "market_adj": 0.0535
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#74560",
+      "snapshot_date": "2026-12-06",
+      "code": "74560",
+      "name": "松田産業",
+      "academic": {
+        "10": {
+          "raw": 0.0442,
+          "market_adj": 0.0396
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#64070",
+      "snapshot_date": "2026-12-06",
+      "code": "64070",
+      "name": "ＣＫＤ",
+      "academic": {
+        "10": {
+          "raw": 0.0933,
+          "market_adj": 0.0887
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#50160",
+      "snapshot_date": "2026-12-06",
+      "code": "50160",
+      "name": "ＪＸ金属",
+      "academic": {
+        "10": {
+          "raw": -0.0194,
+          "market_adj": -0.0241
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#68710",
+      "snapshot_date": "2026-12-06",
+      "code": "68710",
+      "name": "日本マイクロニクス",
+      "academic": {
+        "10": {
+          "raw": 0.0094,
+          "market_adj": 0.0047
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#68550",
+      "snapshot_date": "2026-12-06",
+      "code": "68550",
+      "name": "日本電子材料",
+      "academic": {
+        "10": {
+          "raw": 0.0391,
+          "market_adj": 0.0344
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#61010",
+      "snapshot_date": "2026-12-06",
+      "code": "61010",
+      "name": "ツガミ",
+      "academic": {
+        "10": {
+          "raw": 0.1042,
+          "market_adj": 0.0996
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#38910",
+      "snapshot_date": "2026-12-06",
+      "code": "38910",
+      "name": "ニッポン高度紙工業",
+      "academic": {
+        "10": {
+          "raw": 0.0781,
+          "market_adj": 0.0734
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#58570",
+      "snapshot_date": "2026-12-06",
+      "code": "58570",
+      "name": "ＡＲＥホールディングス",
+      "academic": {
+        "10": {
+          "raw": 0.0199,
+          "market_adj": 0.0153
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#60130",
+      "snapshot_date": "2026-12-06",
+      "code": "60130",
+      "name": "タクマ",
+      "academic": {
+        "10": {
+          "raw": 0.1195,
+          "market_adj": 0.1149
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#69460",
+      "snapshot_date": "2026-12-06",
+      "code": "69460",
+      "name": "日本アビオニクス",
+      "academic": {
+        "10": {
+          "raw": 0.1544,
+          "market_adj": 0.1497
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#27600",
+      "snapshot_date": "2026-12-06",
+      "code": "27600",
+      "name": "東京エレクトロン　デバイス",
+      "academic": {
+        "10": {
+          "raw": 0.0605,
+          "market_adj": 0.0559
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#31320",
+      "snapshot_date": "2026-12-06",
+      "code": "31320",
+      "name": "マクニカホールディングス",
+      "academic": {
+        "10": {
+          "raw": 0.0388,
+          "market_adj": 0.0342
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#31860",
+      "snapshot_date": "2026-12-06",
+      "code": "31860",
+      "name": "ネクステージ",
+      "academic": {
+        "10": {
+          "raw": 0.0574,
+          "market_adj": 0.0528
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#14070",
+      "snapshot_date": "2026-12-06",
+      "code": "14070",
+      "name": "ウエストホールディングス",
+      "academic": {
+        "10": {
+          "raw": 0.0396,
+          "market_adj": 0.035
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#67770",
+      "snapshot_date": "2026-12-06",
+      "code": "67770",
+      "name": "ｓａｎｔｅｃ　Ｈｏｌｄｉｎｇｓ",
+      "academic": {
+        "10": {
+          "raw": 0.0477,
+          "market_adj": 0.0431
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#34980",
+      "snapshot_date": "2026-12-06",
+      "code": "34980",
+      "name": "霞ヶ関キャピタル",
+      "academic": {
+        "10": {
+          "raw": -0.0196,
+          "market_adj": -0.0243
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#166A0",
+      "snapshot_date": "2026-12-06",
+      "code": "166A0",
+      "name": "タスキホールディングス",
+      "academic": {
+        "10": {
+          "raw": -0.029,
+          "market_adj": -0.0337
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#69410",
+      "snapshot_date": "2026-12-06",
+      "code": "69410",
+      "name": "山一電機",
+      "academic": {
+        "10": {
+          "raw": 0.0515,
+          "market_adj": 0.0469
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#39680",
+      "snapshot_date": "2026-12-06",
+      "code": "39680",
+      "name": "セグエグループ",
+      "academic": {
+        "10": {
+          "raw": 0.1998,
+          "market_adj": 0.1951
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#68570",
+      "snapshot_date": "2026-12-06",
+      "code": "68570",
+      "name": "アドバンテスト",
+      "academic": {
+        "10": {
+          "raw": 0.079,
+          "market_adj": 0.0744
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#70140",
+      "snapshot_date": "2026-12-06",
+      "code": "70140",
+      "name": "名村造船所",
+      "academic": {
+        "10": {
+          "raw": 0.0615,
+          "market_adj": 0.0569
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#45030",
+      "snapshot_date": "2026-12-06",
+      "code": "45030",
+      "name": "アステラス製薬",
+      "academic": {
+        "10": {
+          "raw": -0.1114,
+          "market_adj": -0.1161
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#65240",
+      "snapshot_date": "2026-12-06",
+      "code": "65240",
+      "name": "湖北工業",
+      "academic": {
+        "10": {
+          "raw": 0.094,
+          "market_adj": 0.0893
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#77290",
+      "snapshot_date": "2026-12-06",
+      "code": "77290",
+      "name": "東京精密",
+      "academic": {
+        "10": {
+          "raw": 0.1053,
+          "market_adj": 0.1007
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#62690",
+      "snapshot_date": "2026-12-06",
+      "code": "62690",
+      "name": "三井海洋開発",
+      "academic": {
+        "10": {
+          "raw": -0.0116,
+          "market_adj": -0.0162
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#80150",
+      "snapshot_date": "2026-12-06",
+      "code": "80150",
+      "name": "豊田通商",
+      "academic": {
+        "10": {
+          "raw": -0.004,
+          "market_adj": -0.0087
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#63230",
+      "snapshot_date": "2026-12-06",
+      "code": "63230",
+      "name": "ローツェ",
+      "academic": {
+        "10": {
+          "raw": 0.0676,
+          "market_adj": 0.0629
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#32880",
+      "snapshot_date": "2026-12-06",
+      "code": "32880",
+      "name": "オープンハウスグループ",
+      "academic": {
+        "10": {
+          "raw": -0.0061,
+          "market_adj": -0.0107
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#65250",
+      "snapshot_date": "2026-12-06",
+      "code": "65250",
+      "name": "ＫＯＫＵＳＡＩ　ＥＬＥＣＴＲＩＣ",
+      "academic": {
+        "10": {
+          "raw": 0.0145,
+          "market_adj": 0.0099
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#86970",
+      "snapshot_date": "2026-12-06",
+      "code": "86970",
+      "name": "日本取引所グループ",
+      "academic": {
+        "10": {
+          "raw": -0.0085,
+          "market_adj": -0.0132
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#58380",
+      "snapshot_date": "2026-12-06",
+      "code": "58380",
+      "name": "楽天銀行",
+      "academic": {
+        "10": {
+          "raw": 0.1486,
+          "market_adj": 0.1439
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#18010",
+      "snapshot_date": "2026-12-06",
+      "code": "18010",
+      "name": "大成建設",
+      "academic": {
+        "10": {
+          "raw": 0.081,
+          "market_adj": 0.0764
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#53440",
+      "snapshot_date": "2026-12-06",
+      "code": "53440",
+      "name": "ＭＡＲＵＷＡ",
+      "academic": {
+        "10": {
+          "raw": 0.0264,
+          "market_adj": 0.0217
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#49710",
+      "snapshot_date": "2026-12-06",
+      "code": "49710",
+      "name": "メック",
+      "academic": {
+        "10": {
+          "raw": 0.0091,
+          "market_adj": 0.0045
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#62640",
+      "snapshot_date": "2026-12-06",
+      "code": "62640",
+      "name": "マルマエ",
+      "academic": {
+        "10": {
+          "raw": 0.0668,
+          "market_adj": 0.0622
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#71990",
+      "snapshot_date": "2026-12-06",
+      "code": "71990",
+      "name": "プレミアグループ",
+      "academic": {
+        "10": {
+          "raw": 0.0053,
+          "market_adj": 0.0007
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#64900",
+      "snapshot_date": "2026-12-06",
+      "code": "64900",
+      "name": "ＰＩＬＬＡＲ",
+      "academic": {
+        "10": {
+          "raw": 0.0468,
+          "market_adj": 0.0421
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#60550",
+      "snapshot_date": "2026-12-06",
+      "code": "60550",
+      "name": "ジャパンマテリアル",
+      "academic": {
+        "10": {
+          "raw": 0.0787,
+          "market_adj": 0.0741
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#97660",
+      "snapshot_date": "2026-12-06",
+      "code": "97660",
+      "name": "コナミグループ",
+      "academic": {
+        "10": {
+          "raw": 0.0213,
+          "market_adj": 0.0167
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#41860",
+      "snapshot_date": "2026-12-06",
+      "code": "41860",
+      "name": "東京応化工業",
+      "academic": {
+        "10": {
+          "raw": 0.0836,
+          "market_adj": 0.079
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#78060",
+      "snapshot_date": "2026-12-06",
+      "code": "78060",
+      "name": "ＭＴＧ",
+      "academic": {
+        "10": {
+          "raw": 0.1185,
+          "market_adj": 0.1138
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#79060",
+      "snapshot_date": "2026-12-06",
+      "code": "79060",
+      "name": "ヨネックス",
+      "academic": {
+        "10": {
+          "raw": -0.0416,
+          "market_adj": -0.0463
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#44190",
+      "snapshot_date": "2026-12-06",
+      "code": "44190",
+      "name": "Ｆｉｎａｔｅｘｔホールディングス",
+      "academic": {
+        "10": {
+          "raw": 0.0345,
+          "market_adj": 0.0299
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#96970",
+      "snapshot_date": "2026-12-06",
+      "code": "96970",
+      "name": "カプコン",
+      "academic": {
+        "10": {
+          "raw": 0.0735,
+          "market_adj": 0.0689
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#89190",
+      "snapshot_date": "2026-12-06",
+      "code": "89190",
+      "name": "カチタス",
+      "academic": {
+        "10": {
+          "raw": -0.0251,
+          "market_adj": -0.0298
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#43690",
+      "snapshot_date": "2026-12-06",
+      "code": "43690",
+      "name": "トリケミカル研究所",
+      "academic": {
+        "10": {
+          "raw": 0.0242,
+          "market_adj": 0.0196
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#79360",
+      "snapshot_date": "2026-12-06",
+      "code": "79360",
+      "name": "アシックス",
+      "academic": {
+        "10": {
+          "raw": -0.0445,
+          "market_adj": -0.0491
+        },
+        "20": null,
+        "40": null
+      },
+      "consistency": null,
+      "trade": null,
+      "matured": true
+    },
+    {
+      "forward_id": "2026-12-06#34960",
+      "snapshot_date": "2026-12-06",
+      "code": "34960",
+      "name": "アズーム",
+      "academic": {
+        "10": {
+          "raw": 0.0876,
+          "market_adj": 0.0829
         },
         "20": null,
         "40": null
