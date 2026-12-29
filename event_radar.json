@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T07:16+09:00",
-  "as_of_date": "2026-12-28",
-  "as_of_price_date": "2026-12-28",
+  "generated_at": "2026-12-30T04:50+09:00",
+  "as_of_date": "2026-12-29",
+  "as_of_price_date": "2026-12-29",
   "is_business_day": true,
-  "fell_back_from": "2026-12-29",
+  "fell_back_from": "2026-12-30",
   "label": "開示イベント(値幅が広がりやすい・方向は不明)",
   "note": "その日に開示があった銘柄の機械抽出です。開示の内容は解釈していません。「この銘柄はふだんどれくらい動くか」は過去の実測にもとづく事実ですが、上がるか下がるかは分かりません。自前の survivorship-free 検証では、最も目立つ形 (寄りギャップ+4% かつ 出来高20日平均の2倍 かつ 陽線引け) のその後は市場調整後で +40日 -2.92% (n=16,362) でした。方向は予測できません。値幅の指標 (ATR・普段の値幅) は価格の派生量であり、表示のみで足切り・並び順・スコアには一切使っていません。閾値は pre-register 済で測定後に変更しません。値幅が大きいほど利益も損失も大きくなります。買いシグナルではありません。最終判断は決算短信等の一次情報でご自身で。",
   "direction_disclaimer": "※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。",
@@ -45,39 +45,36 @@
     }
   },
   "universe_size": 800,
-  "disclosures_fetched": 11,
-  "total_matched": 2,
-  "shown": 2,
+  "disclosures_fetched": 2,
+  "total_matched": 0,
+  "shown": 0,
   "truncated": false,
   "truncation_rule": "adv20_desc",
   "breadth": {
     "window": 20,
     "n_days": 20,
-    "today_candidates": 2,
-    "today_passed": 2,
+    "today_candidates": 0,
+    "today_passed": 0,
     "median_candidates": 2.0,
     "min_candidates": 0,
     "max_candidates": 6,
-    "rank_from_low": 9
+    "rank_from_low": 1
   },
   "diagnostics": {
-    "n_disclosures": 11,
+    "n_disclosures": 2,
     "doc_type_counts": {
-      "2QFinancialStatements_Consolidated_JP": 4,
-      "3QFinancialStatements_Consolidated_JP": 3,
-      "1QFinancialStatements_Consolidated_JP": 1,
-      "2QFinancialStatements_NonConsolidated_JP": 1,
-      "FYFinancialStatements_Consolidated_JP": 1,
-      "FYFinancialStatements_NonConsolidated_JP": 1
+      "DividendForecastRevision": 1,
+      "3QFinancialStatements_Consolidated_JP": 1
     },
     "class_counts": {
-      "earnings": 11
+      "dividend_revision": 1,
+      "earnings": 1
     },
     "excluded": {
-      "before_close": 2,
+      "before_close": 1,
       "no_disc_time": 0,
       "class_not_shown": 0,
-      "not_in_universe": 7,
+      "not_in_universe": 1,
       "price_floor": 0,
       "no_bars": 0
     },
@@ -85,128 +82,11 @@
     "revision_direction_counts": {},
     "revision_baseline_source": {},
     "volatility_populated": {
-      "atr14": 2,
-      "atr_pct": 2,
-      "normal_range_pct": 2
+      "atr14": 0,
+      "atr_pct": 0,
+      "normal_range_pct": 0
     },
-    "ned_method_counts": {
-      "same_quarter_prev_year": 2
-    }
+    "ned_method_counts": {}
   },
-  "events": [
-    {
-      "code": "35490",
-      "ticker": "3549",
-      "name": "クスリのアオキホールディングス",
-      "sector": "小売業",
-      "scale_cat": "TOPIX Mid400",
-      "market": "スタンダード",
-      "margin_type": "貸借",
-      "event": {
-        "class": "earnings",
-        "label_ja": "決算発表(2Q)",
-        "doc_type": "2QFinancialStatements_Consolidated_JP",
-        "accounting": "JP",
-        "consolidated": true,
-        "period_type": "2Q",
-        "fy_end": "2027-05-20",
-        "disc_date": "2026-12-28",
-        "disc_time": "15:30",
-        "after_close": true,
-        "disc_no": "20261228504393"
-      },
-      "revision": null,
-      "price": 5078.0,
-      "as_of_price": "2026-12-28",
-      "liquidity": {
-        "adv20_jpy": 1228434110.0,
-        "vol_avg20": 235810
-      },
-      "volatility": {
-        "atr14": 197.5,
-        "atr_pct": 3.89,
-        "normal_range_pct": 3.79,
-        "normal_range_yen": 192,
-        "range_window": 20,
-        "bars_used": 20,
-        "stop_8pct_in_normal_days": 2.1,
-        "reference_multiplier": 2.03,
-        "reference_n": 40083
-      },
-      "next_earnings_estimate": {
-        "date": "2027-04-01",
-        "method": "same_quarter_prev_year",
-        "anchor_disc_date": "2026-04-02",
-        "basis_days": 364,
-        "label": "推定"
-      },
-      "streak": 1,
-      "flags": [],
-      "brief": {
-        "event": "2026-12-28 15:30（取引が終わった後）に 決算発表（第2四半期）",
-        "volatility": "値動きは大きい方（ふだんの1日の値幅 約3.8%＝約192円）／過去に決算発表（第2四半期）があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした（2016〜2026年の40,083回を数えた）／同じ倍率を当てはめた参考値は約7.7%(約390円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません",
-        "next_earnings": "次回決算(推定) 2027-04-01頃",
-        "link": "https://kabutan.jp/stock/?code=3549"
-      },
-      "label": "開示イベント(値幅が広がりやすい・方向は不明)",
-      "text": "【クスリのアオキホールディングス(3549)】\n📣 2026-12-28 15:30（取引が終わった後）に 決算発表（第2四半期）\n📏 値動きは大きい方（ふだんの1日の値幅 約3.8%＝約192円）／過去に決算発表（第2四半期）があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした（2016〜2026年の40,083回を数えた）／同じ倍率を当てはめた参考値は約7.7%(約390円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません\n📅 次回決算(推定) 2027-04-01頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=3549"
-    },
-    {
-      "code": "26850",
-      "ticker": "2685",
-      "name": "アンドエスティＨＤ",
-      "sector": "小売業",
-      "scale_cat": "TOPIX Small 1",
-      "market": "プライム",
-      "margin_type": "貸借",
-      "event": {
-        "class": "earnings",
-        "label_ja": "決算発表(3Q)",
-        "doc_type": "3QFinancialStatements_Consolidated_JP",
-        "accounting": "JP",
-        "consolidated": true,
-        "period_type": "3Q",
-        "fy_end": "2027-02-28",
-        "disc_date": "2026-12-28",
-        "disc_time": "15:30",
-        "after_close": true,
-        "disc_no": "20261225503418"
-      },
-      "revision": null,
-      "price": 2760.0,
-      "as_of_price": "2026-12-28",
-      "liquidity": {
-        "adv20_jpy": 681804875.0,
-        "vol_avg20": 236350
-      },
-      "volatility": {
-        "atr14": 44.36,
-        "atr_pct": 1.61,
-        "normal_range_pct": 2.01,
-        "normal_range_yen": 55,
-        "range_window": 20,
-        "bars_used": 20,
-        "stop_8pct_in_normal_days": 4.0,
-        "reference_multiplier": 2.03,
-        "reference_n": 40083
-      },
-      "next_earnings_estimate": {
-        "date": "2027-04-05",
-        "method": "same_quarter_prev_year",
-        "anchor_disc_date": "2026-04-06",
-        "basis_days": 364,
-        "label": "推定"
-      },
-      "streak": 1,
-      "flags": [],
-      "brief": {
-        "event": "2026-12-28 15:30（取引が終わった後）に 決算発表（第3四半期）",
-        "volatility": "値動きは平均的（ふだんの1日の値幅 約2.0%＝約55円）／過去に決算発表（第3四半期）があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした（2016〜2026年の40,083回を数えた）／同じ倍率を当てはめた参考値は約4.1%(約112円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません",
-        "next_earnings": "次回決算(推定) 2027-04-05頃",
-        "link": "https://kabutan.jp/stock/?code=2685"
-      },
-      "label": "開示イベント(値幅が広がりやすい・方向は不明)",
-      "text": "【アンドエスティＨＤ(2685)】\n📣 2026-12-28 15:30（取引が終わった後）に 決算発表（第3四半期）\n📏 値動きは平均的（ふだんの1日の値幅 約2.0%＝約55円）／過去に決算発表（第3四半期）があった翌営業日は、その銘柄の普段の値幅の約2.0倍でした（2016〜2026年の40,083回を数えた）／同じ倍率を当てはめた参考値は約4.1%(約112円)。これは過去の実測にもとづく目安であって明日の予測ではなく、上下どちらに動くかは分かりません\n📅 次回決算(推定) 2027-04-05頃\n※ 値幅が広がりやすいという過去の事実の提示であり、方向(上下)は示していません。\nhttps://kabutan.jp/stock/?code=2685"
-    }
-  ]
+  "events": []
 }
